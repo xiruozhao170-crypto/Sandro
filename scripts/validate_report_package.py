@@ -15,6 +15,11 @@ ACCESS_FILENAMES = {
     'Task4_T4-6_Composite_Difference_by_member.png',
     'Task4_T4-7-8_Composite_Difference_SSP_minus_Historical.png',
 }
+APPENDIX_FIGURES = {
+    'figures/task7_wpsh_eof/access_overview.png',
+    'figures/pdo_wpsh_mechanism/M3_WPSH_regional_rainfall.png',
+    'figures/pdo_wpsh_mechanism/M6_Task7_change_uncertainty.png',
+}
 
 def main():
     documents = list((ROOT / 'docs').glob('Report*2026-11-23.md'))
@@ -40,13 +45,15 @@ def main():
             for target in re.findall(r'!\[[^\]]*\]\(([^)]+)\)', text)]
         images.extend(images_by_document[path.name])
     manifest = json.loads((ROOT / 'results/report_figure_manifest_2026-11-23.json').read_text(encoding='utf-8'))
-    assert manifest['included_research_figures'] == len(manifest['figures']) == 42
+    assert manifest['included_research_figures'] == len(manifest['figures']) == 25
     assert manifest['main_figures'] == 22
-    assert manifest['appendix_research_figures'] == 20
-    assert len(images) == 43 and len(set(images)) == 43
+    assert manifest['appendix_research_figures'] == 3
+    assert len(images) == 25 and len(set(images)) == 25
     main_images = images_by_document['Report_2026-11-23.md']
     appendix_images = images_by_document['Report_figure_appendix_2026-11-23.md']
-    assert len(main_images) == 22 and len(appendix_images) == 21
+    assert len(main_images) == 22 and len(appendix_images) == 3
+    assert set(appendix_images) == {(ROOT/p).resolve() for p in APPENDIX_FIGURES}
+    assert set(manifest['appendix_selection']) == APPENDIX_FIGURES
     selected = {p for p in images if 'task1-4' in p.parts}
     expected = {p.resolve() for p in (ROOT/'figures/task1-4/report_miroc6').glob('*.png')
                 if int(p.name.split('_')[1]) in MIROC6_INDICES}
@@ -68,11 +75,14 @@ def main():
         if entry.get('retained_in_repository'):
             p = (ROOT/entry['repo_path']).resolve()
             assert p.is_file() and p not in images
-    assert len([p for p in images if p.name.startswith('Task5_')]) == 3
-    assert len([p for p in images if p.name.startswith('Task6_')]) == 3
-    assert len([p for p in images if 'task6_wpsh' in p.parts]) == 6
-    assert len([p for p in images if 'task7_wpsh_eof' in p.parts]) == 10
-    assert len([p for p in images if 'pdo_wpsh_mechanism' in p.parts]) == 7
+    for entry in manifest['excluded_reference_figures']:
+        p = (ROOT/entry['repo_path']).resolve()
+        assert entry['retained_in_repository'] and p.is_file() and p not in images
+    assert len([p for p in images if p.name.startswith('Task5_')]) == 2
+    assert len([p for p in images if p.name.startswith('Task6_')]) == 1
+    assert not any('task6_wpsh' in p.parts for p in images)
+    assert len([p for p in images if 'task7_wpsh_eof' in p.parts]) == 3
+    assert len([p for p in images if 'pdo_wpsh_mechanism' in p.parts]) == 6
     assert len(list((ROOT/'figures/task1-4/report_miroc6').glob('*.png'))) == 21
     main_text = (ROOT/'docs/Report_2026-11-23.md').read_text(encoding='utf-8')
     conclusions = main_text.split('## 10　结论',1)[1].split('## 参考文献',1)[0]
@@ -88,14 +98,16 @@ def main():
         assert hashlib.sha256((ROOT/item['path']).read_bytes()).hexdigest() == item['sha256']
     assert list(map(int,re.findall(r'^!\[图 (\d+) ',main_text,re.M))) == list(range(1,19))
     appendix_text = (ROOT/'docs/Report_figure_appendix_2026-11-23.md').read_text(encoding='utf-8')
-    assert list(map(int,re.findall(r'^## 图 A(\d+)',appendix_text,re.M))) == list(range(1,19))
-    assert labels == ({f'图 {i}' for i in range(1,19)} | {f'图 A{i:02d}' for i in range(1,18)}
-                      | {f'图 M{i}' for i in range(1,8)})
+    assert list(map(int,re.findall(r'^## 图 A(\d+)',appendix_text,re.M))) == [1]
+    assert '../figures/task1-4/' not in appendix_text
+    assert labels == ({f'图 {i}' for i in range(1,19)} | {'图 A01'}
+                      | {f'图 M{i}' for i in [1,2,3,4,6,7]})
     assert len(re.findall(r'^\d+\. ',main_text.split('## 参考文献')[1],re.M)) == 25
-    result = {'report_documents':len(documents),'research_figures':42,'reference_figures':1,
-              'main_figures':22,'appendix_research_figures':20,'references':25,
+    result = {'report_documents':len(documents),'research_figures':25,'reference_figures':0,
+              'main_figures':22,'appendix_research_figures':3,'references':25,
               'task1_4_selected_figures':{'MIROC6':6,'ACCESS_CM2':7},
               'all_task1_4_selected_figures_in_main_report':True,
+              'appendix_matches_curated_selection':True,
               'reader_facing_workflow_labels_removed':True,
               'conclusions_answer_four_research_questions':True,
               'local_links_checked':links_checked,'all_figure_hashes_match':True,

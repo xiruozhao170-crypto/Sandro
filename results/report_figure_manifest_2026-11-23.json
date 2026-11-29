@@ -1,7 +1,7 @@
 {
-  "included_research_figures": 42,
+  "included_research_figures": 25,
   "main_figures": 22,
-  "appendix_research_figures": 20,
+  "appendix_research_figures": 3,
   "excluded": [
     {
       "source_index": 0,
@@ -209,6 +209,125 @@
       "repo_path": "figures/task1-4/report_access/Task4_T4-8_Composite_Difference_SSP585_minus_Historical.png",
       "reason": "2026-11-29 最终 Task 1—4 选图未选用；从正文及图像附录移出，仓库图像保留。",
       "retained_in_repository": true
+    },
+    {
+      "source_index": 53,
+      "repo_path": "figures/Task5_Figure3_Cycle_Energy_Summary.png",
+      "reason": "主谱峰及峰带方差已在正文频谱图和表格报告，移出重复汇总图。",
+      "retained_in_repository": true,
+      "removed_from_report_on": "2026-11-29"
+    },
+    {
+      "source_index": 54,
+      "repo_path": "figures/Task6_Figure1_WPSH_5870_JJA.png",
+      "reason": "固定阈值方法依据和等面积结果已由正文图、表及数值审计覆盖，移出补充排版。",
+      "retained_in_repository": true,
+      "removed_from_report_on": "2026-11-29"
+    },
+    {
+      "source_index": 55,
+      "repo_path": "figures/Task6_Figure2_WPSH_5870_by_member.png",
+      "reason": "固定阈值方法依据和等面积结果已由正文图、表及数值审计覆盖，移出补充排版。",
+      "retained_in_repository": true,
+      "removed_from_report_on": "2026-11-29"
+    },
+    {
+      "source_index": 57,
+      "repo_path": "figures/task6_wpsh/Figure4_JJA_WPSH_common_period.png",
+      "reason": "早期固定阈值诊断版本，不增加独立证据；方法选择依据和数值审计仍在正文及来源说明。",
+      "retained_in_repository": true,
+      "removed_from_report_on": "2026-11-29"
+    },
+    {
+      "source_index": 58,
+      "repo_path": "figures/task6_wpsh/Figure4_JJA_WPSH_observation_historical_phase_separated.png",
+      "reason": "早期固定阈值诊断版本，不增加独立证据；方法选择依据和数值审计仍在正文及来源说明。",
+      "retained_in_repository": true,
+      "removed_from_report_on": "2026-11-29"
+    },
+    {
+      "source_index": 59,
+      "repo_path": "figures/task6_wpsh/Figure4_JJA_WPSH_overview.png",
+      "reason": "早期固定阈值诊断版本，不增加独立证据；方法选择依据和数值审计仍在正文及来源说明。",
+      "retained_in_repository": true,
+      "removed_from_report_on": "2026-11-29"
+    },
+    {
+      "source_index": 60,
+      "repo_path": "figures/task6_wpsh/Figure4_JJA_WPSH_selected_members.png",
+      "reason": "早期固定阈值诊断版本，不增加独立证据；方法选择依据和数值审计仍在正文及来源说明。",
+      "retained_in_repository": true,
+      "removed_from_report_on": "2026-11-29"
+    },
+    {
+      "source_index": 61,
+      "repo_path": "figures/task6_wpsh/Figure4_JJA_WPSH_ssp245_phase_separated.png",
+      "reason": "早期固定阈值诊断版本，不增加独立证据；方法选择依据和数值审计仍在正文及来源说明。",
+      "retained_in_repository": true,
+      "removed_from_report_on": "2026-11-29"
+    },
+    {
+      "source_index": 62,
+      "repo_path": "figures/task6_wpsh/Figure4_JJA_WPSH_ssp585_phase_separated.png",
+      "reason": "早期固定阈值诊断版本，不增加独立证据；方法选择依据和数值审计仍在正文及来源说明。",
+      "retained_in_repository": true,
+      "removed_from_report_on": "2026-11-29"
+    },
+    {
+      "source_index": 65,
+      "repo_path": "figures/task7_wpsh_eof/access_ssp245_r1.png",
+      "reason": "逐组合排版由正文汇总和附录年度指数总览覆盖。",
+      "retained_in_repository": true,
+      "removed_from_report_on": "2026-11-29"
+    },
+    {
+      "source_index": 66,
+      "repo_path": "figures/task7_wpsh_eof/access_ssp245_r2.png",
+      "reason": "逐组合排版由正文汇总和附录年度指数总览覆盖。",
+      "retained_in_repository": true,
+      "removed_from_report_on": "2026-11-29"
+    },
+    {
+      "source_index": 67,
+      "repo_path": "figures/task7_wpsh_eof/access_ssp245_r5.png",
+      "reason": "逐组合排版由正文汇总和附录年度指数总览覆盖。",
+      "retained_in_repository": true,
+      "removed_from_report_on": "2026-11-29"
+    },
+    {
+      "source_index": 68,
+      "repo_path": "figures/task7_wpsh_eof/access_ssp585_r1.png",
+      "reason": "逐组合排版由正文汇总和附录年度指数总览覆盖。",
+      "retained_in_repository": true,
+      "removed_from_report_on": "2026-11-29"
+    },
+    {
+      "source_index": 69,
+      "repo_path": "figures/task7_wpsh_eof/access_ssp585_r2.png",
+      "reason": "逐组合排版由正文汇总和附录年度指数总览覆盖。",
+      "retained_in_repository": true,
+      "removed_from_report_on": "2026-11-29"
+    },
+    {
+      "source_index": 70,
+      "repo_path": "figures/task7_wpsh_eof/access_ssp585_r5.png",
+      "reason": "逐组合排版由正文汇总和附录年度指数总览覆盖。",
+      "retained_in_repository": true,
+      "removed_from_report_on": "2026-11-29"
+    },
+    {
+      "source_index": 72,
+      "repo_path": "figures/task7_wpsh_eof/ncep_1979_2020.png",
+      "reason": "副高指数资料对比已在正文说明，并保留直接关联和区域降水检验中的 NCEP 结果。",
+      "retained_in_repository": true,
+      "removed_from_report_on": "2026-11-29"
+    },
+    {
+      "source_index": "M5",
+      "repo_path": "figures/pdo_wpsh_mechanism/M5_Lag_and_decadal_sensitivity.png",
+      "reason": "探索性时滞图移出精简附录；时段依赖、共同校正和样本外验证结论保留在正文并链接完整结果。",
+      "retained_in_repository": true,
+      "removed_from_report_on": "2026-11-29"
     }
   ],
   "figures": [
@@ -605,150 +724,6 @@
       "location": "正文"
     },
     {
-      "source_index": 53,
-      "title": "PDO 主谱峰周期与峰带方差汇总",
-      "repo_path": "figures/Task5_Figure3_Cycle_Energy_Summary.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\Task5_Figure3_Cycle_Energy_Summary.png",
-      "source_sha256": "eff670e4e843a05fe1e25b39eeb9d2bce410eb90b4fb6c56a2f887fe676b39fb",
-      "image_size": [
-        2471,
-        1107
-      ],
-      "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
-      "scope": "历史 1900—2014 年；未来 2015—2100 年。",
-      "note": "使用未经九年平滑的标准化月度 PC1。历史包含 r1–r5，未来只包含指定的 r2、r3、r5。红噪声阈值是近似逐频点阈值，峰带随序列改变。",
-      "figure_label": "图 A01",
-      "location": "本附录"
-    },
-    {
-      "source_index": 54,
-      "title": "固定 5870 gpm 副高位相轮廓",
-      "repo_path": "figures/Task6_Figure1_WPSH_5870_JJA.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\Task6_Figure1_WPSH_5870_JJA.png",
-      "source_sha256": "8454b6397ab6414dc3ecc4b165a1af5231f995c2c98ddf8ff7bf4e15cf0cf17f",
-      "image_size": [
-        2623,
-        1739
-      ],
-      "batch": "Z-current：现行 500 hPa 流程",
-      "scope": "NCEP 1948—2014 年；ACCESS 历史 1900—2014 年，未来 2015—2100 年；r1、r2、r5。",
-      "note": "固定 5870 gpm；缺线和未来轮廓退化保留原样。",
-      "figure_label": "图 A02",
-      "location": "本附录"
-    },
-    {
-      "source_index": 55,
-      "title": "等面积阈值副高逐成员位相轮廓",
-      "repo_path": "figures/Task6_Figure2_WPSH_5870_by_member.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\Task6_Figure2_WPSH_5870_by_member.png",
-      "source_sha256": "87f051f3565ef0393dcf3dab6aeb5bc4d66f194468f7f35bc61960c649410d2a",
-      "image_size": [
-        3123,
-        2117
-      ],
-      "batch": "Z-current：现行 500 hPa 流程",
-      "scope": "NCEP 1948—2014 年；ACCESS 历史 1900—2014 年，未来 2015—2100 年；r1、r2、r5。",
-      "note": "模式使用各数据集自身气候态的等面积阈值 Tm；观测仍为 5870 gpm。此方法不是加一个常数的高度偏差订正。文件名含 5870，但模式面板实际使用 Tm，以图内阈值及代码为准。",
-      "figure_label": "图 A03",
-      "location": "本附录"
-    },
-    {
-      "source_index": 57,
-      "title": "早期固定阈值：1948—2014 年共同窗口比较",
-      "repo_path": "figures/task6_wpsh/Figure4_JJA_WPSH_common_period.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task6_wpsh\\Figure4_JJA_WPSH_common_period.png",
-      "source_sha256": "897d9b57cd4e01ba9252b43bd015e22874952aeffd3f8a405707d451a1617180",
-      "image_size": [
-        4200,
-        2700
-      ],
-      "batch": "Z-full：9 月 12 日开始下载的全层原始 zg 文件；早期本地 Task 6",
-      "scope": "观测及历史模式均限制高度资料为 1948—2014 年；PDO 分类仍沿用完整历史指数。",
-      "note": "与硬盘 task6_wpsh_outputs 的同名 PNG 校验码相同。此组用于固定阈值/绘图版本对照，不作为独立模式样本。",
-      "figure_label": "图 A04",
-      "location": "本附录"
-    },
-    {
-      "source_index": 58,
-      "title": "早期固定阈值：观测与历史正负位相分栏",
-      "repo_path": "figures/task6_wpsh/Figure4_JJA_WPSH_observation_historical_phase_separated.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task6_wpsh\\Figure4_JJA_WPSH_observation_historical_phase_separated.png",
-      "source_sha256": "f530a9bdf4362bae013fc76707891d19db51adb0df2ee9fc9aac6df77aaf39d4",
-      "image_size": [
-        4200,
-        4440
-      ],
-      "batch": "Z-full：9 月 12 日开始下载的全层原始 zg 文件；早期本地 Task 6",
-      "scope": "r1、r2、r5；固定 5870 gpm。历史 1900—2014 年，未来 2015—2100 年；观测 1948—2014 年。",
-      "note": "与硬盘 task6_wpsh_outputs 的同名 PNG 校验码相同。此组用于固定阈值/绘图版本对照，不作为独立模式样本。",
-      "figure_label": "图 A05",
-      "location": "本附录"
-    },
-    {
-      "source_index": 59,
-      "title": "早期固定阈值：观测、历史与未来总览",
-      "repo_path": "figures/task6_wpsh/Figure4_JJA_WPSH_overview.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task6_wpsh\\Figure4_JJA_WPSH_overview.png",
-      "source_sha256": "d269487c9c93715f9d02bb2435181b47fbb8ec085d8e049d33e14791efd8ada2",
-      "image_size": [
-        4200,
-        2700
-      ],
-      "batch": "Z-full：9 月 12 日开始下载的全层原始 zg 文件；早期本地 Task 6",
-      "scope": "r1、r2、r5；固定 5870 gpm。历史 1900—2014 年，未来 2015—2100 年；观测 1948—2014 年。",
-      "note": "与硬盘 task6_wpsh_outputs 的同名 PNG 校验码相同。此组用于固定阈值/绘图版本对照，不作为独立模式样本。模式面板是三成员位势高度合成场平均，不是降水成员平均。",
-      "figure_label": "图 A06",
-      "location": "本附录"
-    },
-    {
-      "source_index": 60,
-      "title": "早期固定阈值：三成员逐一对照",
-      "repo_path": "figures/task6_wpsh/Figure4_JJA_WPSH_selected_members.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task6_wpsh\\Figure4_JJA_WPSH_selected_members.png",
-      "source_sha256": "efb343c4df16f4054e05da05750793c274132d455d9cc87572a560c4a002d17e",
-      "image_size": [
-        5400,
-        3480
-      ],
-      "batch": "Z-full：9 月 12 日开始下载的全层原始 zg 文件；早期本地 Task 6",
-      "scope": "r1、r2、r5；固定 5870 gpm。历史 1900—2014 年，未来 2015—2100 年；观测 1948—2014 年。",
-      "note": "与硬盘 task6_wpsh_outputs 的同名 PNG 校验码相同。此组用于固定阈值/绘图版本对照，不作为独立模式样本。",
-      "figure_label": "图 A07",
-      "location": "本附录"
-    },
-    {
-      "source_index": 61,
-      "title": "早期固定阈值：SSP245 正负位相分栏",
-      "repo_path": "figures/task6_wpsh/Figure4_JJA_WPSH_ssp245_phase_separated.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task6_wpsh\\Figure4_JJA_WPSH_ssp245_phase_separated.png",
-      "source_sha256": "08c08489772d08c81e92df227714798f81e5120268d2915b845f093c1341c59d",
-      "image_size": [
-        4200,
-        3465
-      ],
-      "batch": "Z-full：9 月 12 日开始下载的全层原始 zg 文件；早期本地 Task 6",
-      "scope": "r1、r2、r5；固定 5870 gpm。历史 1900—2014 年，未来 2015—2100 年；观测 1948—2014 年。",
-      "note": "与硬盘 task6_wpsh_outputs 的同名 PNG 校验码相同。此组用于固定阈值/绘图版本对照，不作为独立模式样本。",
-      "figure_label": "图 A08",
-      "location": "本附录"
-    },
-    {
-      "source_index": 62,
-      "title": "早期固定阈值：SSP585 正负位相分栏",
-      "repo_path": "figures/task6_wpsh/Figure4_JJA_WPSH_ssp585_phase_separated.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task6_wpsh\\Figure4_JJA_WPSH_ssp585_phase_separated.png",
-      "source_sha256": "113f65edcdcd59bdadff3dd77f21e156dc3a690dea2dd2bb03d7c3640e25fb20",
-      "image_size": [
-        4200,
-        3465
-      ],
-      "batch": "Z-full：9 月 12 日开始下载的全层原始 zg 文件；早期本地 Task 6",
-      "scope": "r1、r2、r5；固定 5870 gpm。历史 1900—2014 年，未来 2015—2100 年；观测 1948—2014 年。",
-      "note": "与硬盘 task6_wpsh_outputs 的同名 PNG 校验码相同。此组用于固定阈值/绘图版本对照，不作为独立模式样本。",
-      "figure_label": "图 A09",
-      "location": "本附录"
-    },
-    {
       "source_index": 63,
       "title": "ACCESS-CM2 流函数副高指数六组总览",
       "repo_path": "figures/task7_wpsh_eof/access_overview.png",
@@ -761,119 +736,7 @@
       "batch": "W：850 hPa 风场与流函数 EOF 分析",
       "scope": "ACCESS r1、r2、r5，SSP245/SSP585；1900—2100 年，历史标准化基准 1900—2014 年。",
       "note": "此指数衡量副高环流年际变率，与 Task 6 的 500 hPa 位相合成诊断不同。强事件为历史基准标准化指数超过 1.5。",
-      "figure_label": "图 A10",
-      "location": "本附录"
-    },
-    {
-      "source_index": 65,
-      "title": "ACCESS-CM2 SSP245 r1 副高流函数 EOF 与指数",
-      "repo_path": "figures/task7_wpsh_eof/access_ssp245_r1.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task7_wpsh_eof\\access_ssp245_r1.png",
-      "source_sha256": "4ad3d14ba3e3fa4775e596c10669e9fcecd6d7448b5ac6b9ba28ba349f1b8015",
-      "image_size": [
-        2583,
-        1663
-      ],
-      "batch": "W：850 hPa 风场与流函数 EOF 分析",
-      "scope": "ACCESS r1、r2、r5，SSP245/SSP585；1900—2100 年，历史标准化基准 1900—2014 年。",
-      "note": "此指数衡量副高环流年际变率，与 Task 6 的 500 hPa 位相合成诊断不同。强事件为历史基准标准化指数超过 1.5。",
-      "figure_label": "图 A11",
-      "location": "本附录"
-    },
-    {
-      "source_index": 66,
-      "title": "ACCESS-CM2 SSP245 r2 副高流函数 EOF 与指数",
-      "repo_path": "figures/task7_wpsh_eof/access_ssp245_r2.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task7_wpsh_eof\\access_ssp245_r2.png",
-      "source_sha256": "4a99f0e2b4a2fc6a05631f1d01e852f4d25e158e039b842de85b20a76b7f56c8",
-      "image_size": [
-        2583,
-        1663
-      ],
-      "batch": "W：850 hPa 风场与流函数 EOF 分析",
-      "scope": "ACCESS r1、r2、r5，SSP245/SSP585；1900—2100 年，历史标准化基准 1900—2014 年。",
-      "note": "此指数衡量副高环流年际变率，与 Task 6 的 500 hPa 位相合成诊断不同。强事件为历史基准标准化指数超过 1.5。",
-      "figure_label": "图 A12",
-      "location": "本附录"
-    },
-    {
-      "source_index": 67,
-      "title": "ACCESS-CM2 SSP245 r5 副高流函数 EOF 与指数",
-      "repo_path": "figures/task7_wpsh_eof/access_ssp245_r5.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task7_wpsh_eof\\access_ssp245_r5.png",
-      "source_sha256": "73ac4728429fa9020fb0e6d61b89d024177a72c6c67a52560fee514a4c8ac362",
-      "image_size": [
-        2583,
-        1663
-      ],
-      "batch": "W：850 hPa 风场与流函数 EOF 分析",
-      "scope": "ACCESS r1、r2、r5，SSP245/SSP585；1900—2100 年，历史标准化基准 1900—2014 年。",
-      "note": "此指数衡量副高环流年际变率，与 Task 6 的 500 hPa 位相合成诊断不同。强事件为历史基准标准化指数超过 1.5。",
-      "figure_label": "图 A13",
-      "location": "本附录"
-    },
-    {
-      "source_index": 68,
-      "title": "ACCESS-CM2 SSP585 r1 副高流函数 EOF 与指数",
-      "repo_path": "figures/task7_wpsh_eof/access_ssp585_r1.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task7_wpsh_eof\\access_ssp585_r1.png",
-      "source_sha256": "402b7390de3ed3d0660f4afd08493c44de7e0648406ef5f20f7d46e7834ce6eb",
-      "image_size": [
-        2583,
-        1663
-      ],
-      "batch": "W：850 hPa 风场与流函数 EOF 分析",
-      "scope": "ACCESS r1、r2、r5，SSP245/SSP585；1900—2100 年，历史标准化基准 1900—2014 年。",
-      "note": "此指数衡量副高环流年际变率，与 Task 6 的 500 hPa 位相合成诊断不同。强事件为历史基准标准化指数超过 1.5。",
-      "figure_label": "图 A14",
-      "location": "本附录"
-    },
-    {
-      "source_index": 69,
-      "title": "ACCESS-CM2 SSP585 r2 副高流函数 EOF 与指数",
-      "repo_path": "figures/task7_wpsh_eof/access_ssp585_r2.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task7_wpsh_eof\\access_ssp585_r2.png",
-      "source_sha256": "7aeeca43a167e98ab1df1a7a4d4455affaed1aeac4133f99cbbd05c180784209",
-      "image_size": [
-        2583,
-        1663
-      ],
-      "batch": "W：850 hPa 风场与流函数 EOF 分析",
-      "scope": "ACCESS r1、r2、r5，SSP245/SSP585；1900—2100 年，历史标准化基准 1900—2014 年。",
-      "note": "此指数衡量副高环流年际变率，与 Task 6 的 500 hPa 位相合成诊断不同。强事件为历史基准标准化指数超过 1.5。",
-      "figure_label": "图 A15",
-      "location": "本附录"
-    },
-    {
-      "source_index": 70,
-      "title": "ACCESS-CM2 SSP585 r5 副高流函数 EOF 与指数",
-      "repo_path": "figures/task7_wpsh_eof/access_ssp585_r5.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task7_wpsh_eof\\access_ssp585_r5.png",
-      "source_sha256": "3e5eeffb78d2a51ba3f224e9585d9659a8aac41353d9342f96a389d7b486ea47",
-      "image_size": [
-        2583,
-        1663
-      ],
-      "batch": "W：850 hPa 风场与流函数 EOF 分析",
-      "scope": "ACCESS r1、r2、r5，SSP245/SSP585；1900—2100 年，历史标准化基准 1900—2014 年。",
-      "note": "此指数衡量副高环流年际变率，与 Task 6 的 500 hPa 位相合成诊断不同。强事件为历史基准标准化指数超过 1.5。",
-      "figure_label": "图 A16",
-      "location": "本附录"
-    },
-    {
-      "source_index": 72,
-      "title": "NCEP/NCAR 副高流函数 EOF 与强事件",
-      "repo_path": "figures/task7_wpsh_eof/ncep_1979_2020.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task7_wpsh_eof\\ncep_1979_2020.png",
-      "source_sha256": "94ab88925326a7bacdb563acb5f23acf3b231e3e26ebf6890519e6e8721f9225",
-      "image_size": [
-        2583,
-        1663
-      ],
-      "batch": "W：850 hPa 风场与流函数 EOF 分析",
-      "scope": "NCEP/NCAR 2.5° 全球 850 hPa 月风，1979—2020 年，共 42 个夏季。",
-      "note": "此指数衡量副高环流年际变率，与 Task 6 的 500 hPa 位相合成诊断不同。强事件为历史基准标准化指数超过 1.5。",
-      "figure_label": "图 A17",
+      "figure_label": "图 A01",
       "location": "本附录"
     },
     {
@@ -941,22 +804,6 @@
       "location": "正文"
     },
     {
-      "source_index": "M5",
-      "title": "时间尺度与滞后",
-      "repo_path": "figures/pdo_wpsh_mechanism/M5_Lag_and_decadal_sensitivity.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\pdo_wpsh_mechanism\\M5_Lag_and_decadal_sensitivity.png",
-      "source_sha256": "b8e1229d23a8519f9b21d3d126a479e8923defa462a0cba4c0c98c2f32db7799",
-      "image_size": [
-        3336,
-        1784
-      ],
-      "batch": "J: PDO-WPSH joint mechanism analysis 2026-11-29",
-      "scope": "Observations 1979-2014 / NCEP 1948-2014; ACCESS r1,r2,r5 historical and SSP245/585",
-      "note": "Statistical associations and sensitivity diagnostics; no identified PDO causal effect",
-      "figure_label": "图 M5",
-      "location": "本附录"
-    },
-    {
       "source_index": "M6",
       "title": "副高变率变化的置信区间",
       "repo_path": "figures/pdo_wpsh_mechanism/M6_Task7_change_uncertainty.png",
@@ -1008,5 +855,17 @@
       "figures/task1-4/report_access/Task4_T4-6_Composite_Difference_by_member.png",
       "figures/task1-4/report_access/Task4_T4-7-8_Composite_Difference_SSP_minus_Historical.png"
     ]
-  }
+  },
+  "appendix_selection": [
+    "figures/task7_wpsh_eof/access_overview.png",
+    "figures/pdo_wpsh_mechanism/M3_WPSH_regional_rainfall.png",
+    "figures/pdo_wpsh_mechanism/M6_Task7_change_uncertainty.png"
+  ],
+  "excluded_reference_figures": [
+    {
+      "repo_path": "微信图片_2026-09-07_140833_197.png",
+      "reason": "文献方法截图不是本项目结果；正文保留方法说明及论文引用。",
+      "retained_in_repository": true
+    }
+  ]
 }

@@ -14,24 +14,15 @@ from pdo_wpsh_mechanism import ROOT,OUT,WORK
 
 def main():
     figures=sorted((ROOT/'figures/pdo_wpsh_mechanism').glob('M*.png'))
-    titles=['PDO 与副高的直接关联','环流水汽与陆地降水回归','副高与区域降水',
-            'PDO 副高 降水统计路径','时滞与年代际敏感性','Task7变化的不确定性','分层水汽输送与辐合']
     manifest_path=ROOT/'results/report_figure_manifest_2026-11-23.json'
     manifest=json.loads(manifest_path.read_text(encoding='utf-8'))
-    existing={f['repo_path']:f for f in manifest['figures']}
-    manifest['figures']=[f for f in manifest['figures'] if '/pdo_wpsh_mechanism/' not in f['repo_path']]
-    for i,(p,title) in enumerate(zip(figures,titles),1):
+    # Refresh selected entries only: exporting must never restore excluded figures.
+    for entry in manifest['figures']:
+        if '/pdo_wpsh_mechanism/' not in entry['repo_path']:
+            continue
+        p=ROOT/entry['repo_path']
         with Image.open(p) as im:size=list(im.size)
-        entry=dict(source_index=f'M{i}',title=title,
-            repo_path=p.relative_to(ROOT).as_posix(),source_file=str(p),
-            source_sha256=hashlib.sha256(p.read_bytes()).hexdigest(),image_size=size,
-            batch='J: PDO-WPSH joint mechanism analysis 2026-11-29',
-            scope='Observations 1979-2014 / NCEP 1948-2014; ACCESS r1,r2,r5 historical and SSP245/585',
-            note='Statistical associations and sensitivity diagnostics; no identified PDO causal effect',figure_label=f'图 M{i}')
-        # Preserve curated report labels/titles and refresh image integrity fields.
-        entry.update(existing.get(entry['repo_path'], {}))
         entry.update(source_sha256=hashlib.sha256(p.read_bytes()).hexdigest(),image_size=size)
-        manifest['figures'].append(entry)
     main_text=(ROOT/'docs/Report_2026-11-23.md').read_text(encoding='utf-8')
     main_count=len(re.findall(r'^!\[',main_text,re.M))
     manifest.update(included_research_figures=len(manifest['figures']),main_figures=main_count,
@@ -46,7 +37,7 @@ def main():
     text=(ROOT/'docs/Report_2026-11-23.md').read_text(encoding='utf-8')
     chapter=text[text.index('### 8.3'):text.index('## 9　')]
     appendix=(ROOT/'docs/Report_figure_appendix_2026-11-23.md').read_text(encoding='utf-8')
-    appendix=appendix[appendix.index('## 新增机制检验图'):]
+    appendix=appendix[appendix.index('## 机制补充检验'):]
     body='# PDO 与副高 水汽和降水的联合机制检验\n\n2026 年 11 月 29 日计算结果与报告章节。\n\n'+chapter+'\n\n'+appendix
     body=body.replace('../figures/','figures/').replace('../results/','results/')
     body=body.replace('](Report_data_provenance_2026-11-23.md)','](https://github.com/xiruozhao170-crypto/Sandro/blob/main/docs/Report_data_provenance_2026-11-23.md)')

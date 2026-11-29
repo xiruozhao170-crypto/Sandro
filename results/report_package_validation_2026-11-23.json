@@ -1,18 +1,19 @@
 {
   "report_documents": 3,
-  "research_figures": 42,
-  "reference_figures": 1,
+  "research_figures": 25,
+  "reference_figures": 0,
   "main_figures": 22,
-  "appendix_research_figures": 20,
+  "appendix_research_figures": 3,
   "references": 25,
   "task1_4_selected_figures": {
     "MIROC6": 6,
     "ACCESS_CM2": 7
   },
   "all_task1_4_selected_figures_in_main_report": true,
+  "appendix_matches_curated_selection": true,
   "reader_facing_workflow_labels_removed": true,
   "conclusions_answer_four_research_questions": true,
-  "local_links_checked": 128,
+  "local_links_checked": 74,
   "all_figure_hashes_match": true,
   "inclusion_exclusion_rules_pass": true,
   "scope": "Artifact integrity; scientific evidence reviewed separately."
