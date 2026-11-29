@@ -38,13 +38,13 @@ def main():
     chapter=text[text.index('### 8.3'):text.index('## 9　')]
     conclusions=text[text.index('## 10　'):text.index('## 参考文献')]
     appendix=(ROOT/'docs/Report_figure_appendix_2026-11-23.md').read_text(encoding='utf-8')
-    appendix=appendix[appendix.index('## 机制补充检验'):]
-    body='# PDO 与副高 水汽和降水的联合机制检验\n\n2026 年 11 月 29 日计算结果与报告章节。\n\n'+chapter+'\n\n'+conclusions+'\n\n'+appendix
+    appendix=appendix[appendix.index('## 机制补充图'):]
+    body='# PDO 与副高 水汽和降水的机制分析\n\n2026 年 11 月 29 日计算结果与报告章节。\n\n'+chapter+'\n\n'+conclusions+'\n\n'+appendix
     body=body.replace('../figures/','figures/').replace('../results/','results/')
     body=body.replace('](Report_data_provenance_2026-11-23.md)','](https://github.com/xiruozhao170-crypto/Sandro/blob/main/docs/Report_data_provenance_2026-11-23.md)')
     html=markdown.markdown(body,extensions=['tables','fenced_code'])
     css='body{font:17px/1.8 "Microsoft YaHei",sans-serif;color:#20313d;max-width:1080px;margin:48px auto;padding:0 28px}h1,h2,h3{line-height:1.4;color:#164f6a}img{width:100%;height:auto}table{border-collapse:collapse;width:100%;font-size:15px}th,td{border:1px solid #ccd6dd;padding:8px}th{background:#edf3f6}a{color:#126c9e}code{font-size:14px}p{margin:1em 0}@media print{body{font-size:11pt;margin:0}h3{break-after:avoid}img,table{break-inside:avoid}}'
-    output='<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>PDO 副高机制检验</title><style>'+css+'</style></head><body>'+html+'</body></html>'
+    output='<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>PDO 副高机制分析</title><style>'+css+'</style></head><body>'+html+'</body></html>'
     (delivery/'PDO_WPSH_Report_20261129.html').write_text(output,encoding='utf-8')
     (delivery/'先读说明.txt').write_text('本文件夹包含 PDO—副高—水汽—降水新增机制检验。\n\n先打开 PDO_WPSH_Report_20261129.html，可直接阅读和复制报告章节。\nfigures 中有七张高清 PNG 和 PDF；results 中有逐年数据、全部统计和验证记录。\n完整项目报告：C:\\Users\\86133\\Sandro\\docs\\Report_2026-11-23.md\n\n主要发现：副高—西侧低层北向输送、辐合—长江降水有较强统计证据；近期 ERA5 副高—长江降水偏相关约 0.397。PDO—副高独立联系依赖时段和成员，尚不能写成已证实的因果链。长期低频负联系、时滞探索及不显著结果均已保留。\n',encoding='utf-8')
     # Failed downloads created in this task only; never touch original project inputs.

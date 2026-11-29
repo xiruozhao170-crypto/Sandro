@@ -34,6 +34,16 @@ def main():
         visible = re.sub(r'\]\([^)]+\)', ']', text)
         assert not re.search(r'\btask\s*[1-8]', visible, re.I), path
         assert not re.search(r'\b[MA]\d+\b', visible), path
+        navigation = re.findall(r'(?<!!)\[[^\]]*\]\(([^)]+)\)', text)
+        allowed_navigation = {
+            'Report_2026-11-23.md', 'Report_figure_appendix_2026-11-23.md',
+            'Report_data_provenance_2026-11-23.md',
+        }
+        assert set(navigation) <= allowed_navigation, (path, navigation)
+        assert not re.search(r'https?://', text), path
+        if path.name == 'Report_2026-11-23.md':
+            assert navigation == ['Report_figure_appendix_2026-11-23.md',
+                                  'Report_data_provenance_2026-11-23.md']
         assert all(line.count('**') % 2 == 0 for line in text.splitlines() if line.startswith('**图 '))
         for target in re.findall(r'!?\[[^\]]*\]\(([^)]+)\)', text):
             if target.startswith(('https://', 'http://', '#')):
@@ -121,6 +131,7 @@ def main():
               'conclusion_answers_start_with_numbers':True,
               'continuous_numeric_figure_labels':True,
               'proposal_based_summary_in_conclusions':True,
+              'main_navigation_limited_to_two_appendices':True,
               'local_links_checked':links_checked,'all_figure_hashes_match':True,
               'inclusion_exclusion_rules_pass':True,'scope':'Artifact integrity; scientific evidence reviewed separately.'}
     (ROOT/'results/report_package_validation_2026-11-23.json').write_text(json.dumps(result,indent=2)+'\n',encoding='utf-8')
