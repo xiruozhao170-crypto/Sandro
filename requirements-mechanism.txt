@@ -1,0 +1,4 @@
+-r requirements-wpsh.txt
+statsmodels>=0.14
+Markdown>=3.5
+Pillow>=10

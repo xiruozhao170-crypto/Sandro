@@ -1,0 +1,14 @@
+{
+  "twelve_cases_complete_and_same_year_aligned": true,
+  "preceding_DJF_label_and_three_month_requirement": true,
+  "rain_land_mask_all_cases_exact_2591_cells": 2591,
+  "vectorized_map_beta_and_HAC_p_match_statsmodels": true,
+  "linear_path_total_equals_direct_plus_product": 3.7470027000000005e-16,
+  "new_download_reproduces_original_NCEP_raw_streamfunction_max_abs": 0.0,
+  "long_vs_original_NCEP_PC_overlap_correlation": 0.9178788517374977,
+  "same_overlap_linear_detrend_PC_correlation": 0.9997765292163624,
+  "column_pressure_units_partial_layers_and_below_ground_exclusion": true,
+  "spherical_flux_convergence_matches_analytic_field": true,
+  "download_records": 35,
+  "all_passed": true
+}

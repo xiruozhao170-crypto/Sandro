@@ -1,0 +1,250 @@
+{
+  "inputs": [
+    {
+      "file": "E:\\Sandro Dachuang\\sst.mnmean.v4.nc",
+      "bytes": 52167702,
+      "mtime_ns": 1770263177870066000
+    },
+    {
+      "file": "E:\\Sandro Dachuang\\precip.mon.total.v2018.nc",
+      "bytes": 389813234,
+      "mtime_ns": 1770263136716366900
+    },
+    {
+      "file": "results\\task2_obs.nc",
+      "bytes": 178682,
+      "mtime_ns": 1794758914993298800
+    },
+    {
+      "file": "results\\task7_wpsh_eof\\era5_1979_2020.nc",
+      "bytes": 38362419,
+      "mtime_ns": 1794758916544466400
+    },
+    {
+      "file": "results\\task7_wpsh_eof\\ncep_1979_2020.nc",
+      "bytes": 570621,
+      "mtime_ns": 1794758916552496500
+    },
+    {
+      "file": "C:\\Users\\86133\\Sandro\\results\\pdo_wpsh_mechanism\\ncep_1948_2014.nc",
+      "bytes": 1327889,
+      "mtime_ns": 1795889511185614800
+    },
+    {
+      "file": "E:\\Sandro Dachuang\\ACCESS-CM2_data\\tos_Omon_ACCESS-CM2_historical_r1i1p1f1_gn_185001-201412.nc",
+      "bytes": 489195464,
+      "mtime_ns": 1787642669065379000
+    },
+    {
+      "file": "E:\\Sandro Dachuang\\ACCESS-CM2_data\\pr_Amon_ACCESS-CM2_historical_r1i1p1f1_gn_185001-201412.nc",
+      "bytes": 199620765,
+      "mtime_ns": 1787642516625558900
+    },
+    {
+      "file": "C:\\Users\\86133\\Sandro\\results\\task2_r1.nc",
+      "bytes": 178685,
+      "mtime_ns": 1794758914996693000
+    },
+    {
+      "file": "C:\\Users\\86133\\Sandro\\results\\task7_wpsh_eof\\access_ssp245_r1.nc",
+      "bytes": 13704258,
+      "mtime_ns": 1794758915220825000
+    },
+    {
+      "file": "E:\\Sandro Dachuang\\ACCESS-CM2_data\\tos_Omon_ACCESS-CM2_ssp245_r1i1p1f1_gn_201501-210012.nc",
+      "bytes": 256030654,
+      "mtime_ns": 1787642818744776800
+    },
+    {
+      "file": "E:\\Sandro Dachuang\\ACCESS-CM2_data\\pr_Amon_ACCESS-CM2_ssp245_r1i1p1f1_gn_201501-210012.nc",
+      "bytes": 104061533,
+      "mtime_ns": 1787642575135098800
+    },
+    {
+      "file": "C:\\Users\\86133\\Sandro\\results\\task4_ssp245_r1.nc",
+      "bytes": 169963,
+      "mtime_ns": 1794758915017554600
+    },
+    {
+      "file": "E:\\Sandro Dachuang\\ACCESS-CM2_data\\tos_Omon_ACCESS-CM2_ssp585_r1i1p1f1_gn_201501-210012.nc",
+      "bytes": 255914287,
+      "mtime_ns": 1787642905533406500
+    },
+    {
+      "file": "E:\\Sandro Dachuang\\ACCESS-CM2_data\\pr_Amon_ACCESS-CM2_ssp585_r1i1p1f1_gn_201501-210012.nc",
+      "bytes": 104072635,
+      "mtime_ns": 1787642608806087800
+    },
+    {
+      "file": "C:\\Users\\86133\\Sandro\\results\\task4_ssp585_r1.nc",
+      "bytes": 169963,
+      "mtime_ns": 1794758915029227300
+    },
+    {
+      "file": "C:\\Users\\86133\\Sandro\\results\\task7_wpsh_eof\\access_ssp585_r1.nc",
+      "bytes": 13704175,
+      "mtime_ns": 1794758915807630900
+    },
+    {
+      "file": "E:\\Sandro Dachuang\\ACCESS-CM2_data\\tos_Omon_ACCESS-CM2_historical_r2i1p1f1_gn_185001-201412.nc",
+      "bytes": 489157855,
+      "mtime_ns": 1787642701610799200
+    },
+    {
+      "file": "E:\\Sandro Dachuang\\ACCESS-CM2_data\\pr_Amon_ACCESS-CM2_historical_r2i1p1f1_gn_185001-201412.nc",
+      "bytes": 199603519,
+      "mtime_ns": 1787642529203210300
+    },
+    {
+      "file": "C:\\Users\\86133\\Sandro\\results\\task2_r2.nc",
+      "bytes": 178685,
+      "mtime_ns": 1794758915000036100
+    },
+    {
+      "file": "C:\\Users\\86133\\Sandro\\results\\task7_wpsh_eof\\access_ssp245_r2.nc",
+      "bytes": 13697577,
+      "mtime_ns": 1794758915417067400
+    },
+    {
+      "file": "E:\\Sandro Dachuang\\ACCESS-CM2_data\\tos_Omon_ACCESS-CM2_ssp245_r2i1p1f1_gn_201501-210012.nc",
+      "bytes": 256072372,
+      "mtime_ns": 1787642836167271100
+    },
+    {
+      "file": "E:\\Sandro Dachuang\\ACCESS-CM2_data\\pr_Amon_ACCESS-CM2_ssp245_r2i1p1f1_gn_201501-210012.nc",
+      "bytes": 104064122,
+      "mtime_ns": 1787642582031694500
+    },
+    {
+      "file": "C:\\Users\\86133\\Sandro\\results\\task4_ssp245_r2.nc",
+      "bytes": 169963,
+      "mtime_ns": 1794758915020199500
+    },
+    {
+      "file": "E:\\Sandro Dachuang\\ACCESS-CM2_data\\tos_Omon_ACCESS-CM2_ssp585_r2i1p1f1_gn_201501-210012.nc",
+      "bytes": 255965946,
+      "mtime_ns": 1787642922518444200
+    },
+    {
+      "file": "E:\\Sandro Dachuang\\ACCESS-CM2_data\\pr_Amon_ACCESS-CM2_ssp585_r2i1p1f1_gn_201501-210012.nc",
+      "bytes": 104071462,
+      "mtime_ns": 1787642615820595400
+    },
+    {
+      "file": "C:\\Users\\86133\\Sandro\\results\\task4_ssp585_r2.nc",
+      "bytes": 169963,
+      "mtime_ns": 1794758915031738700
+    },
+    {
+      "file": "C:\\Users\\86133\\Sandro\\results\\task7_wpsh_eof\\access_ssp585_r2.nc",
+      "bytes": 13677440,
+      "mtime_ns": 1794758916009952300
+    },
+    {
+      "file": "E:\\Sandro Dachuang\\ACCESS-CM2_data\\tos_Omon_ACCESS-CM2_historical_r5i1p1f1_gn_185001-201412.nc",
+      "bytes": 489270456,
+      "mtime_ns": 1787642801097464700
+    },
+    {
+      "file": "E:\\Sandro Dachuang\\ACCESS-CM2_data\\pr_Amon_ACCESS-CM2_historical_r5i1p1f1_gn_185001-201412.nc",
+      "bytes": 199608307,
+      "mtime_ns": 1787642568459562100
+    },
+    {
+      "file": "C:\\Users\\86133\\Sandro\\results\\task2_r5.nc",
+      "bytes": 178685,
+      "mtime_ns": 1794758915009818300
+    },
+    {
+      "file": "C:\\Users\\86133\\Sandro\\results\\task7_wpsh_eof\\access_ssp245_r5.nc",
+      "bytes": 13715133,
+      "mtime_ns": 1794758915607791700
+    },
+    {
+      "file": "E:\\Sandro Dachuang\\ACCESS-CM2_data\\tos_Omon_ACCESS-CM2_ssp245_r5i1p1f1_gn_201501-210012.nc",
+      "bytes": 256045494,
+      "mtime_ns": 1787642888203944100
+    },
+    {
+      "file": "E:\\Sandro Dachuang\\ACCESS-CM2_data\\pr_Amon_ACCESS-CM2_ssp245_r5i1p1f1_gn_201501-210012.nc",
+      "bytes": 104059371,
+      "mtime_ns": 1787642602175715700
+    },
+    {
+      "file": "C:\\Users\\86133\\Sandro\\results\\task4_ssp245_r5.nc",
+      "bytes": 169963,
+      "mtime_ns": 1794758915027205100
+    },
+    {
+      "file": "E:\\Sandro Dachuang\\ACCESS-CM2_data\\tos_Omon_ACCESS-CM2_ssp585_r5i1p1f1_gn_201501-210012.nc",
+      "bytes": 255960901,
+      "mtime_ns": 1787642973329920500
+    },
+    {
+      "file": "E:\\Sandro Dachuang\\ACCESS-CM2_data\\pr_Amon_ACCESS-CM2_ssp585_r5i1p1f1_gn_201501-210012.nc",
+      "bytes": 104064552,
+      "mtime_ns": 1787642636335581600
+    },
+    {
+      "file": "C:\\Users\\86133\\Sandro\\results\\task4_ssp585_r5.nc",
+      "bytes": 169963,
+      "mtime_ns": 1794758915037950500
+    },
+    {
+      "file": "C:\\Users\\86133\\Sandro\\results\\task7_wpsh_eof\\access_ssp585_r5.nc",
+      "bytes": 13697226,
+      "mtime_ns": 1794758916233997500
+    }
+  ],
+  "rain_regions": {
+    "yangtze": [
+      27,
+      33,
+      110,
+      122
+    ],
+    "south_china": [
+      20,
+      27,
+      105,
+      120
+    ],
+    "north_china": [
+      33,
+      40,
+      110,
+      120
+    ],
+    "east_china": [
+      15,
+      45,
+      100,
+      130
+    ]
+  },
+  "sst_regions": {
+    "nino34": [
+      -5,
+      5,
+      190,
+      240
+    ],
+    "nino4": [
+      -5,
+      5,
+      160,
+      210
+    ],
+    "tio": [
+      -20,
+      20,
+      40,
+      100
+    ]
+  },
+  "rain_units": "mm/day; equal-weight mean of June July August rates; GPCC land cells only",
+  "sst_weights": "cos(latitude) on ERSST; spherical local-coordinate Jacobian on ACCESS native curvilinear grid",
+  "pdo": "Existing task2/task4 EOF1 PC, not recomputed or mode-searched",
+  "historical_wpsh": "Existing Task7 SSP245 concatenated-fit historical section; SSP585-fit historical section sensitivity required",
+  "preparation": "Raw regional SST seasonal means; standardized and linearly detrended within each statistical analysis window later"
+}

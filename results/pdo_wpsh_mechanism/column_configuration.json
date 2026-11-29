@@ -1,0 +1,5 @@
+{
+  "pressure_integral": "Surface to 300 hPa; trapezoidal layers; lowest above-ground value fills partial surface layer",
+  "transport": "Products of monthly mean specific humidity and winds; excludes submonthly eddies",
+  "convergence": "-divergence on sphere, centered finite differences; mm/day; no evaporation or storage closure"
+}

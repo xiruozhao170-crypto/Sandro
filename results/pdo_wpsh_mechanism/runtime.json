@@ -1,0 +1,15 @@
+{
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "packages": {
+    "numpy": "2.1.3",
+    "scipy": "1.15.3",
+    "pandas": "2.2.3",
+    "xarray": "2025.4.0",
+    "netCDF4": "1.7.4",
+    "statsmodels": "0.14.4",
+    "matplotlib": "3.10.0",
+    "cartopy": "0.25.0"
+  },
+  "skyborn": "0.4.5, isolated E:/Sandro Dachuang/pdo_wpsh_mechanism_20261129/python_packages"
+}

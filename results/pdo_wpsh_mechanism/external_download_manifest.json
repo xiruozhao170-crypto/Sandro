@@ -1,0 +1,294 @@
+[
+  {
+    "path": "E:\\Sandro Dachuang\\pdo_wpsh_mechanism_20261129\\data\\ncep_shum_850_1948_2014.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/ncep.reanalysis.derived/pressure/shum.mon.mean.nc?var=shum&north=50&south=0&west=90&east=160&horizStride=1&vertCoord=850&timeStride=1&time_start=1948-01-01T00%3A00%3A00Z&time_end=2014-12-01T00%3A00%3A00Z&accept=netcdf4",
+    "bytes": 1388404,
+    "sha256": "43950f69c3a5600e25de8810fa1abb1f86d0010bc7ff8854c39987196301ec6f",
+    "units": "grams/kg"
+  },
+  {
+    "path": "E:\\Sandro Dachuang\\pdo_wpsh_mechanism_20261129\\data\\column\\ncep_uwnd_1000_1948_2014.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/ncep.reanalysis.derived/pressure/uwnd.mon.mean.nc?var=uwnd&north=50&south=0&west=90&east=160&horizStride=1&timeStride=1&time_start=1948-01-01T00%3A00%3A00Z&time_end=2014-12-01T00%3A00%3A00Z&accept=netcdf4&vertCoord=1000",
+    "bytes": 1171568,
+    "sha256": "3d7476fcc516c3526855cb33c8749f4c89219a2e30f303ee7a3760dd046b347b",
+    "variable": "uwnd",
+    "pressure_hPa": 1000,
+    "units": "m/s"
+  },
+  {
+    "path": "E:\\Sandro Dachuang\\pdo_wpsh_mechanism_20261129\\data\\column\\ncep_uwnd_925_1948_2014.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/ncep.reanalysis.derived/pressure/uwnd.mon.mean.nc?var=uwnd&north=50&south=0&west=90&east=160&horizStride=1&timeStride=1&time_start=1948-01-01T00%3A00%3A00Z&time_end=2014-12-01T00%3A00%3A00Z&accept=netcdf4&vertCoord=925",
+    "bytes": 1197712,
+    "sha256": "b561f997eec3301baafe666e1d75b987e0f6886cb576c73dba2c5e83d2d34562",
+    "variable": "uwnd",
+    "pressure_hPa": 925,
+    "units": "m/s"
+  },
+  {
+    "path": "E:\\Sandro Dachuang\\pdo_wpsh_mechanism_20261129\\data\\column\\ncep_uwnd_850_1948_2014.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/ncep.reanalysis.derived/pressure/uwnd.mon.mean.nc?var=uwnd&north=50&south=0&west=90&east=160&horizStride=1&timeStride=1&time_start=1948-01-01T00%3A00%3A00Z&time_end=2014-12-01T00%3A00%3A00Z&accept=netcdf4&vertCoord=850",
+    "bytes": 1199804,
+    "sha256": "e02f5e07b3134ee334739b48a42f1edc3fd5cd48194a5e4d5a133dacfc43ce6c",
+    "variable": "uwnd",
+    "pressure_hPa": 850,
+    "units": "m/s"
+  },
+  {
+    "path": "E:\\Sandro Dachuang\\pdo_wpsh_mechanism_20261129\\data\\column\\ncep_uwnd_700_1948_2014.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/ncep.reanalysis.derived/pressure/uwnd.mon.mean.nc?var=uwnd&north=50&south=0&west=90&east=160&horizStride=1&timeStride=1&time_start=1948-01-01T00%3A00%3A00Z&time_end=2014-12-01T00%3A00%3A00Z&accept=netcdf4&vertCoord=700",
+    "bytes": 1201128,
+    "sha256": "2fb1e49b091ad07da868ba3f93f394d5da57f3aaa865a6157b3e1dba35418a51",
+    "variable": "uwnd",
+    "pressure_hPa": 700,
+    "units": "m/s"
+  },
+  {
+    "path": "E:\\Sandro Dachuang\\pdo_wpsh_mechanism_20261129\\data\\column\\ncep_uwnd_600_1948_2014.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/ncep.reanalysis.derived/pressure/uwnd.mon.mean.nc?var=uwnd&north=50&south=0&west=90&east=160&horizStride=1&timeStride=1&time_start=1948-01-01T00%3A00%3A00Z&time_end=2014-12-01T00%3A00%3A00Z&accept=netcdf4&vertCoord=600",
+    "bytes": 1206145,
+    "sha256": "abdd271e0c018b7c37f4c2df3de09b7b79e9dfdf819ab3d73552498eafc40a73",
+    "variable": "uwnd",
+    "pressure_hPa": 600,
+    "units": "m/s"
+  },
+  {
+    "path": "E:\\Sandro Dachuang\\pdo_wpsh_mechanism_20261129\\data\\column\\ncep_uwnd_500_1948_2014.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/ncep.reanalysis.derived/pressure/uwnd.mon.mean.nc?var=uwnd&north=50&south=0&west=90&east=160&horizStride=1&timeStride=1&time_start=1948-01-01T00%3A00%3A00Z&time_end=2014-12-01T00%3A00%3A00Z&accept=netcdf4&vertCoord=500",
+    "bytes": 1203809,
+    "sha256": "23b499c16bb77968230e908c31ae515d2a8a47a9e71e6775083f86664ae71686",
+    "variable": "uwnd",
+    "pressure_hPa": 500,
+    "units": "m/s"
+  },
+  {
+    "path": "E:\\Sandro Dachuang\\pdo_wpsh_mechanism_20261129\\data\\column\\ncep_uwnd_400_1948_2014.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/ncep.reanalysis.derived/pressure/uwnd.mon.mean.nc?var=uwnd&north=50&south=0&west=90&east=160&horizStride=1&timeStride=1&time_start=1948-01-01T00%3A00%3A00Z&time_end=2014-12-01T00%3A00%3A00Z&accept=netcdf4&vertCoord=400",
+    "bytes": 1198257,
+    "sha256": "10a891653393544da238ebd8eee5f9c87d4edf0484d4ff26b57fe0f121a6f6c1",
+    "variable": "uwnd",
+    "pressure_hPa": 400,
+    "units": "m/s"
+  },
+  {
+    "path": "E:\\Sandro Dachuang\\pdo_wpsh_mechanism_20261129\\data\\column\\ncep_uwnd_300_1948_2014.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/ncep.reanalysis.derived/pressure/uwnd.mon.mean.nc?var=uwnd&north=50&south=0&west=90&east=160&horizStride=1&timeStride=1&time_start=1948-01-01T00%3A00%3A00Z&time_end=2014-12-01T00%3A00%3A00Z&accept=netcdf4&vertCoord=300",
+    "bytes": 1210121,
+    "sha256": "f3d2010d0edaa08605184800b34594b8b1d420c71da2b9e4f75f28520177d5b5",
+    "variable": "uwnd",
+    "pressure_hPa": 300,
+    "units": "m/s"
+  },
+  {
+    "path": "E:\\Sandro Dachuang\\pdo_wpsh_mechanism_20261129\\data\\column\\ncep_vwnd_1000_1948_2014.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/ncep.reanalysis.derived/pressure/vwnd.mon.mean.nc?var=vwnd&north=50&south=0&west=90&east=160&horizStride=1&timeStride=1&time_start=1948-01-01T00%3A00%3A00Z&time_end=2014-12-01T00%3A00%3A00Z&accept=netcdf4&vertCoord=1000",
+    "bytes": 1158198,
+    "sha256": "76fb3ba348cfd251ada84efaac265cd3a0b648ac01167b3b4dce3532bfbd6963",
+    "variable": "vwnd",
+    "pressure_hPa": 1000,
+    "units": "m/s"
+  },
+  {
+    "path": "E:\\Sandro Dachuang\\pdo_wpsh_mechanism_20261129\\data\\column\\ncep_vwnd_925_1948_2014.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/ncep.reanalysis.derived/pressure/vwnd.mon.mean.nc?var=vwnd&north=50&south=0&west=90&east=160&horizStride=1&timeStride=1&time_start=1948-01-01T00%3A00%3A00Z&time_end=2014-12-01T00%3A00%3A00Z&accept=netcdf4&vertCoord=925",
+    "bytes": 1163141,
+    "sha256": "79297781990e85be8273cb769863d54d8596f43401e81f7a8b8bda2e8c990a44",
+    "variable": "vwnd",
+    "pressure_hPa": 925,
+    "units": "m/s"
+  },
+  {
+    "path": "E:\\Sandro Dachuang\\pdo_wpsh_mechanism_20261129\\data\\column\\ncep_vwnd_850_1948_2014.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/ncep.reanalysis.derived/pressure/vwnd.mon.mean.nc?var=vwnd&north=50&south=0&west=90&east=160&horizStride=1&timeStride=1&time_start=1948-01-01T00%3A00%3A00Z&time_end=2014-12-01T00%3A00%3A00Z&accept=netcdf4&vertCoord=850",
+    "bytes": 1155060,
+    "sha256": "86509573a70ccdf4e4ae6bc8783d20ffb234deb870a3a77d83727528f83cebae",
+    "variable": "vwnd",
+    "pressure_hPa": 850,
+    "units": "m/s"
+  },
+  {
+    "path": "E:\\Sandro Dachuang\\pdo_wpsh_mechanism_20261129\\data\\column\\ncep_vwnd_700_1948_2014.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/ncep.reanalysis.derived/pressure/vwnd.mon.mean.nc?var=vwnd&north=50&south=0&west=90&east=160&horizStride=1&timeStride=1&time_start=1948-01-01T00%3A00%3A00Z&time_end=2014-12-01T00%3A00%3A00Z&accept=netcdf4&vertCoord=700",
+    "bytes": 1150648,
+    "sha256": "e945e92bc94dba7c568a865259959a66192f9cfcd72aeb074dfe08aef462cdea",
+    "variable": "vwnd",
+    "pressure_hPa": 700,
+    "units": "m/s"
+  },
+  {
+    "path": "E:\\Sandro Dachuang\\pdo_wpsh_mechanism_20261129\\data\\column\\ncep_vwnd_600_1948_2014.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/ncep.reanalysis.derived/pressure/vwnd.mon.mean.nc?var=vwnd&north=50&south=0&west=90&east=160&horizStride=1&timeStride=1&time_start=1948-01-01T00%3A00%3A00Z&time_end=2014-12-01T00%3A00%3A00Z&accept=netcdf4&vertCoord=600",
+    "bytes": 1150220,
+    "sha256": "99dbda520aa6f2fa5f666518679cbcb91f7b110be3c760f0e6eae1156e11123c",
+    "variable": "vwnd",
+    "pressure_hPa": 600,
+    "units": "m/s"
+  },
+  {
+    "path": "E:\\Sandro Dachuang\\pdo_wpsh_mechanism_20261129\\data\\column\\ncep_vwnd_500_1948_2014.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/ncep.reanalysis.derived/pressure/vwnd.mon.mean.nc?var=vwnd&north=50&south=0&west=90&east=160&horizStride=1&timeStride=1&time_start=1948-01-01T00%3A00%3A00Z&time_end=2014-12-01T00%3A00%3A00Z&accept=netcdf4&vertCoord=500",
+    "bytes": 1155755,
+    "sha256": "116039a597355d541ae682669bbf81490f3a40068de675d0fba6f4e9a91d413a",
+    "variable": "vwnd",
+    "pressure_hPa": 500,
+    "units": "m/s"
+  },
+  {
+    "path": "E:\\Sandro Dachuang\\pdo_wpsh_mechanism_20261129\\data\\column\\ncep_vwnd_400_1948_2014.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/ncep.reanalysis.derived/pressure/vwnd.mon.mean.nc?var=vwnd&north=50&south=0&west=90&east=160&horizStride=1&timeStride=1&time_start=1948-01-01T00%3A00%3A00Z&time_end=2014-12-01T00%3A00%3A00Z&accept=netcdf4&vertCoord=400",
+    "bytes": 1164127,
+    "sha256": "64cdc119c480401182aa927c82a0a1f7bd0ef747241b59882bcc8f0ad31940d0",
+    "variable": "vwnd",
+    "pressure_hPa": 400,
+    "units": "m/s"
+  },
+  {
+    "path": "E:\\Sandro Dachuang\\pdo_wpsh_mechanism_20261129\\data\\column\\ncep_vwnd_300_1948_2014.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/ncep.reanalysis.derived/pressure/vwnd.mon.mean.nc?var=vwnd&north=50&south=0&west=90&east=160&horizStride=1&timeStride=1&time_start=1948-01-01T00%3A00%3A00Z&time_end=2014-12-01T00%3A00%3A00Z&accept=netcdf4&vertCoord=300",
+    "bytes": 1179061,
+    "sha256": "d53db5b6014dc5ec105059b41612047dac8e6442eba866dd0f6373e7b898ffa4",
+    "variable": "vwnd",
+    "pressure_hPa": 300,
+    "units": "m/s"
+  },
+  {
+    "path": "E:\\Sandro Dachuang\\pdo_wpsh_mechanism_20261129\\data\\column\\ncep_shum_1000_1948_2014.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/ncep.reanalysis.derived/pressure/shum.mon.mean.nc?var=shum&north=50&south=0&west=90&east=160&horizStride=1&timeStride=1&time_start=1948-01-01T00%3A00%3A00Z&time_end=2014-12-01T00%3A00%3A00Z&accept=netcdf4&vertCoord=1000",
+    "bytes": 1381137,
+    "sha256": "f9c3d5aae3c45a7394d2590d0d44714b2dfc7d6415782c15d6e15ce914193b36",
+    "variable": "shum",
+    "pressure_hPa": 1000,
+    "units": "grams/kg"
+  },
+  {
+    "path": "E:\\Sandro Dachuang\\pdo_wpsh_mechanism_20261129\\data\\column\\ncep_shum_925_1948_2014.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/ncep.reanalysis.derived/pressure/shum.mon.mean.nc?var=shum&north=50&south=0&west=90&east=160&horizStride=1&timeStride=1&time_start=1948-01-01T00%3A00%3A00Z&time_end=2014-12-01T00%3A00%3A00Z&accept=netcdf4&vertCoord=925",
+    "bytes": 1402526,
+    "sha256": "b70fd41659fb121c16c8d715b4bef3c683c02f6e608a762d35db628e27d8a21c",
+    "variable": "shum",
+    "pressure_hPa": 925,
+    "units": "grams/kg"
+  },
+  {
+    "path": "E:\\Sandro Dachuang\\pdo_wpsh_mechanism_20261129\\data\\column\\ncep_shum_850_1948_2014.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/ncep.reanalysis.derived/pressure/shum.mon.mean.nc?var=shum&north=50&south=0&west=90&east=160&horizStride=1&timeStride=1&time_start=1948-01-01T00%3A00%3A00Z&time_end=2014-12-01T00%3A00%3A00Z&accept=netcdf4&vertCoord=850",
+    "bytes": 1388404,
+    "sha256": "1ae9d55b84f2dfa49a7593e791acba1cd76baf251d4b391aa6f7948cfccdbf8b",
+    "variable": "shum",
+    "pressure_hPa": 850,
+    "units": "grams/kg"
+  },
+  {
+    "path": "E:\\Sandro Dachuang\\pdo_wpsh_mechanism_20261129\\data\\column\\ncep_shum_700_1948_2014.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/ncep.reanalysis.derived/pressure/shum.mon.mean.nc?var=shum&north=50&south=0&west=90&east=160&horizStride=1&timeStride=1&time_start=1948-01-01T00%3A00%3A00Z&time_end=2014-12-01T00%3A00%3A00Z&accept=netcdf4&vertCoord=700",
+    "bytes": 1364671,
+    "sha256": "c9d6da4ec4f9111b7599cb786dfebfc386f2be8cfc7feffff483232581e412d7",
+    "variable": "shum",
+    "pressure_hPa": 700,
+    "units": "grams/kg"
+  },
+  {
+    "path": "E:\\Sandro Dachuang\\pdo_wpsh_mechanism_20261129\\data\\column\\ncep_shum_600_1948_2014.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/ncep.reanalysis.derived/pressure/shum.mon.mean.nc?var=shum&north=50&south=0&west=90&east=160&horizStride=1&timeStride=1&time_start=1948-01-01T00%3A00%3A00Z&time_end=2014-12-01T00%3A00%3A00Z&accept=netcdf4&vertCoord=600",
+    "bytes": 1332157,
+    "sha256": "bbf9dcbdc40e98519922c0865289552e0093747f546ca307f62fccb26fa4c046",
+    "variable": "shum",
+    "pressure_hPa": 600,
+    "units": "grams/kg"
+  },
+  {
+    "path": "E:\\Sandro Dachuang\\pdo_wpsh_mechanism_20261129\\data\\column\\ncep_shum_500_1948_2014.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/ncep.reanalysis.derived/pressure/shum.mon.mean.nc?var=shum&north=50&south=0&west=90&east=160&horizStride=1&timeStride=1&time_start=1948-01-01T00%3A00%3A00Z&time_end=2014-12-01T00%3A00%3A00Z&accept=netcdf4&vertCoord=500",
+    "bytes": 1307682,
+    "sha256": "67ea40a6bc39c5a14c36b9c91bf9f75cb31c654f5ab52b96e354d313d4380560",
+    "variable": "shum",
+    "pressure_hPa": 500,
+    "units": "grams/kg"
+  },
+  {
+    "path": "E:\\Sandro Dachuang\\pdo_wpsh_mechanism_20261129\\data\\column\\ncep_shum_400_1948_2014.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/ncep.reanalysis.derived/pressure/shum.mon.mean.nc?var=shum&north=50&south=0&west=90&east=160&horizStride=1&timeStride=1&time_start=1948-01-01T00%3A00%3A00Z&time_end=2014-12-01T00%3A00%3A00Z&accept=netcdf4&vertCoord=400",
+    "bytes": 1250989,
+    "sha256": "a3bcd8656b606e44213f4dcd787a082cd89e5c84299d5fc8e2cc73971c8ce2a2",
+    "variable": "shum",
+    "pressure_hPa": 400,
+    "units": "grams/kg"
+  },
+  {
+    "path": "E:\\Sandro Dachuang\\pdo_wpsh_mechanism_20261129\\data\\column\\ncep_shum_300_1948_2014.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/ncep.reanalysis.derived/pressure/shum.mon.mean.nc?var=shum&north=50&south=0&west=90&east=160&horizStride=1&timeStride=1&time_start=1948-01-01T00%3A00%3A00Z&time_end=2014-12-01T00%3A00%3A00Z&accept=netcdf4&vertCoord=300",
+    "bytes": 1156223,
+    "sha256": "20e2479ef3d6f43c7b2d0105cc0fcb7ff35e1df1755baacbeb7e58a4cf3da94e",
+    "variable": "shum",
+    "pressure_hPa": 300,
+    "units": "grams/kg"
+  },
+  {
+    "path": "E:\\Sandro Dachuang\\pdo_wpsh_mechanism_20261129\\data\\column\\ncep_pres_surface_1948_2014.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/ncep.reanalysis.derived/surface/pres.sfc.mon.mean.nc?var=pres&north=50&south=0&west=90&east=160&horizStride=1&timeStride=1&time_start=1948-01-01T00%3A00%3A00Z&time_end=2014-12-01T00%3A00%3A00Z&accept=netcdf4",
+    "bytes": 1161388,
+    "sha256": "53ec79c63e1772bb8a58c77c6aaa9e73d7f61cf44cf742bed4247c2dcc85655b",
+    "variable": "pres",
+    "pressure_hPa": null,
+    "units": "millibars"
+  },
+  {
+    "file": "ncep_uwnd_850_1948_1969.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/ncep.reanalysis.derived/pressure/uwnd.mon.mean.nc?var=uwnd&north=90&south=-90&west=0&east=357.5&horizStride=1&vertCoord=850&timeStride=1&time_start=1948-01-01T00%3A00%3A00Z&time_end=1969-12-01T00%3A00%3A00Z&accept=netcdf4",
+    "sha256": "82c9c55aa3363e6687540010d54bb0b688dc02d0c86f50e76d9c831a0cc0f67a",
+    "source": "NCEP/NCAR Reanalysis 1",
+    "pressure_hPa": 850
+  },
+  {
+    "file": "ncep_vwnd_850_1948_1969.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/ncep.reanalysis.derived/pressure/vwnd.mon.mean.nc?var=vwnd&north=90&south=-90&west=0&east=357.5&horizStride=1&vertCoord=850&timeStride=1&time_start=1948-01-01T00%3A00%3A00Z&time_end=1969-12-01T00%3A00%3A00Z&accept=netcdf4",
+    "sha256": "ea8603ab022f5b512a3d1b3e1d1407f451371120d28d2279dad7a5f524ee9391",
+    "source": "NCEP/NCAR Reanalysis 1",
+    "pressure_hPa": 850
+  },
+  {
+    "file": "ncep_uwnd_850_1970_1991.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/ncep.reanalysis.derived/pressure/uwnd.mon.mean.nc?var=uwnd&north=90&south=-90&west=0&east=357.5&horizStride=1&vertCoord=850&timeStride=1&time_start=1970-01-01T00%3A00%3A00Z&time_end=1991-12-01T00%3A00%3A00Z&accept=netcdf4",
+    "sha256": "bc21304cf6f568d44bf3753e91f174e2bc5a925c07805c2f8a4fada10dd2b48f",
+    "source": "NCEP/NCAR Reanalysis 1",
+    "pressure_hPa": 850
+  },
+  {
+    "file": "ncep_vwnd_850_1970_1991.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/ncep.reanalysis.derived/pressure/vwnd.mon.mean.nc?var=vwnd&north=90&south=-90&west=0&east=357.5&horizStride=1&vertCoord=850&timeStride=1&time_start=1970-01-01T00%3A00%3A00Z&time_end=1991-12-01T00%3A00%3A00Z&accept=netcdf4",
+    "sha256": "d45f875c9419cab312466277f1e82d611fa02558550804af50ffa3a9dfbc62b1",
+    "source": "NCEP/NCAR Reanalysis 1",
+    "pressure_hPa": 850
+  },
+  {
+    "file": "ncep_uwnd_850_1992_2014.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/ncep.reanalysis.derived/pressure/uwnd.mon.mean.nc?var=uwnd&north=90&south=-90&west=0&east=357.5&horizStride=1&vertCoord=850&timeStride=1&time_start=1992-01-01T00%3A00%3A00Z&time_end=2014-12-01T00%3A00%3A00Z&accept=netcdf4",
+    "sha256": "76a685fc91c8cec30695077b37cae91fc7910f19d77cd0cbfafa7e872f804344",
+    "source": "NCEP/NCAR Reanalysis 1",
+    "pressure_hPa": 850
+  },
+  {
+    "file": "ncep_vwnd_850_1992_2014.nc",
+    "url": "https://psl.noaa.gov/thredds/ncss/grid/Datasets/ncep.reanalysis.derived/pressure/vwnd.mon.mean.nc?var=vwnd&north=90&south=-90&west=0&east=357.5&horizStride=1&vertCoord=850&timeStride=1&time_start=1992-01-01T00%3A00%3A00Z&time_end=2014-12-01T00%3A00%3A00Z&accept=netcdf4",
+    "sha256": "a62f409b674c8712858b85825de1fcc6cb7af96e9e9d303fa6d8be72c5e85a66",
+    "source": "NCEP/NCAR Reanalysis 1",
+    "pressure_hPa": 850
+  },
+  {
+    "path": "E:\\Sandro Dachuang\\pdo_wpsh_mechanism_20261129\\papers\\Newman_2016_PDO_revisited.pdf",
+    "url": "https://repository.library.noaa.gov/view/noaa/14591/noaa_14591_DS1.pdf",
+    "bytes": 6085714,
+    "sha256": "59aa47fd6675e1ef011cd13395a27f5de1c31ef16f2c9852d98953ab5ee17240"
+  },
+  {
+    "path": "E:\\Sandro Dachuang\\pdo_wpsh_mechanism_20261129\\papers\\Xie_2016_IPOC_review.pdf",
+    "url": "https://iprc.soest.hawaii.edu/users/xie/IPOC-2016.pdf",
+    "bytes": 2206350,
+    "sha256": "d9efa7c8f579c78c6d3eb0bcb1cad8fd691b43f4f4809ee1e422d1db337e53b9"
+  },
+  {
+    "path": "E:\\Sandro Dachuang\\pdo_wpsh_mechanism_20261129\\papers\\Yang_2022_WPSH.pdf",
+    "url": "https://hg.iap.ac.cn/ueditor/php/upload/file/20220601/1654044529772698.pdf",
+    "bytes": 19088363,
+    "sha256": "eee23822c758e24bfc48736ca6240c375632a2440d2f656062bc4f9203d242f6"
+  }
+]

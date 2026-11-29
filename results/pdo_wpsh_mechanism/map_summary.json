@@ -1,0 +1,128 @@
+[
+  {
+    "case": "obs_era5",
+    "predictor": "pdo",
+    "valid_land_cells": 2591,
+    "fdr05_cells": 22,
+    "raw_p05_cells": 226
+  },
+  {
+    "case": "obs_era5",
+    "predictor": "wpsh",
+    "valid_land_cells": 2591,
+    "fdr05_cells": 10,
+    "raw_p05_cells": 261
+  },
+  {
+    "case": "obs_era5",
+    "predictor": "pdo_given_wpsh",
+    "valid_land_cells": 2591,
+    "fdr05_cells": 28,
+    "raw_p05_cells": 254
+  },
+  {
+    "case": "obs_ncep",
+    "predictor": "pdo",
+    "valid_land_cells": 2591,
+    "fdr05_cells": 22,
+    "raw_p05_cells": 226
+  },
+  {
+    "case": "obs_ncep",
+    "predictor": "wpsh",
+    "valid_land_cells": 2591,
+    "fdr05_cells": 0,
+    "raw_p05_cells": 227
+  },
+  {
+    "case": "obs_ncep",
+    "predictor": "pdo_given_wpsh",
+    "valid_land_cells": 2591,
+    "fdr05_cells": 23,
+    "raw_p05_cells": 254
+  },
+  {
+    "case": "obs_ncep_long",
+    "predictor": "pdo",
+    "valid_land_cells": 2591,
+    "fdr05_cells": 0,
+    "raw_p05_cells": 325
+  },
+  {
+    "case": "obs_ncep_long",
+    "predictor": "wpsh",
+    "valid_land_cells": 2591,
+    "fdr05_cells": 1,
+    "raw_p05_cells": 145
+  },
+  {
+    "case": "obs_ncep_long",
+    "predictor": "pdo_given_wpsh",
+    "valid_land_cells": 2591,
+    "fdr05_cells": 0,
+    "raw_p05_cells": 298
+  },
+  {
+    "case": "access_historical_r1",
+    "predictor": "pdo",
+    "valid_land_cells": 2591,
+    "fdr05_cells": 110,
+    "raw_p05_cells": 506
+  },
+  {
+    "case": "access_historical_r1",
+    "predictor": "wpsh",
+    "valid_land_cells": 2591,
+    "fdr05_cells": 601,
+    "raw_p05_cells": 830
+  },
+  {
+    "case": "access_historical_r1",
+    "predictor": "pdo_given_wpsh",
+    "valid_land_cells": 2591,
+    "fdr05_cells": 107,
+    "raw_p05_cells": 449
+  },
+  {
+    "case": "access_historical_r2",
+    "predictor": "pdo",
+    "valid_land_cells": 2591,
+    "fdr05_cells": 70,
+    "raw_p05_cells": 492
+  },
+  {
+    "case": "access_historical_r2",
+    "predictor": "wpsh",
+    "valid_land_cells": 2591,
+    "fdr05_cells": 506,
+    "raw_p05_cells": 835
+  },
+  {
+    "case": "access_historical_r2",
+    "predictor": "pdo_given_wpsh",
+    "valid_land_cells": 2591,
+    "fdr05_cells": 0,
+    "raw_p05_cells": 436
+  },
+  {
+    "case": "access_historical_r5",
+    "predictor": "pdo",
+    "valid_land_cells": 2591,
+    "fdr05_cells": 0,
+    "raw_p05_cells": 380
+  },
+  {
+    "case": "access_historical_r5",
+    "predictor": "wpsh",
+    "valid_land_cells": 2591,
+    "fdr05_cells": 98,
+    "raw_p05_cells": 632
+  },
+  {
+    "case": "access_historical_r5",
+    "predictor": "pdo_given_wpsh",
+    "valid_land_cells": 2591,
+    "fdr05_cells": 0,
+    "raw_p05_cells": 387
+  }
+]

@@ -4,7 +4,31 @@
 
 [报告正文](docs/Report_2026-11-23.md) · [图像附录](docs/Report_figure_appendix_2026-11-23.md) · [数据批次及图像来源](docs/Report_data_provenance_2026-11-23.md)
 
-新版按 MIROC6 Task 1—4、ACCESS 补充分析及 Task 5—7 重写，正文与附录收录 65 张研究图和 1 张方法参考图，列出 22 条参考文献。已按要求排除区域检查图及 Task 3—4 成员平均降水图。旧初稿由本版替代。
+新版按 MIROC6 Task 1—4、ACCESS 补充分析及 Task 5—7 重写，2026-11-29 补充 PDO—副高—水汽—降水检验后，正文与附录收录 72 张研究图和 1 张方法参考图，列出 25 条参考文献。已按要求排除区域检查图及 Task 3—4 成员平均降水图。
+
+## PDO 与副高的联合机制检验（2026-11-29）
+
+[报告第 8.3—8.8 节](docs/Report_2026-11-23.md) · [新增七张图](figures/pdo_wpsh_mechanism) · [全部统计结果](results/pdo_wpsh_mechanism) · [数值验证](results/pdo_wpsh_mechanism/validation.json)
+
+已对齐观测与 ACCESS-CM2 同成员的 PDO、副高、降水和 ENSO，并补下载 1948—2014 年 NCEP 全球 850 hPa 风、区域八层风/比湿及地面气压。新增条件相关、滞后、同尺度九年平滑、统计路径乘积、分块区间、连续留出验证、陆地降水回归、低层和垂直积分水汽诊断。原始大文件及论文在 `E:\Sandro Dachuang\pdo_wpsh_mechanism_20261129`。
+
+主要结论：近期 ERA5 副高—长江降水偏相关约 **0.397**（BH q=0.036），副高—西侧北向低层输送约 **0.550**；但 PDO—副高同期条件联系不显著，长期低频与近期结果也不稳定。水汽辐合—降水联系较稳健，副高—辐合仍有时段敏感性。报告补齐了机制检验，**没有把部分统计联系写成已确立的 PDO 因果链**。Task 7 增幅已补分块区间，多数标准差比值区间覆盖 1。
+
+```powershell
+python -m pip install -r requirements-mechanism.txt
+python scripts/mechanism_ncep.py
+python scripts/fetch_mechanism_support.py
+python scripts/fetch_mechanism_column.py
+python scripts/mechanism_prepare.py
+python scripts/pdo_wpsh_mechanism.py
+python scripts/mechanism_maps.py
+python scripts/mechanism_column.py
+python scripts/mechanism_robustness.py
+python scripts/plot_pdo_wpsh_mechanism.py
+python scripts/validate_pdo_wpsh_mechanism.py
+```
+
+仅重画七张图可直接运行 `plot_pdo_wpsh_mechanism.py`，无需下载原始数据。数据根目录在 `mechanism_prepare.py` 等脚本顶部明确列出。
 
 两批 9 月 ACCESS zg 下载已核对为同源的 500 hPa 子集与全层文件；具体图像对应关系、验证范围及原始文件版本见来源附录。当前报告依据代码与保存结果，修正了旧说明中的 T4-7/T4-8 差分对象、Task 5 显著性解释和 Task 6 等面积阈值方法。
 

@@ -1,0 +1,17 @@
+{
+  "seed": 20261129,
+  "bootstrap_replicates": 3999,
+  "primary_block_years": 5,
+  "bootstrap": "Paired circular moving blocks; percentile 95% CIs; series detrended/standardized before resampling",
+  "test": "OLS Newey-West HAC, 4 lags, Student t; linear detrend and sample-SD scaling within each common complete analysis window",
+  "multiple_testing": "BH across cases separately for each test; rainfall pooled across three fixed regions and all cases; Holm within each lag case plus BH across all 84 lag/case tests; BH across 12 interaction tests",
+  "primary": "JJA PDO vs JJA WPSH adjusted for preceding DJF and concurrent JJA Nino3.4",
+  "low_frequency": "9-year centered means of annual JJA variables, block15, HAC10; exploratory only, few independent decadal episodes",
+  "path": "a*b from WPSH~PDO+ENSO and rain~WPSH+PDO+ENSO; statistical indirect association, not causal mediation",
+  "caveats": [
+    "Contemporaneous ENSO control can remove part of a physical pathway; conditional coefficient is not the total PDO effect.",
+    "Reanalyses share observations and model scenarios share historical realizations; not independent replications.",
+    "Existing scenario-specific PDO EOFs differ; coefficient differences are not automatically changes of a fixed physical mode.",
+    "Observational sample cannot identify an exogenous PDO forcing; no causal identification or moisture budget closure."
+  ]
+}

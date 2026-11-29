@@ -1,11 +1,11 @@
 {
   "report_documents": 3,
-  "research_figures": 65,
+  "research_figures": 72,
   "reference_figures": 1,
-  "main_figures": 17,
-  "appendix_research_figures": 48,
-  "references": 22,
-  "local_links_checked": 153,
+  "main_figures": 21,
+  "appendix_research_figures": 51,
+  "references": 25,
+  "local_links_checked": 176,
   "all_figure_hashes_match": true,
   "inclusion_exclusion_rules_pass": true,
   "scope": "Artifact integrity; scientific evidence reviewed separately."

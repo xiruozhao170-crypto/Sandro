@@ -85,7 +85,7 @@ Task 7 为单独补充的全球 ua/va 风场资料，不能由 500 hPa zg 或 to
 
 ## 5　选图范围与排除项
 
-正文 17 张、图像附录 48 张，共 65 张研究图；另有导师论文 Figure 1 截图一张。组合图和其中单图同时保留是为了选版，不增加独立证据数量。
+正文 21 张、图像附录 51 张，共 72 张研究图（含 11 月 29 日新增的 7 张机制检验图）；另有导师论文 Figure 1 截图一张。组合图和其中单图同时保留是为了选版，不增加独立证据数量。
 
 排除所有 Task 1 regioncheck/region validation 图；排除 MIROC6 T4-5 三成员平均降水合成差、MIROC6 T4-7 三成员平均的 SSP585−SSP126，以及 ACCESS T4-5 五成员平均降水合成差。Task 3 Spread 面板是成员间方差，因此保留。早期 Task 6 的平均场图是位势高度，不属于本次要求排除的降水成员平均图。
 
@@ -111,3 +111,17 @@ python scripts/validate_report_package.py
 2026-11-28 将 Task 1 R1–R5 区域检查合为五子图，将 Task 2 R1–R5 三联图合为 5×3 总图，并删除原十张分图。Task 1 保留原取样月份（1900 年 8 月）及 IDW k=4 重网格方法；月场缓存供重画使用。Task 2 从既有逐成员 NetCDF 重画，15 个面板统一色标，位相、降水数值和显著性白点判据不变。附录原 A25–A29 合并为一张，研究图文件数减为 65；区域检查图仍不计入报告。
 
 同日进一步将 Task 1 的 ERSSTv4 观测区域检查与 R1–R5 合并为[六子图总图](../figures/task1-4/report_access/task1_regioncheck_obs_members.png)（3 行 × 2 列，共用 SST 色标），删除原观测图及五成员总图。观测仍取 1900 年 8 月，新增 `results/task1_regioncheck_ersst.nc` 月场缓存；五成员数据不变，报告研究图计数不变。
+
+## 2026-11-29　PDO 副高 水汽 降水联合检验
+
+原始输入和下载资料保存于 `E:\Sandro Dachuang\pdo_wpsh_mechanism_20261129`。`papers` 包含从 NOAA 作者文库、夏威夷大学作者主页和中科院作者网页取得的 Newman（2016）、Xie（2016）、Yang（2022）PDF；论文未上传 GitHub。`data` 包含 NCEP 1948—2014 年全球 850 hPa u/v 的三个时间段文件，以及东亚 0°—50°N、90°—160°E 的 850 hPa 比湿、八个气压层 u/v/q 与地面气压。数据来自 NOAA PSL NCSS，下载记录保留完整 URL、字节数和 SHA-256。[下载清单](../results/pdo_wpsh_mechanism/external_download_manifest.json)。
+
+原有 ERSSTv4、GPCC、ACCESS-CM2 tos/pr 直接从 `E:\Sandro Dachuang` 读取。ACCESS 三个成员历史和两个未来情景的 SST、降水分别匹配已有 Task 2/4 PDO PC 和 Task 7 副高 PC。新的年度表保留 PDO、春季 PDO、原 108 月平滑 PDO、副高、区域副高、Niño3.4、Niño4、印度洋 SST 和四个陆地区域降水均值。[输入记录](../results/pdo_wpsh_mechanism/input_manifest.json)。
+
+所有统计窗口重新去线性趋势；历史副高主分析使用原 Task 7 SSP245 拼接拟合的历史部分，另存 SSP585 拟合历史段敏感性。观测主窗口止于 2014 年，因本项目 ERSSTv4 不能提供完整的 2015 年以后夏季。长期 NCEP 的原始流函数在共同年份与原 Task 7 完全一致；因去趋势和 EOF 拟合窗口不同，PC 序列不是逐值复制。
+
+GPCC 已在目标网格上，直接选取原节点，避免再次插值将海洋 NaN 扩散到海岸陆地；模式降水才插值到 GPCC。所有年度缓存均验证为 2,591 个陆地格点有效、海洋格点无降水值。比湿原单位为 **grams/kg**，地面气压为 **millibars**；垂直积分中分别转为 kg/kg 和 Pa。NCEP 1000—300 hPa 层按地面气压排除地下部分，最低地上层补齐地面薄层，再作球面散度。月平均场乘积缺少月内涡动，因此结果不是闭合水分收支。
+
+原始大文件和年度空间缓存仅保存在 E 盘；GitHub 提交年度 CSV、紧凑地图/指数 NetCDF、统计表、七张 PNG/PDF 和生成脚本。复现顺序见[仓库说明](../README.md)。主检验、低频/滞后敏感性、图像、分层诊断和数值验证分别由 `pdo_wpsh_mechanism.py`、`plot_pdo_wpsh_mechanism.py`、`mechanism_column.py`、`validate_pdo_wpsh_mechanism.py` 等脚本负责。
+
+验证覆盖共同年份与冬季标签、降水掩膜、回归/HAC 与独立 statsmodels 拟合一致、路径系数恒等式、原 NCEP 流函数复现、压力积分和球面散度解析例。[验证结果](../results/pdo_wpsh_mechanism/validation.json)。图 M1、M2、M4、M7 放入正文，M3、M5、M6 放入附录，不重复计数。

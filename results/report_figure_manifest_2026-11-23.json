@@ -1,7 +1,7 @@
 {
-  "included_research_figures": 65,
-  "main_figures": 17,
-  "appendix_research_figures": 48,
+  "included_research_figures": 72,
+  "main_figures": 21,
+  "appendix_research_figures": 51,
   "excluded": [
     {
       "source_index": 0,
@@ -1310,6 +1310,111 @@
       "scope": "NCEP/NCAR 2.5° 全球 850 hPa 月风，1979—2020 年，共 42 个夏季。",
       "note": "此指数衡量副高环流年际变率，与 Task 6 的 500 hPa 位相合成诊断不同。强事件为历史基准标准化指数超过 1.5。",
       "figure_label": "图 A52"
+    },
+    {
+      "source_index": "M1",
+      "title": "PDO 与副高的直接关联",
+      "repo_path": "figures/pdo_wpsh_mechanism/M1_PDO_WPSH_direct_association.png",
+      "source_file": "C:\\Users\\86133\\Sandro\\figures\\pdo_wpsh_mechanism\\M1_PDO_WPSH_direct_association.png",
+      "source_sha256": "fc6aaef2c39dde8974d97cf4611acf7e13006507d604f935debf9dc94d934465",
+      "image_size": [
+        3096,
+        1784
+      ],
+      "batch": "J: PDO-WPSH joint mechanism analysis 2026-11-29",
+      "scope": "Observations 1979-2014 / NCEP 1948-2014; ACCESS r1,r2,r5 historical and SSP245/585",
+      "note": "Statistical associations and sensitivity diagnostics; no identified PDO causal effect",
+      "figure_label": "图 M1"
+    },
+    {
+      "source_index": "M2",
+      "title": "环流水汽与陆地降水回归",
+      "repo_path": "figures/pdo_wpsh_mechanism/M2_Observed_circulation_moisture_rainfall.png",
+      "source_file": "C:\\Users\\86133\\Sandro\\figures\\pdo_wpsh_mechanism\\M2_Observed_circulation_moisture_rainfall.png",
+      "source_sha256": "858e4c22f4a1cd05c9e9e23b1f06e0a8c8713c42a0ba8b983e6381049c3625fe",
+      "image_size": [
+        3146,
+        2427
+      ],
+      "batch": "J: PDO-WPSH joint mechanism analysis 2026-11-29",
+      "scope": "Observations 1979-2014 / NCEP 1948-2014; ACCESS r1,r2,r5 historical and SSP245/585",
+      "note": "Statistical associations and sensitivity diagnostics; no identified PDO causal effect",
+      "figure_label": "图 M2"
+    },
+    {
+      "source_index": "M3",
+      "title": "副高与区域降水",
+      "repo_path": "figures/pdo_wpsh_mechanism/M3_WPSH_regional_rainfall.png",
+      "source_file": "C:\\Users\\86133\\Sandro\\figures\\pdo_wpsh_mechanism\\M3_WPSH_regional_rainfall.png",
+      "source_sha256": "960f43992793ca90d75c74abab5a9ed3b863b475d2e4a66419c5849c8df4d9be",
+      "image_size": [
+        3816,
+        1767
+      ],
+      "batch": "J: PDO-WPSH joint mechanism analysis 2026-11-29",
+      "scope": "Observations 1979-2014 / NCEP 1948-2014; ACCESS r1,r2,r5 historical and SSP245/585",
+      "note": "Statistical associations and sensitivity diagnostics; no identified PDO causal effect",
+      "figure_label": "图 M3"
+    },
+    {
+      "source_index": "M4",
+      "title": "PDO 副高 降水统计路径",
+      "repo_path": "figures/pdo_wpsh_mechanism/M4_Mechanism_path_audit.png",
+      "source_file": "C:\\Users\\86133\\Sandro\\figures\\pdo_wpsh_mechanism\\M4_Mechanism_path_audit.png",
+      "source_sha256": "b284ab1779aa082c263262ec460fcbbd5a5c1a14d4ee223612fe612b2e8e3d28",
+      "image_size": [
+        3335,
+        1784
+      ],
+      "batch": "J: PDO-WPSH joint mechanism analysis 2026-11-29",
+      "scope": "Observations 1979-2014 / NCEP 1948-2014; ACCESS r1,r2,r5 historical and SSP245/585",
+      "note": "Statistical associations and sensitivity diagnostics; no identified PDO causal effect",
+      "figure_label": "图 M4"
+    },
+    {
+      "source_index": "M5",
+      "title": "时滞与年代际敏感性",
+      "repo_path": "figures/pdo_wpsh_mechanism/M5_Lag_and_decadal_sensitivity.png",
+      "source_file": "C:\\Users\\86133\\Sandro\\figures\\pdo_wpsh_mechanism\\M5_Lag_and_decadal_sensitivity.png",
+      "source_sha256": "b8e1229d23a8519f9b21d3d126a479e8923defa462a0cba4c0c98c2f32db7799",
+      "image_size": [
+        3336,
+        1784
+      ],
+      "batch": "J: PDO-WPSH joint mechanism analysis 2026-11-29",
+      "scope": "Observations 1979-2014 / NCEP 1948-2014; ACCESS r1,r2,r5 historical and SSP245/585",
+      "note": "Statistical associations and sensitivity diagnostics; no identified PDO causal effect",
+      "figure_label": "图 M5"
+    },
+    {
+      "source_index": "M6",
+      "title": "Task7变化的不确定性",
+      "repo_path": "figures/pdo_wpsh_mechanism/M6_Task7_change_uncertainty.png",
+      "source_file": "C:\\Users\\86133\\Sandro\\figures\\pdo_wpsh_mechanism\\M6_Task7_change_uncertainty.png",
+      "source_sha256": "5d6eb5e180d61e815392a32a9cb44fc7cbf0bcb0b1febb80242f1f9edcbf8e19",
+      "image_size": [
+        2855,
+        1254
+      ],
+      "batch": "J: PDO-WPSH joint mechanism analysis 2026-11-29",
+      "scope": "Observations 1979-2014 / NCEP 1948-2014; ACCESS r1,r2,r5 historical and SSP245/585",
+      "note": "Statistical associations and sensitivity diagnostics; no identified PDO causal effect",
+      "figure_label": "图 M6"
+    },
+    {
+      "source_index": "M7",
+      "title": "分层水汽输送与辐合",
+      "repo_path": "figures/pdo_wpsh_mechanism/M7_Column_moisture_convergence.png",
+      "source_file": "C:\\Users\\86133\\Sandro\\figures\\pdo_wpsh_mechanism\\M7_Column_moisture_convergence.png",
+      "source_sha256": "5332960b0ac7186899e47d4634c6e4716aa62d583f8551e142e40fd301271ae6",
+      "image_size": [
+        3145,
+        2427
+      ],
+      "batch": "J: PDO-WPSH joint mechanism analysis 2026-11-29",
+      "scope": "Observations 1979-2014 / NCEP 1948-2014; ACCESS r1,r2,r5 historical and SSP245/585",
+      "note": "Statistical associations and sensitivity diagnostics; no identified PDO causal effect",
+      "figure_label": "图 M7"
     }
   ]
 }
