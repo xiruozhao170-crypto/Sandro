@@ -364,7 +364,7 @@ def plot_historical_pc(hist, obs):
     for i, d in enumerate(hist):
         ax = fig.add_subplot(gs[i//2, i%2])
         pc_axis(ax, d, f"r{i+1}", 1900, 2014, xlabel=i>=8)
-    ax = fig.add_subplot(gs[5, :])
+    ax = fig.add_subplot(gs[5, 0])
     pc_axis(ax, obs, "Observation", 1900, 2014, xlabel=True)
     fig.suptitle("Historical monthly PDO PC1 and 9-year running mean\nMIROC6 r1-r10 and ERSSTv4 observation | 1900-2014", fontsize=16, y=.98)
     save_figure(fig, 14)

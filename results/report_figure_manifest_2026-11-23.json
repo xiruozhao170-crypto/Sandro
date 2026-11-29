@@ -250,7 +250,7 @@
       "title": "MIROC6 十成员与观测历史 PDO 时间序列",
       "repo_path": "figures/task1-4/report_miroc6/MIROC6_14_Task3_Figure2_PC1_5x2.png",
       "source_file": "figures/task1-4/report_miroc6/MIROC6_14_Task3_Figure2_PC1_5x2.png",
-      "source_sha256": "82430370ecb83194845a30e1195a860e3abfefd3c8961fe3e3e993c465507f24",
+      "source_sha256": "4ef2c2e469880df76600d1be39fb74bf7717dca0d969881a6b95ee2487e1470c",
       "image_size": [
         4647,
         4649
@@ -276,7 +276,7 @@
       "numerical_manifest": "results/miroc6_report/input_manifest.json",
       "updated_on": "2026-11-29",
       "location": "正文",
-      "style_revision": "2026-11-29: observation/member title typography unified; numerical data unchanged."
+      "style_revision": "2026-11-29: observation and member PC panels have identical widths and heights; numerical data unchanged."
     },
     {
       "source_index": 15,
