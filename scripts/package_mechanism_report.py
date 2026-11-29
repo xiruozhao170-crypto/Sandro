@@ -36,9 +36,10 @@ def main():
         shutil.copytree(ROOT/folder,delivery/folder,dirs_exist_ok=True)
     text=(ROOT/'docs/Report_2026-11-23.md').read_text(encoding='utf-8')
     chapter=text[text.index('### 8.3'):text.index('## 9　')]
+    conclusions=text[text.index('## 10　'):text.index('## 参考文献')]
     appendix=(ROOT/'docs/Report_figure_appendix_2026-11-23.md').read_text(encoding='utf-8')
     appendix=appendix[appendix.index('## 机制补充检验'):]
-    body='# PDO 与副高 水汽和降水的联合机制检验\n\n2026 年 11 月 29 日计算结果与报告章节。\n\n'+chapter+'\n\n'+appendix
+    body='# PDO 与副高 水汽和降水的联合机制检验\n\n2026 年 11 月 29 日计算结果与报告章节。\n\n'+chapter+'\n\n'+conclusions+'\n\n'+appendix
     body=body.replace('../figures/','figures/').replace('../results/','results/')
     body=body.replace('](Report_data_provenance_2026-11-23.md)','](https://github.com/xiruozhao170-crypto/Sandro/blob/main/docs/Report_data_provenance_2026-11-23.md)')
     html=markdown.markdown(body,extensions=['tables','fenced_code'])

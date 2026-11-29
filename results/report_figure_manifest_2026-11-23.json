@@ -724,22 +724,6 @@
       "location": "正文"
     },
     {
-      "source_index": 63,
-      "title": "ACCESS-CM2 流函数副高指数六组总览",
-      "repo_path": "figures/task7_wpsh_eof/access_overview.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task7_wpsh_eof\\access_overview.png",
-      "source_sha256": "1625c3113896e7564a79c471d8a9dec2f7171aed3b448e2e8ee1d9765682e6da",
-      "image_size": [
-        2800,
-        1800
-      ],
-      "batch": "W：850 hPa 风场与流函数 EOF 分析",
-      "scope": "ACCESS r1、r2、r5，SSP245/SSP585；1900—2100 年，历史标准化基准 1900—2014 年。",
-      "note": "此指数衡量副高环流年际变率，与 Task 6 的 500 hPa 位相合成诊断不同。强事件为历史基准标准化指数超过 1.5。",
-      "figure_label": "图 A01",
-      "location": "本附录"
-    },
-    {
       "source_index": "M1",
       "title": "PDO与副高的直接关联",
       "repo_path": "figures/pdo_wpsh_mechanism/M1_PDO_WPSH_direct_association.png",
@@ -752,7 +736,7 @@
       "batch": "J: PDO-WPSH joint mechanism analysis 2026-11-29",
       "scope": "Observations 1979-2014 / NCEP 1948-2014; ACCESS r1,r2,r5 historical and SSP245/585",
       "note": "Statistical associations and sensitivity diagnostics; no identified PDO causal effect",
-      "figure_label": "图 M1",
+      "figure_label": "图 19",
       "location": "正文"
     },
     {
@@ -768,56 +752,8 @@
       "batch": "J: PDO-WPSH joint mechanism analysis 2026-11-29",
       "scope": "Observations 1979-2014 / NCEP 1948-2014; ACCESS r1,r2,r5 historical and SSP245/585",
       "note": "Statistical associations and sensitivity diagnostics; no identified PDO causal effect",
-      "figure_label": "图 M2",
+      "figure_label": "图 20",
       "location": "正文"
-    },
-    {
-      "source_index": "M3",
-      "title": "副高与区域降水",
-      "repo_path": "figures/pdo_wpsh_mechanism/M3_WPSH_regional_rainfall.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\pdo_wpsh_mechanism\\M3_WPSH_regional_rainfall.png",
-      "source_sha256": "960f43992793ca90d75c74abab5a9ed3b863b475d2e4a66419c5849c8df4d9be",
-      "image_size": [
-        3816,
-        1767
-      ],
-      "batch": "J: PDO-WPSH joint mechanism analysis 2026-11-29",
-      "scope": "Observations 1979-2014 / NCEP 1948-2014; ACCESS r1,r2,r5 historical and SSP245/585",
-      "note": "Statistical associations and sensitivity diagnostics; no identified PDO causal effect",
-      "figure_label": "图 M3",
-      "location": "本附录"
-    },
-    {
-      "source_index": "M4",
-      "title": "PDO副高降水统计路径检验",
-      "repo_path": "figures/pdo_wpsh_mechanism/M4_Mechanism_path_audit.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\pdo_wpsh_mechanism\\M4_Mechanism_path_audit.png",
-      "source_sha256": "25c990cbf09bc024e95eca38b650545ba2280d7700808b6b76abba66b1e8aa44",
-      "image_size": [
-        3335,
-        1784
-      ],
-      "batch": "J: PDO-WPSH joint mechanism analysis 2026-11-29",
-      "scope": "Observations 1979-2014 / NCEP 1948-2014; ACCESS r1,r2,r5 historical and SSP245/585",
-      "note": "Statistical associations and sensitivity diagnostics; no identified PDO causal effect",
-      "figure_label": "图 M4",
-      "location": "正文"
-    },
-    {
-      "source_index": "M6",
-      "title": "副高变率变化的置信区间",
-      "repo_path": "figures/pdo_wpsh_mechanism/M6_Task7_change_uncertainty.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\pdo_wpsh_mechanism\\M6_Task7_change_uncertainty.png",
-      "source_sha256": "379d6b76a95ad6337ed112ee3123b8f938609f1d26236c13919b10053d332c36",
-      "image_size": [
-        2855,
-        1254
-      ],
-      "batch": "J: PDO-WPSH joint mechanism analysis 2026-11-29",
-      "scope": "Observations 1979-2014 / NCEP 1948-2014; ACCESS r1,r2,r5 historical and SSP245/585",
-      "note": "Statistical associations and sensitivity diagnostics; no identified PDO causal effect",
-      "figure_label": "图 M6",
-      "location": "本附录"
     },
     {
       "source_index": "M7",
@@ -832,8 +768,72 @@
       "batch": "J: PDO-WPSH joint mechanism analysis 2026-11-29",
       "scope": "Observations 1979-2014 / NCEP 1948-2014; ACCESS r1,r2,r5 historical and SSP245/585",
       "note": "Statistical associations and sensitivity diagnostics; no identified PDO causal effect",
-      "figure_label": "图 M7",
+      "figure_label": "图 21",
       "location": "正文"
+    },
+    {
+      "source_index": "M4",
+      "title": "PDO与东亚夏季风研究框架及主要发现",
+      "repo_path": "figures/pdo_wpsh_mechanism/M4_Mechanism_path_audit.png",
+      "source_file": "C:\\Users\\86133\\Sandro\\figures\\pdo_wpsh_mechanism\\M4_Mechanism_path_audit.png",
+      "source_sha256": "3d1b314bb5601ed50eed84c11cbaea0dbbcea33447760f0af17e3f696d722bdf",
+      "image_size": [
+        4080,
+        3072
+      ],
+      "batch": "J: PDO-WPSH joint mechanism analysis 2026-11-29",
+      "scope": "Observations 1979-2014 / NCEP 1948-2014; ACCESS r1,r2,r5 historical and SSP245/585",
+      "note": "Proposal-based conceptual contrast plus conditional-association evidence; no established full causal chain.",
+      "figure_label": "图 22",
+      "location": "正文"
+    },
+    {
+      "source_index": 63,
+      "title": "ACCESS-CM2 流函数副高指数六组总览",
+      "repo_path": "figures/task7_wpsh_eof/access_overview.png",
+      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task7_wpsh_eof\\access_overview.png",
+      "source_sha256": "1625c3113896e7564a79c471d8a9dec2f7171aed3b448e2e8ee1d9765682e6da",
+      "image_size": [
+        2800,
+        1800
+      ],
+      "batch": "W：850 hPa 风场与流函数 EOF 分析",
+      "scope": "ACCESS r1、r2、r5，SSP245/SSP585；1900—2100 年，历史标准化基准 1900—2014 年。",
+      "note": "此指数衡量副高环流年际变率，与 Task 6 的 500 hPa 位相合成诊断不同。强事件为历史基准标准化指数超过 1.5。",
+      "figure_label": "图 23",
+      "location": "本附录"
+    },
+    {
+      "source_index": "M3",
+      "title": "副高与区域降水",
+      "repo_path": "figures/pdo_wpsh_mechanism/M3_WPSH_regional_rainfall.png",
+      "source_file": "C:\\Users\\86133\\Sandro\\figures\\pdo_wpsh_mechanism\\M3_WPSH_regional_rainfall.png",
+      "source_sha256": "960f43992793ca90d75c74abab5a9ed3b863b475d2e4a66419c5849c8df4d9be",
+      "image_size": [
+        3816,
+        1767
+      ],
+      "batch": "J: PDO-WPSH joint mechanism analysis 2026-11-29",
+      "scope": "Observations 1979-2014 / NCEP 1948-2014; ACCESS r1,r2,r5 historical and SSP245/585",
+      "note": "Statistical associations and sensitivity diagnostics; no identified PDO causal effect",
+      "figure_label": "图 24",
+      "location": "本附录"
+    },
+    {
+      "source_index": "M6",
+      "title": "副高变率变化的置信区间",
+      "repo_path": "figures/pdo_wpsh_mechanism/M6_Task7_change_uncertainty.png",
+      "source_file": "C:\\Users\\86133\\Sandro\\figures\\pdo_wpsh_mechanism\\M6_Task7_change_uncertainty.png",
+      "source_sha256": "379d6b76a95ad6337ed112ee3123b8f938609f1d26236c13919b10053d332c36",
+      "image_size": [
+        2855,
+        1254
+      ],
+      "batch": "J: PDO-WPSH joint mechanism analysis 2026-11-29",
+      "scope": "Observations 1979-2014 / NCEP 1948-2014; ACCESS r1,r2,r5 historical and SSP245/585",
+      "note": "Statistical associations and sensitivity diagnostics; no identified PDO causal effect",
+      "figure_label": "图 25",
+      "location": "本附录"
     }
   ],
   "selection_updated": "2026-11-29",
@@ -867,5 +867,6 @@
       "reason": "文献方法截图不是本项目结果；正文保留方法说明及论文引用。",
       "retained_in_repository": true
     }
-  ]
+  ],
+  "numbering": "Continuous Arabic numbers: main 1-22; appendix 23-25"
 }

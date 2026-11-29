@@ -7,7 +7,7 @@ import xarray as xr
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
-from matplotlib.patches import FancyBboxPatch, FancyArrowPatch, Rectangle
+from matplotlib.patches import Rectangle
 import cartopy.crs as ccrs
 import cartopy.feature as cfeature
 from pdo_wpsh_mechanism import ROOT,OUT
@@ -100,35 +100,9 @@ def rainfall_figure(a):
 
 
 def paths_figure(a):
-    p=pd.read_csv(OUT/'path_products.csv');p=p[p.block==5]
-    fig,axs=plt.subplots(1,2,figsize=(14,7),gridspec_kw={'width_ratios':[1.1,1]})
-    ax=axs[0];ax.set(xlim=(-.04,1.02),ylim=(0,1));ax.axis('off')
-    positions={'PDO':(.12,.68),'WPSH':(.75,.68),'Yangtze rain':(.75,.2),'ENSO\nDJF + JJA':(.12,.2)}
-    for name,(x,y) in positions.items():
-        ax.add_patch(FancyBboxPatch((x-.11,y-.065),.23,.13,boxstyle='round,pad=.02',fc='#edf3f6',ec='#597386'))
-        ax.text(x+.005,y,name,ha='center',va='center',fontsize=12)
-    def arrow(p1,p2,color,ls='-'):
-        ax.add_patch(FancyArrowPatch(p1,p2,arrowstyle='-|>',mutation_scale=15,lw=2,color=color,linestyle=ls))
-    arrow((.26,.68),(.61,.68),GRAY,'--');arrow((.75,.59),(.75,.29),BLUE)
-    arrow((.25,.25),(.67,.59),RED);arrow((.12,.29),(.12,.59),GRAY)
-    rr=a[(a.case=='obs_era5')&(a.test=='pdo_wpsh_adjusted')].iloc[0]
-    ry=a[(a.case=='obs_era5')&(a.test=='wpsh_rain_yangtze')].iloc[0]
-    ax.text(.43,.77,f'a = {rr.beta:+.2f}\n95% CI [{rr.beta_lo:+.2f}, {rr.beta_hi:+.2f}]',ha='center',fontsize=10)
-    ax.text(.73,.43,f'b = {ry.beta:+.2f}\nq = {ry.q_bh:.3f}',ha='right',fontsize=10,bbox=dict(fc='white',ec='none',alpha=.9))
-    pp=p[(p.case=='obs_era5')&(p.region=='yangtze')].iloc[0]
-    ax.text(.48,.02,f'ERA5 indirect association a × b = {pp.indirect:+.3f}\n95% CI [{pp.lo:+.3f}, {pp.hi:+.3f}]',ha='center',fontsize=11)
-    ax.set_title('(a) Observational path audit, 1979-2014')
-    ax=axs[1]
-    for i,tag in enumerate(ORDER):
-        rr=p[(p.case==tag)&(p.region=='yangtze')].iloc[0]
-        ax.plot([rr.lo,rr.hi],[i,i],color=BLUE,lw=1.4);ax.plot(rr.indirect,i,'o',color=BLUE,ms=5)
-    ax.axvline(0,color=GRAY,lw=.8)
-    ax.set(yticks=range(len(ORDER)),yticklabels=[LABELS[t].replace(' / observations','').replace('ACCESS ','') for t in ORDER],
-           ylim=(11.5,-.6),xlabel='Standardized indirect association a × b',title='(b) PDO → WPSH → Yangtze rainfall')
-    ax.yaxis.tick_right();ax.tick_params(axis='y',labelsize=8)
-    fig.suptitle('PDO-WPSH-rainfall conditional pathway estimates',fontsize=14,y=1.01)
-    fig.text(.5,-.02,'All path models include winter and summer ENSO. Bars: pointwise 95% paired block-bootstrap CI.\nPath arrows express regression hypotheses; contemporaneous observational data do not identify causal effects.',ha='center',fontsize=9)
-    fig.tight_layout();save(fig,'M4_Mechanism_path_audit')
+    # Keep the established rendering entry point and filenames reproducible.
+    from plot_report_mechanism_summary import draw_summary
+    draw_summary()
 
 
 def sensitivities():

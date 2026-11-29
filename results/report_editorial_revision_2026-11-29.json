@@ -1,0 +1,41 @@
+{
+  "proposal": {
+    "source_file": "D:\\HuaweiMoveData\\Users\\86133\\Desktop\\sandro 大创\\立项答辩\\Application Form for Nanjing University Student Innovation Training Program_Edit_Sandro(1).docx",
+    "sha256": "06e288dfae63789ecfe35ece2bc5605f42c0eacf242d78d1001ea5ce137a3564",
+    "embedded_diagram_members": [
+      "word/media/image1.png",
+      "word/media/image4.png",
+      "word/media/image5.png"
+    ]
+  },
+  "member_selection_basis": "User clarification on 2026-11-29: visual comparison of historical rainfall composites with observations; north/south dry and central wet configuration. Not a statistical skill ranking.",
+  "selected_members": {
+    "MIROC6": [
+      "r1",
+      "r5",
+      "r9"
+    ],
+    "ACCESS_CM2_circulation": [
+      "r1",
+      "r2",
+      "r5"
+    ]
+  },
+  "access_five_member_sst_rainfall_comparison_retained": true,
+  "future_spectrum_subset_unchanged": [
+    "r2",
+    "r3",
+    "r5"
+  ],
+  "old_to_new_figure_labels": {
+    "M1": "19",
+    "M2": "20",
+    "M7": "21",
+    "M4": "22",
+    "A01": "23",
+    "M3": "24",
+    "M6": "25"
+  },
+  "summary_figure_in_conclusions": true,
+  "scope": "Editorial synthesis and scientific schematic; saved numerical results unchanged."
+}

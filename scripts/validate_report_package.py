@@ -33,6 +33,7 @@ def main():
         # Original filenames remain link targets, never visible workflow labels.
         visible = re.sub(r'\]\([^)]+\)', ']', text)
         assert not re.search(r'\btask\s*[1-8]', visible, re.I), path
+        assert not re.search(r'\b[MA]\d+\b', visible), path
         assert all(line.count('**') % 2 == 0 for line in text.splitlines() if line.startswith('**图 '))
         for target in re.findall(r'!?\[[^\]]*\]\(([^)]+)\)', text):
             if target.startswith(('https://', 'http://', '#')):
@@ -87,6 +88,8 @@ def main():
     main_text = (ROOT/'docs/Report_2026-11-23.md').read_text(encoding='utf-8')
     conclusions = main_text.split('## 10　结论',1)[1].split('## 参考文献',1)[0]
     assert re.findall(r'^(\d+)\. ',conclusions,re.M) == ['1','2','3','4']
+    assert len(re.findall(r'^\d+\. \*\*\d',conclusions,re.M)) == 4
+    assert '![图 22 ' in conclusions
     assert main_text.index('## 4　MIROC6 初步研究') < main_text.index('## 5　ACCESS-CM2 后续研究')
     rendering = json.loads((ROOT/'results/report_presentation_validation_2026-11-29.json').read_text())
     assert rendering['numerical_inputs_unchanged'] and rendering['numerical_summaries_unchanged']
@@ -96,12 +99,17 @@ def main():
     for item in rendering['redrawn_figures']:
         assert item['no_internal_workflow_label']
         assert hashlib.sha256((ROOT/item['path']).read_bytes()).hexdigest() == item['sha256']
-    assert list(map(int,re.findall(r'^!\[图 (\d+) ',main_text,re.M))) == list(range(1,19))
+    assert list(map(int,re.findall(r'^!\[图 (\d+) ',main_text,re.M))) == list(range(1,23))
     appendix_text = (ROOT/'docs/Report_figure_appendix_2026-11-23.md').read_text(encoding='utf-8')
-    assert list(map(int,re.findall(r'^## 图 A(\d+)',appendix_text,re.M))) == [1]
+    assert list(map(int,re.findall(r'^!\[图 (\d+) ',appendix_text,re.M))) == [23,24,25]
     assert '../figures/task1-4/' not in appendix_text
-    assert labels == ({f'图 {i}' for i in range(1,19)} | {'图 A01'}
-                      | {f'图 M{i}' for i in [1,2,3,4,6,7]})
+    assert labels == {f'图 {i}' for i in range(1,26)}
+    summary = json.loads((ROOT/'results/pdo_wpsh_mechanism/report_summary_figure_validation.json').read_text())
+    assert summary['numerical_inputs_unchanged'] and summary['all_text_within_canvas']
+    for path,digest in summary['numerical_inputs'].items():
+        assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest() == digest
+    for name,digest in summary['files'].items():
+        assert hashlib.sha256((ROOT/'figures/pdo_wpsh_mechanism'/name).read_bytes()).hexdigest() == digest
     assert len(re.findall(r'^\d+\. ',main_text.split('## 参考文献')[1],re.M)) == 25
     result = {'report_documents':len(documents),'research_figures':25,'reference_figures':0,
               'main_figures':22,'appendix_research_figures':3,'references':25,
@@ -110,6 +118,9 @@ def main():
               'appendix_matches_curated_selection':True,
               'reader_facing_workflow_labels_removed':True,
               'conclusions_answer_four_research_questions':True,
+              'conclusion_answers_start_with_numbers':True,
+              'continuous_numeric_figure_labels':True,
+              'proposal_based_summary_in_conclusions':True,
               'local_links_checked':links_checked,'all_figure_hashes_match':True,
               'inclusion_exclusion_rules_pass':True,'scope':'Artifact integrity; scientific evidence reviewed separately.'}
     (ROOT/'results/report_package_validation_2026-11-23.json').write_text(json.dumps(result,indent=2)+'\n',encoding='utf-8')

@@ -13,7 +13,10 @@
   "appendix_matches_curated_selection": true,
   "reader_facing_workflow_labels_removed": true,
   "conclusions_answer_four_research_questions": true,
-  "local_links_checked": 74,
+  "conclusion_answers_start_with_numbers": true,
+  "continuous_numeric_figure_labels": true,
+  "proposal_based_summary_in_conclusions": true,
+  "local_links_checked": 75,
   "all_figure_hashes_match": true,
   "inclusion_exclusion_rules_pass": true,
   "scope": "Artifact integrity; scientific evidence reviewed separately."
