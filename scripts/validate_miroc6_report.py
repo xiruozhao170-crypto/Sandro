@@ -75,6 +75,13 @@ def main():
         if index==14:
             assert entry["pc_panels"]==11
             assert any("Observation" in title for title in entry["panel_titles"])
+        if index in [13,14,15]:
+            styles = entry["panel_title_styles"]
+            assert len(styles) == entry["map_panels"]+entry["pc_panels"]
+            assert all(style == styles[0] for style in styles), index
+            assert styles[-1]["color"] == "black" and styles[-1]["fontweight"] == "normal"
+            if index in [13,15]:
+                assert entry["panel_titles"][-1].startswith("Observation | ")
         if index in [17,18,19,20,22]:
             assert entry["map_panels"]+entry["pc_panels"]==12
             assert all(any(f"| {m}" in title for m in MEMBERS) for title in entry["panel_titles"])
@@ -100,6 +107,7 @@ def main():
                 every_precipitation_map_has_coastline_ocean_overlay=True,
                 rendered_ocean_samples=ocean_samples,
                 notebook_reference_case_reproduced=True,
+                observation_member_title_styles_match=True,
                 figure_hashes_and_required_panels_verified=True)
     (RESULTS/"validation.json").write_text(json.dumps(result,indent=2)+"\n",encoding="utf-8")
     print(json.dumps(result,indent=2))

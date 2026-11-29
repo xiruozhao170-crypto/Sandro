@@ -18,16 +18,24 @@ def main():
             'PDO 副高 降水统计路径','时滞与年代际敏感性','Task7变化的不确定性','分层水汽输送与辐合']
     manifest_path=ROOT/'results/report_figure_manifest_2026-11-23.json'
     manifest=json.loads(manifest_path.read_text(encoding='utf-8'))
+    existing={f['repo_path']:f for f in manifest['figures']}
     manifest['figures']=[f for f in manifest['figures'] if '/pdo_wpsh_mechanism/' not in f['repo_path']]
     for i,(p,title) in enumerate(zip(figures,titles),1):
         with Image.open(p) as im:size=list(im.size)
-        manifest['figures'].append(dict(source_index=f'M{i}',title=title,
+        entry=dict(source_index=f'M{i}',title=title,
             repo_path=p.relative_to(ROOT).as_posix(),source_file=str(p),
             source_sha256=hashlib.sha256(p.read_bytes()).hexdigest(),image_size=size,
             batch='J: PDO-WPSH joint mechanism analysis 2026-11-29',
             scope='Observations 1979-2014 / NCEP 1948-2014; ACCESS r1,r2,r5 historical and SSP245/585',
-            note='Statistical associations and sensitivity diagnostics; no identified PDO causal effect',figure_label=f'图 M{i}'))
-    manifest.update(included_research_figures=72,main_figures=21,appendix_research_figures=51)
+            note='Statistical associations and sensitivity diagnostics; no identified PDO causal effect',figure_label=f'图 M{i}')
+        # Preserve curated report labels/titles and refresh image integrity fields.
+        entry.update(existing.get(entry['repo_path'], {}))
+        entry.update(source_sha256=hashlib.sha256(p.read_bytes()).hexdigest(),image_size=size)
+        manifest['figures'].append(entry)
+    main_text=(ROOT/'docs/Report_2026-11-23.md').read_text(encoding='utf-8')
+    main_count=len(re.findall(r'^!\[',main_text,re.M))
+    manifest.update(included_research_figures=len(manifest['figures']),main_figures=main_count,
+                    appendix_research_figures=len(manifest['figures'])-main_count)
     manifest_path.write_text(json.dumps(manifest,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
     versions={x:importlib.metadata.version(x) for x in ['numpy','scipy','pandas','xarray','netCDF4','statsmodels','matplotlib','cartopy']}
     (OUT/'runtime.json').write_text(json.dumps(dict(python=sys.version,platform=platform.platform(),packages=versions,

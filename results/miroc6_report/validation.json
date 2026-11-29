@@ -220,5 +220,6 @@
     }
   ],
   "notebook_reference_case_reproduced": true,
+  "observation_member_title_styles_match": true,
   "figure_hashes_and_required_panels_verified": true
 }

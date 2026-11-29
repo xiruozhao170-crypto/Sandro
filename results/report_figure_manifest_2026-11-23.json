@@ -1,7 +1,7 @@
 {
-  "included_research_figures": 72,
-  "main_figures": 21,
-  "appendix_research_figures": 51,
+  "included_research_figures": 42,
+  "main_figures": 22,
+  "appendix_research_figures": 20,
   "excluded": [
     {
       "source_index": 0,
@@ -23,345 +23,201 @@
       "file": "C:\\Users\\86133\\Sandro\\figures\\task1-4\\report_access\\Task4_T4-5_Composite_Difference_MemberMean.png",
       "reason": "ACCESS-CM2 成员平均降水合成差",
       "removed_from_repository_on": "2026-11-25"
-    }
-  ],
-  "figures": [
+    },
     {
       "source_index": 1,
-      "title": "MIROC6 单成员与 ERSSTv4 的 PDO 空间型",
       "repo_path": "figures/task1-4/report_miroc6/MIROC6_01_PDO_obs vs miroc.png",
-      "source_file": "D:\\Sandro_report_work\\MIROC6_T12\\cell_004_output_03.png",
-      "source_sha256": "7728c0dfbfc6056aff6748bd5fcf9ca5c200baec0f5355630ad1de94e35bf4d0",
-      "image_size": [
-        833,
-        655
-      ],
-      "batch": "M：MIROC6 notebook 与硬盘输出",
-      "scope": "1900—2014 年；Task 1–2 为 r10i1p1f1。",
-      "note": "空间型为 SST 对标准化 PC1 的回归型，不能把色标当成无量纲特征向量。",
-      "notebook_embedded_output": "D:\\Sandro_report_work\\MIROC6_T12\\cell_004_output_03.png",
-      "notebook_png_sha256": "7728c0dfbfc6056aff6748bd5fcf9ca5c200baec0f5355630ad1de94e35bf4d0",
-      "figure_label": "图 1"
+      "reason": "2026-11-29 最终 Task 1—4 选图未选用；从正文及图像附录移出，仓库图像保留。",
+      "retained_in_repository": true
     },
     {
       "source_index": 2,
-      "title": "MIROC6 单成员与 ERSSTv4 的月度 PC1",
       "repo_path": "figures/task1-4/report_miroc6/MIROC6_02_PDO obs vs miroc series.png",
-      "source_file": "D:\\Sandro_report_work\\MIROC6_T12\\cell_004_output_04.png",
-      "source_sha256": "3d8fc08672634354b699077e1d99ebe29331b9ec67e3e60b6cc60f096d0d9d4d",
-      "image_size": [
-        1189,
-        790
-      ],
-      "batch": "M：MIROC6 notebook 与硬盘输出",
-      "scope": "1900—2014 年；Task 1–2 为 r10i1p1f1。",
-      "note": "",
-      "notebook_embedded_output": "D:\\Sandro_report_work\\MIROC6_T12\\cell_004_output_04.png",
-      "notebook_png_sha256": "3d8fc08672634354b699077e1d99ebe29331b9ec67e3e60b6cc60f096d0d9d4d",
-      "figure_label": "图 A01"
+      "reason": "2026-11-29 最终 Task 1—4 选图未选用；从正文及图像附录移出，仓库图像保留。",
+      "retained_in_repository": true
     },
     {
       "source_index": 3,
-      "title": "GPCC 正 PDO 位相降水异常",
       "repo_path": "figures/task1-4/report_miroc6/MIROC6_03_cell_005_output_01.png",
-      "source_file": "figures/task1-4/report_miroc6/MIROC6_03_cell_005_output_01.png",
-      "source_sha256": "9ad0d065733861370a0c0f2ea2529b61f228d7b99238f7ca498230e95628d080",
-      "image_size": [
-        1826,
-        1485
-      ],
-      "batch": "M：MIROC6 原始资料与历史缓存、ERSSTv4/GPCC；2026-11-29 重算/重绘",
-      "scope": "1900—2014 年；ERSSTv4 PDO 位相与 GPCC 降水。",
-      "note": "仅显示陆地；采用 GPCC 有效覆盖掩膜，并沿 Natural Earth 1:5000万 海岸线隐藏海洋填色。降水异常/合成差单位为 mm/day，方差单位为 (mm/day)²。",
-      "figure_label": "图 A02",
-      "previous_version": {
-        "source_file": "D:\\Sandro_report_work\\MIROC6_T12\\cell_005_output_01.png",
-        "source_sha256": "540d63d8c7250db251564bc3528b43c5ecbee37184f4d9ca1d4593025e7db11a",
-        "image_size": [
-          692,
-          542
-        ],
-        "batch": "M：MIROC6 notebook 与硬盘输出",
-        "scope": "1900—2014 年；Task 1–2 为 r10i1p1f1。",
-        "note": "降水单位 mm/day；MIROC6 原图保留了海域，不能与 ACCESS 陆地掩膜图直接比较面积统计。",
-        "notebook_embedded_output": "D:\\Sandro_report_work\\MIROC6_T12\\cell_005_output_01.png",
-        "notebook_png_sha256": "540d63d8c7250db251564bc3528b43c5ecbee37184f4d9ca1d4593025e7db11a"
-      },
-      "generator": "scripts/miroc6_report.py",
-      "numerical_manifest": "results/miroc6_report/input_manifest.json",
-      "updated_on": "2026-11-29"
+      "reason": "2026-11-29 最终 Task 1—4 选图未选用；从正文及图像附录移出，仓库图像保留。",
+      "retained_in_repository": true
     },
     {
       "source_index": 4,
-      "title": "GPCC 负 PDO 位相降水异常",
       "repo_path": "figures/task1-4/report_miroc6/MIROC6_04_cell_005_output_03.png",
-      "source_file": "figures/task1-4/report_miroc6/MIROC6_04_cell_005_output_03.png",
-      "source_sha256": "5f6fa5b35de340bd96869a2d4305b6988de10402e9a72cdaa7230eb8bb1b07e0",
-      "image_size": [
-        1826,
-        1485
-      ],
-      "batch": "M：MIROC6 原始资料与历史缓存、ERSSTv4/GPCC；2026-11-29 重算/重绘",
-      "scope": "1900—2014 年；ERSSTv4 PDO 位相与 GPCC 降水。",
-      "note": "仅显示陆地；采用 GPCC 有效覆盖掩膜，并沿 Natural Earth 1:5000万 海岸线隐藏海洋填色。降水异常/合成差单位为 mm/day，方差单位为 (mm/day)²。",
-      "figure_label": "图 A03",
-      "previous_version": {
-        "source_file": "D:\\Sandro_report_work\\MIROC6_T12\\cell_005_output_03.png",
-        "source_sha256": "1def29493bef99484ac959edae4c1e2a032d3251fca2492b033920e02b1205d8",
-        "image_size": [
-          692,
-          542
-        ],
-        "batch": "M：MIROC6 notebook 与硬盘输出",
-        "scope": "1900—2014 年；Task 1–2 为 r10i1p1f1。",
-        "note": "降水单位 mm/day；MIROC6 原图保留了海域，不能与 ACCESS 陆地掩膜图直接比较面积统计。",
-        "notebook_embedded_output": "D:\\Sandro_report_work\\MIROC6_T12\\cell_005_output_03.png",
-        "notebook_png_sha256": "1def29493bef99484ac959edae4c1e2a032d3251fca2492b033920e02b1205d8"
-      },
-      "generator": "scripts/miroc6_report.py",
-      "numerical_manifest": "results/miroc6_report/input_manifest.json",
-      "updated_on": "2026-11-29"
+      "reason": "2026-11-29 最终 Task 1—4 选图未选用；从正文及图像附录移出，仓库图像保留。",
+      "retained_in_repository": true
     },
     {
       "source_index": 5,
-      "title": "GPCC 正减负位相降水合成差",
       "repo_path": "figures/task1-4/report_miroc6/MIROC6_05_cell_005_output_05.png",
-      "source_file": "figures/task1-4/report_miroc6/MIROC6_05_cell_005_output_05.png",
-      "source_sha256": "efeb1be6ed4e7091f96c84962b0d183aa71126a06cf0400ab423f1af151663a9",
-      "image_size": [
-        1826,
-        1800
-      ],
-      "batch": "M：MIROC6 原始资料与历史缓存、ERSSTv4/GPCC；2026-11-29 重算/重绘",
-      "scope": "1900—2014 年；ERSSTv4 PDO 位相与 GPCC 降水。",
-      "note": "仅显示陆地；采用 GPCC 有效覆盖掩膜，并沿 Natural Earth 1:5000万 海岸线隐藏海洋填色。降水异常/合成差单位为 mm/day，方差单位为 (mm/day)²。白点为逐格点 Welch p<0.1，未校正自相关和多重比较。",
-      "figure_label": "图 A04",
-      "previous_version": {
-        "source_file": "D:\\Sandro_report_work\\MIROC6_T12\\cell_005_output_05.png",
-        "source_sha256": "8f440890e6513b22d252edd7756310aa8b13f7d975c668321def71560ee997aa",
-        "image_size": [
-          692,
-          542
-        ],
-        "batch": "M：MIROC6 notebook 与硬盘输出",
-        "scope": "1900—2014 年；Task 1–2 为 r10i1p1f1。",
-        "note": "降水单位 mm/day；MIROC6 原图保留了海域，不能与 ACCESS 陆地掩膜图直接比较面积统计。",
-        "notebook_embedded_output": "D:\\Sandro_report_work\\MIROC6_T12\\cell_005_output_05.png",
-        "notebook_png_sha256": "8f440890e6513b22d252edd7756310aa8b13f7d975c668321def71560ee997aa"
-      },
-      "generator": "scripts/miroc6_report.py",
-      "numerical_manifest": "results/miroc6_report/input_manifest.json",
-      "updated_on": "2026-11-29"
+      "reason": "2026-11-29 最终 Task 1—4 选图未选用；从正文及图像附录移出，仓库图像保留。",
+      "retained_in_repository": true
     },
     {
       "source_index": 6,
-      "title": "GPCC 位相降水三联图",
       "repo_path": "figures/task1-4/report_miroc6/MIROC6_06_cell_005_output_07.png",
-      "source_file": "figures/task1-4/report_miroc6/MIROC6_06_cell_005_output_07.png",
-      "source_sha256": "05b28569ef9502972b66221274cb22ae71dbd9d094c2a59e465ad558080001e1",
-      "image_size": [
-        4216,
-        1677
-      ],
-      "batch": "M：MIROC6 原始资料与历史缓存、ERSSTv4/GPCC；2026-11-29 重算/重绘",
-      "scope": "1900—2014 年；ERSSTv4 PDO 位相与 GPCC 降水。",
-      "note": "仅显示陆地；采用 GPCC 有效覆盖掩膜，并沿 Natural Earth 1:5000万 海岸线隐藏海洋填色。降水异常/合成差单位为 mm/day，方差单位为 (mm/day)²。白点为逐格点 Welch p<0.1，未校正自相关和多重比较。",
-      "figure_label": "图 A05",
-      "previous_version": {
-        "source_file": "D:\\Sandro_report_work\\MIROC6_T12\\cell_005_output_07.png",
-        "source_sha256": "9484dee2494f93cec85dcbed3d434b1d444fd73599e83eaa0d898977a4c746ef",
-        "image_size": [
-          1510,
-          566
-        ],
-        "batch": "M：MIROC6 notebook 与硬盘输出",
-        "scope": "1900—2014 年；Task 1–2 为 r10i1p1f1。",
-        "note": "降水单位 mm/day；MIROC6 原图保留了海域，不能与 ACCESS 陆地掩膜图直接比较面积统计。",
-        "notebook_embedded_output": "D:\\Sandro_report_work\\MIROC6_T12\\cell_005_output_07.png",
-        "notebook_png_sha256": "9484dee2494f93cec85dcbed3d434b1d444fd73599e83eaa0d898977a4c746ef"
-      },
-      "generator": "scripts/miroc6_report.py",
-      "numerical_manifest": "results/miroc6_report/input_manifest.json",
-      "updated_on": "2026-11-29"
+      "reason": "2026-11-29 最终 Task 1—4 选图未选用；从正文及图像附录移出，仓库图像保留。",
+      "retained_in_repository": true
     },
     {
       "source_index": 7,
-      "title": "MIROC6 r10 正位相降水异常",
       "repo_path": "figures/task1-4/report_miroc6/MIROC6_07_cell_005_output_09.png",
-      "source_file": "figures/task1-4/report_miroc6/MIROC6_07_cell_005_output_09.png",
-      "source_sha256": "91b2559b072aac26fc4a5485668b2a753b7ca6e077be987a1f9312ad94a1b2c8",
-      "image_size": [
-        1826,
-        1485
-      ],
-      "batch": "M：MIROC6 原始资料与历史缓存、ERSSTv4/GPCC；2026-11-29 重算/重绘",
-      "scope": "1900—2014 年；Task 1–2 为 r10i1p1f1。",
-      "note": "仅显示陆地；采用 GPCC 有效覆盖掩膜，并沿 Natural Earth 1:5000万 海岸线隐藏海洋填色。降水异常/合成差单位为 mm/day，方差单位为 (mm/day)²。",
-      "figure_label": "图 A06",
-      "previous_version": {
-        "source_file": "D:\\Sandro_report_work\\MIROC6_T12\\cell_005_output_09.png",
-        "source_sha256": "635d35e82fdb293717161efe15130a182029ce44b30437271cc2ad7ea664a584",
-        "image_size": [
-          692,
-          542
-        ],
-        "batch": "M：MIROC6 notebook 与硬盘输出",
-        "scope": "1900—2014 年；Task 1–2 为 r10i1p1f1。",
-        "note": "降水单位 mm/day；MIROC6 原图保留了海域，不能与 ACCESS 陆地掩膜图直接比较面积统计。",
-        "notebook_embedded_output": "D:\\Sandro_report_work\\MIROC6_T12\\cell_005_output_09.png",
-        "notebook_png_sha256": "635d35e82fdb293717161efe15130a182029ce44b30437271cc2ad7ea664a584"
-      },
-      "generator": "scripts/miroc6_report.py",
-      "numerical_manifest": "results/miroc6_report/input_manifest.json",
-      "updated_on": "2026-11-29"
+      "reason": "2026-11-29 最终 Task 1—4 选图未选用；从正文及图像附录移出，仓库图像保留。",
+      "retained_in_repository": true
     },
     {
       "source_index": 8,
-      "title": "MIROC6 r10 负位相降水异常",
       "repo_path": "figures/task1-4/report_miroc6/MIROC6_08_cell_005_output_11.png",
-      "source_file": "figures/task1-4/report_miroc6/MIROC6_08_cell_005_output_11.png",
-      "source_sha256": "cd9cbea91fd16ae08b11fe60d7a1320f9ee8a3ee73f31e197cda110922e25593",
-      "image_size": [
-        1826,
-        1485
-      ],
-      "batch": "M：MIROC6 原始资料与历史缓存、ERSSTv4/GPCC；2026-11-29 重算/重绘",
-      "scope": "1900—2014 年；Task 1–2 为 r10i1p1f1。",
-      "note": "仅显示陆地；采用 GPCC 有效覆盖掩膜，并沿 Natural Earth 1:5000万 海岸线隐藏海洋填色。降水异常/合成差单位为 mm/day，方差单位为 (mm/day)²。",
-      "figure_label": "图 A07",
-      "previous_version": {
-        "source_file": "D:\\Sandro_report_work\\MIROC6_T12\\cell_005_output_11.png",
-        "source_sha256": "0ef74de189bb78ec6a652ce061ad41dda21ddb05ec95a726945f417e99c928f2",
-        "image_size": [
-          692,
-          542
-        ],
-        "batch": "M：MIROC6 notebook 与硬盘输出",
-        "scope": "1900—2014 年；Task 1–2 为 r10i1p1f1。",
-        "note": "降水单位 mm/day；MIROC6 原图保留了海域，不能与 ACCESS 陆地掩膜图直接比较面积统计。",
-        "notebook_embedded_output": "D:\\Sandro_report_work\\MIROC6_T12\\cell_005_output_11.png",
-        "notebook_png_sha256": "0ef74de189bb78ec6a652ce061ad41dda21ddb05ec95a726945f417e99c928f2"
-      },
-      "generator": "scripts/miroc6_report.py",
-      "numerical_manifest": "results/miroc6_report/input_manifest.json",
-      "updated_on": "2026-11-29"
+      "reason": "2026-11-29 最终 Task 1—4 选图未选用；从正文及图像附录移出，仓库图像保留。",
+      "retained_in_repository": true
     },
     {
       "source_index": 9,
-      "title": "MIROC6 r10 正减负位相降水合成差",
       "repo_path": "figures/task1-4/report_miroc6/MIROC6_09_cell_005_output_13.png",
-      "source_file": "figures/task1-4/report_miroc6/MIROC6_09_cell_005_output_13.png",
-      "source_sha256": "3f570f4b9f3017067ca3d87bd1928e7bfc82b8d9393a2958fd12c65cd40e170c",
-      "image_size": [
-        1799,
-        1800
-      ],
-      "batch": "M：MIROC6 原始资料与历史缓存、ERSSTv4/GPCC；2026-11-29 重算/重绘",
-      "scope": "1900—2014 年；Task 1–2 为 r10i1p1f1。",
-      "note": "仅显示陆地；采用 GPCC 有效覆盖掩膜，并沿 Natural Earth 1:5000万 海岸线隐藏海洋填色。降水异常/合成差单位为 mm/day，方差单位为 (mm/day)²。白点为逐格点 Welch p<0.1，未校正自相关和多重比较。",
-      "figure_label": "图 A08",
-      "previous_version": {
-        "source_file": "D:\\Sandro_report_work\\MIROC6_T12\\cell_005_output_13.png",
-        "source_sha256": "6f0d2beb78d0be9935130b17a4df849ed3fbdc7ca458e730222fa62213ef15a2",
-        "image_size": [
-          692,
-          542
-        ],
-        "batch": "M：MIROC6 notebook 与硬盘输出",
-        "scope": "1900—2014 年；Task 1–2 为 r10i1p1f1。",
-        "note": "降水单位 mm/day；MIROC6 原图保留了海域，不能与 ACCESS 陆地掩膜图直接比较面积统计。",
-        "notebook_embedded_output": "D:\\Sandro_report_work\\MIROC6_T12\\cell_005_output_13.png",
-        "notebook_png_sha256": "6f0d2beb78d0be9935130b17a4df849ed3fbdc7ca458e730222fa62213ef15a2"
-      },
-      "generator": "scripts/miroc6_report.py",
-      "numerical_manifest": "results/miroc6_report/input_manifest.json",
-      "updated_on": "2026-11-29"
+      "reason": "2026-11-29 最终 Task 1—4 选图未选用；从正文及图像附录移出，仓库图像保留。",
+      "retained_in_repository": true
     },
     {
       "source_index": 10,
-      "title": "MIROC6 r10 位相降水三联图",
       "repo_path": "figures/task1-4/report_miroc6/MIROC6_10_cell_005_output_15.png",
-      "source_file": "figures/task1-4/report_miroc6/MIROC6_10_cell_005_output_15.png",
-      "source_sha256": "efececac6340757f75e14f49b36ba1b88708847761b63c0deeb31f4d566f20bb",
-      "image_size": [
-        4216,
-        1677
-      ],
-      "batch": "M：MIROC6 原始资料与历史缓存、ERSSTv4/GPCC；2026-11-29 重算/重绘",
-      "scope": "1900—2014 年；Task 1–2 为 r10i1p1f1。",
-      "note": "仅显示陆地；采用 GPCC 有效覆盖掩膜，并沿 Natural Earth 1:5000万 海岸线隐藏海洋填色。降水异常/合成差单位为 mm/day，方差单位为 (mm/day)²。白点为逐格点 Welch p<0.1，未校正自相关和多重比较。",
-      "figure_label": "图 A09",
-      "previous_version": {
-        "source_file": "D:\\Sandro_report_work\\MIROC6_T12\\cell_005_output_15.png",
-        "source_sha256": "27e1cb5fc5d221965568b06c3733ea0a8e82cb28a2a3ca98bf9744b7920e0387",
-        "image_size": [
-          1510,
-          566
-        ],
-        "batch": "M：MIROC6 notebook 与硬盘输出",
-        "scope": "1900—2014 年；Task 1–2 为 r10i1p1f1。",
-        "note": "降水单位 mm/day；MIROC6 原图保留了海域，不能与 ACCESS 陆地掩膜图直接比较面积统计。",
-        "notebook_embedded_output": "D:\\Sandro_report_work\\MIROC6_T12\\cell_005_output_15.png",
-        "notebook_png_sha256": "27e1cb5fc5d221965568b06c3733ea0a8e82cb28a2a3ca98bf9744b7920e0387"
-      },
-      "generator": "scripts/miroc6_report.py",
-      "numerical_manifest": "results/miroc6_report/input_manifest.json",
-      "updated_on": "2026-11-29"
+      "reason": "2026-11-29 最终 Task 1—4 选图未选用；从正文及图像附录移出，仓库图像保留。",
+      "retained_in_repository": true
     },
     {
       "source_index": 11,
-      "title": "观测与 MIROC6 r10 的 PDO 平滑序列",
       "repo_path": "figures/task1-4/report_miroc6/MIROC6_11_cell_005_output_17.png",
-      "source_file": "D:\\Sandro_report_work\\MIROC6_T12\\cell_005_output_17.png",
-      "source_sha256": "f66da21673cb05bac909db6c80833f2ec1277696d20020cf709aae08def181bf",
-      "image_size": [
-        1289,
-        690
-      ],
-      "batch": "M：MIROC6 notebook 与硬盘输出",
-      "scope": "1900—2014 年；Task 1–2 为 r10i1p1f1。",
-      "note": "",
-      "notebook_embedded_output": "D:\\Sandro_report_work\\MIROC6_T12\\cell_005_output_17.png",
-      "notebook_png_sha256": "f66da21673cb05bac909db6c80833f2ec1277696d20020cf709aae08def181bf",
-      "figure_label": "图 A10"
+      "reason": "2026-11-29 最终 Task 1—4 选图未选用；从正文及图像附录移出，仓库图像保留。",
+      "retained_in_repository": true
     },
     {
       "source_index": 12,
-      "title": "观测与 MIROC6 r10 的降水位相对照",
       "repo_path": "figures/task1-4/report_miroc6/MIROC6_12_cell_005_output_19.png",
-      "source_file": "figures/task1-4/report_miroc6/MIROC6_12_cell_005_output_19.png",
-      "source_sha256": "1d38166fda540a2b70d1cda46bd572477cd14f8cc2bc48024da3cb72fb007982",
-      "image_size": [
-        4155,
-        3351
-      ],
-      "batch": "M：MIROC6 原始资料与历史缓存、ERSSTv4/GPCC；2026-11-29 重算/重绘",
-      "scope": "1900—2014 年；Task 1–2 为 r10i1p1f1。",
-      "note": "仅显示陆地；采用 GPCC 有效覆盖掩膜，并沿 Natural Earth 1:5000万 海岸线隐藏海洋填色。降水异常/合成差单位为 mm/day，方差单位为 (mm/day)²。白点为逐格点 Welch p<0.1，未校正自相关和多重比较。",
-      "figure_label": "图 2",
-      "previous_version": {
-        "source_file": "D:\\Sandro_report_work\\MIROC6_T12\\cell_005_output_19.png",
-        "source_sha256": "c8b15b960271968b8558b5a4c7fcd596fffa23496b77317e36e19c6caaf9f3bd",
-        "image_size": [
-          1556,
-          1013
-        ],
-        "batch": "M：MIROC6 notebook 与硬盘输出",
-        "scope": "1900—2014 年；Task 1–2 为 r10i1p1f1。",
-        "note": "降水单位 mm/day；MIROC6 原图保留了海域，不能与 ACCESS 陆地掩膜图直接比较面积统计。",
-        "notebook_embedded_output": "D:\\Sandro_report_work\\MIROC6_T12\\cell_005_output_19.png",
-        "notebook_png_sha256": "c8b15b960271968b8558b5a4c7fcd596fffa23496b77317e36e19c6caaf9f3bd"
-      },
-      "generator": "scripts/miroc6_report.py",
-      "numerical_manifest": "results/miroc6_report/input_manifest.json",
-      "updated_on": "2026-11-29"
+      "reason": "2026-11-29 最终 Task 1—4 选图未选用；从正文及图像附录移出，仓库图像保留。",
+      "retained_in_repository": true
     },
+    {
+      "source_index": 16,
+      "repo_path": "figures/task1-4/report_miroc6/MIROC6_16_Task3_Figure4_Positive_Negative_Rainfall_Spread_1x2.png",
+      "reason": "2026-11-29 最终 Task 1—4 选图未选用；从正文及图像附录移出，仓库图像保留。",
+      "retained_in_repository": true
+    },
+    {
+      "source_index": 19,
+      "repo_path": "figures/task1-4/report_miroc6/MIROC6_19_Task4_T4-3_Positive_Phase_Rainfall_SSP_by_member_4x3.png",
+      "reason": "2026-11-29 最终 Task 1—4 选图未选用；从正文及图像附录移出，仓库图像保留。",
+      "retained_in_repository": true
+    },
+    {
+      "source_index": 20,
+      "repo_path": "figures/task1-4/report_miroc6/MIROC6_20_Task4_T4-4_Negative_Phase_Rainfall_SSP_by_member_4x3.png",
+      "reason": "2026-11-29 最终 Task 1—4 选图未选用；从正文及图像附录移出，仓库图像保留。",
+      "retained_in_repository": true
+    },
+    {
+      "source_index": 24,
+      "repo_path": "figures/task1-4/report_access/task1_pdo_access_r1.png",
+      "reason": "2026-11-29 最终 Task 1—4 选图未选用；从正文及图像附录移出，仓库图像保留。",
+      "retained_in_repository": true
+    },
+    {
+      "source_index": 25,
+      "repo_path": "figures/task1-4/report_access/task1_pdo_access_r2.png",
+      "reason": "2026-11-29 最终 Task 1—4 选图未选用；从正文及图像附录移出，仓库图像保留。",
+      "retained_in_repository": true
+    },
+    {
+      "source_index": 26,
+      "repo_path": "figures/task1-4/report_access/task1_pdo_access_r3.png",
+      "reason": "2026-11-29 最终 Task 1—4 选图未选用；从正文及图像附录移出，仓库图像保留。",
+      "retained_in_repository": true
+    },
+    {
+      "source_index": 27,
+      "repo_path": "figures/task1-4/report_access/task1_pdo_access_r4.png",
+      "reason": "2026-11-29 最终 Task 1—4 选图未选用；从正文及图像附录移出，仓库图像保留。",
+      "retained_in_repository": true
+    },
+    {
+      "source_index": 28,
+      "repo_path": "figures/task1-4/report_access/task1_pdo_access_r5.png",
+      "reason": "2026-11-29 最终 Task 1—4 选图未选用；从正文及图像附录移出，仓库图像保留。",
+      "retained_in_repository": true
+    },
+    {
+      "source_index": 29,
+      "repo_path": "figures/task1-4/report_access/task1_pdo_ersst.png",
+      "reason": "2026-11-29 最终 Task 1—4 选图未选用；从正文及图像附录移出，仓库图像保留。",
+      "retained_in_repository": true
+    },
+    {
+      "source_index": 32,
+      "repo_path": "figures/task1-4/report_access/task2_obs_three_panels.png",
+      "reason": "2026-11-29 最终 Task 1—4 选图未选用；从正文及图像附录移出，仓库图像保留。",
+      "retained_in_repository": true
+    },
+    {
+      "source_index": 34,
+      "repo_path": "figures/task1-4/report_access/task2_members_three_panels.png",
+      "reason": "2026-11-29 最终 Task 1—4 选图未选用；从正文及图像附录移出，仓库图像保留。",
+      "retained_in_repository": true
+    },
+    {
+      "source_index": 39,
+      "repo_path": "figures/task1-4/report_access/Task3_Figure1_PDO_EOF1_Spread.png",
+      "reason": "2026-11-29 最终 Task 1—4 选图未选用；从正文及图像附录移出，仓库图像保留。",
+      "retained_in_repository": true
+    },
+    {
+      "source_index": 40,
+      "repo_path": "figures/task1-4/report_access/Task3_Figure2_PC1.png",
+      "reason": "2026-11-29 最终 Task 1—4 选图未选用；从正文及图像附录移出，仓库图像保留。",
+      "retained_in_repository": true
+    },
+    {
+      "source_index": 41,
+      "repo_path": "figures/task1-4/report_access/Task3_Figure3_Rainfall_Composite_Spread.png",
+      "reason": "2026-11-29 最终 Task 1—4 选图未选用；从正文及图像附录移出，仓库图像保留。",
+      "retained_in_repository": true
+    },
+    {
+      "source_index": 42,
+      "repo_path": "figures/task1-4/report_access/Task3_Figure4_Positive_Negative_Rainfall_Spread.png",
+      "reason": "2026-11-29 最终 Task 1—4 选图未选用；从正文及图像附录移出，仓库图像保留。",
+      "retained_in_repository": true
+    },
+    {
+      "source_index": 45,
+      "repo_path": "figures/task1-4/report_access/Task4_T4-3_Positive_Phase_Rainfall_by_member.png",
+      "reason": "2026-11-29 最终 Task 1—4 选图未选用；从正文及图像附录移出，仓库图像保留。",
+      "retained_in_repository": true
+    },
+    {
+      "source_index": 46,
+      "repo_path": "figures/task1-4/report_access/Task4_T4-4_Negative_Phase_Rainfall_by_member.png",
+      "reason": "2026-11-29 最终 Task 1—4 选图未选用；从正文及图像附录移出，仓库图像保留。",
+      "retained_in_repository": true
+    },
+    {
+      "source_index": 49,
+      "repo_path": "figures/task1-4/report_access/Task4_T4-7_Scenario_Difference_SSP245_minus_Historical.png",
+      "reason": "2026-11-29 最终 Task 1—4 选图未选用；从正文及图像附录移出，仓库图像保留。",
+      "retained_in_repository": true
+    },
+    {
+      "source_index": 50,
+      "repo_path": "figures/task1-4/report_access/Task4_T4-8_Composite_Difference_SSP585_minus_Historical.png",
+      "reason": "2026-11-29 最终 Task 1—4 选图未选用；从正文及图像附录移出，仓库图像保留。",
+      "retained_in_repository": true
+    }
+  ],
+  "figures": [
     {
       "source_index": 13,
       "title": "MIROC6 十成员与观测历史 PDO 空间型及成员方差",
       "repo_path": "figures/task1-4/report_miroc6/MIROC6_13_Task3_Figure1_PDO_EOF1_Spread_4x3.png",
       "source_file": "figures/task1-4/report_miroc6/MIROC6_13_Task3_Figure1_PDO_EOF1_Spread_4x3.png",
-      "source_sha256": "3633824c6f9cc74edd416f1d1a3e934b3a17892b051d33da7501bfa7f5da03d8",
+      "source_sha256": "c5d20d7de39063b15ec659b77be0372a6b9e5b3714ba04e59b8b50e9f6dca14a",
       "image_size": [
         4604,
         4108
@@ -369,7 +225,7 @@
       "batch": "M：MIROC6 原始资料与历史缓存、ERSSTv4/GPCC；2026-11-29 重算/重绘",
       "scope": "1900—2014 年；MIROC6 r1–r10，加 ERSSTv4 观测对照。",
       "note": "空间型为 SST 对标准化 PC1 的回归/协方差型，单位为 °C；观测和模式使用相同色标。Spread 是十个模式成员的样本方差（ddof=1），不包含观测。",
-      "figure_label": "图 3",
+      "figure_label": "图 1",
       "previous_version": {
         "source_file": "E:\\Sandro Dachuang\\task3_historical_subplot_outputs\\Task3_Figure1_PDO_EOF1_Spread_4x3.png",
         "source_sha256": "cebc7c7fa206e62b9f385a60a2c74990c29be3e49f28491fde837d40e8aed561",
@@ -385,14 +241,16 @@
       },
       "generator": "scripts/miroc6_report.py",
       "numerical_manifest": "results/miroc6_report/input_manifest.json",
-      "updated_on": "2026-11-29"
+      "updated_on": "2026-11-29",
+      "location": "正文",
+      "style_revision": "2026-11-29: observation/member title typography unified; numerical data unchanged."
     },
     {
       "source_index": 14,
       "title": "MIROC6 十成员与观测历史 PDO 时间序列",
       "repo_path": "figures/task1-4/report_miroc6/MIROC6_14_Task3_Figure2_PC1_5x2.png",
       "source_file": "figures/task1-4/report_miroc6/MIROC6_14_Task3_Figure2_PC1_5x2.png",
-      "source_sha256": "bb0ad55f99921f22a6edbc2f7d6527c541e7dcf7feff62ec14dac43c64e713a2",
+      "source_sha256": "910cf8e45d63e9d5b3c88f4de488dfeddc2e6659d00154b1a792669a5bb0d29d",
       "image_size": [
         4647,
         4649
@@ -400,7 +258,7 @@
       "batch": "M：MIROC6 原始资料与历史缓存、ERSSTv4/GPCC；2026-11-29 重算/重绘",
       "scope": "1900—2014 年；MIROC6 r1–r10，加 ERSSTv4 观测对照。",
       "note": "红蓝为月度标准化 PC1，黑线为九年滑动平均；第六行是观测。为保持链接，文件名保留原 5x2 字样。",
-      "figure_label": "图 A11",
+      "figure_label": "图 2",
       "previous_version": {
         "source_file": "E:\\Sandro Dachuang\\task3_historical_subplot_outputs\\Task3_Figure2_PC1_5x2.png",
         "source_sha256": "33c089809b04ac4c012aa0d56804f3f15d361d55a4c8c339f9963549c79005ae",
@@ -416,22 +274,24 @@
       },
       "generator": "scripts/miroc6_report.py",
       "numerical_manifest": "results/miroc6_report/input_manifest.json",
-      "updated_on": "2026-11-29"
+      "updated_on": "2026-11-29",
+      "location": "正文",
+      "style_revision": "2026-11-29: observation/member title typography unified; numerical data unchanged."
     },
     {
       "source_index": 15,
       "title": "MIROC6 十成员与观测历史降水合成差及成员方差",
       "repo_path": "figures/task1-4/report_miroc6/MIROC6_15_Task3_Figure3_Rainfall_Composite_Spread_4x3.png",
       "source_file": "figures/task1-4/report_miroc6/MIROC6_15_Task3_Figure3_Rainfall_Composite_Spread_4x3.png",
-      "source_sha256": "ae1382f8c1870ec3e60deaffbbb2a6f0502c7f392e5cc68fa8a32d1cc52b87b8",
+      "source_sha256": "e0668a2885fdf754c4ff30e0f755f909923e422aac042b32659f15016ac6669b",
       "image_size": [
-        4040,
+        4039,
         4950
       ],
       "batch": "M：MIROC6 原始资料与历史缓存、ERSSTv4/GPCC；2026-11-29 重算/重绘",
       "scope": "1900—2014 年；MIROC6 r1–r10，加 ERSSTv4 位相与 GPCC 降水观测对照。",
       "note": "仅显示陆地；采用 GPCC 有效覆盖掩膜，并沿 Natural Earth 1:5000万 海岸线隐藏海洋填色。降水异常/合成差单位为 mm/day，方差单位为 (mm/day)²。Spread 是十个模式成员的样本方差（ddof=1），不包含观测。",
-      "figure_label": "图 4",
+      "figure_label": "图 3",
       "previous_version": {
         "source_file": "E:\\Sandro Dachuang\\task3_historical_subplot_outputs\\Task3_Figure3_Rainfall_Composite_Spread_4x3.png",
         "source_sha256": "93ad4eba1460b29fa62497649939a772466146f39a2c4388acc0452925987d25",
@@ -447,38 +307,9 @@
       },
       "generator": "scripts/miroc6_report.py",
       "numerical_manifest": "results/miroc6_report/input_manifest.json",
-      "updated_on": "2026-11-29"
-    },
-    {
-      "source_index": 16,
-      "title": "MIROC6 正、负位相降水的成员方差",
-      "repo_path": "figures/task1-4/report_miroc6/MIROC6_16_Task3_Figure4_Positive_Negative_Rainfall_Spread_1x2.png",
-      "source_file": "figures/task1-4/report_miroc6/MIROC6_16_Task3_Figure4_Positive_Negative_Rainfall_Spread_1x2.png",
-      "source_sha256": "4e2d15f2413e8455fbe0980bd07930e6919b6abe928b97d3437a34bad89a6a5f",
-      "image_size": [
-        3345,
-        2071
-      ],
-      "batch": "M：MIROC6 原始资料与历史缓存、ERSSTv4/GPCC；2026-11-29 重算/重绘",
-      "scope": "1900—2014 年；r1–r10。",
-      "note": "仅显示陆地；采用 GPCC 有效覆盖掩膜，并沿 Natural Earth 1:5000万 海岸线隐藏海洋填色。降水异常/合成差单位为 mm/day，方差单位为 (mm/day)²。Spread 是十个模式成员的样本方差（ddof=1），不包含观测。",
-      "figure_label": "图 A12",
-      "previous_version": {
-        "source_file": "E:\\Sandro Dachuang\\task3_historical_subplot_outputs\\Task3_Figure4_Positive_Negative_Rainfall_Spread_1x2.png",
-        "source_sha256": "21d1c615df77555e1fcf2592e61b63895c30331d7c8bef3edd73df505116f564",
-        "image_size": [
-          3221,
-          1751
-        ],
-        "batch": "M：MIROC6 notebook 与硬盘输出",
-        "scope": "1900—2014 年；r1–r10。",
-        "note": "Spread 是成员间样本方差，不是成员平均降水图。",
-        "notebook_embedded_output": "D:\\Sandro_report_work\\MIROC6_T34\\cell_002_output_07.png",
-        "notebook_png_sha256": "2fad5315d70d65883192298637d64088bdc5814d0c546698263a74d2fc99b592"
-      },
-      "generator": "scripts/miroc6_report.py",
-      "numerical_manifest": "results/miroc6_report/input_manifest.json",
-      "updated_on": "2026-11-29"
+      "updated_on": "2026-11-29",
+      "location": "正文",
+      "style_revision": "2026-11-29: observation/member title typography unified; numerical data unchanged."
     },
     {
       "source_index": 17,
@@ -493,7 +324,7 @@
       "batch": "M：MIROC6 原始资料与历史缓存、ERSSTv4/GPCC；2026-11-29 重算/重绘",
       "scope": "2015—2100 年；SSP126、SSP245、SSP370、SSP585；r1、r5、r9。",
       "note": "空间型为 SST 对标准化 PC1 的回归/协方差型，单位为 °C。",
-      "figure_label": "图 A13",
+      "figure_label": "图 4",
       "previous_version": {
         "source_file": "E:\\Sandro Dachuang\\task4_future_subplot_outputs\\Task4_T4-1_Future_PDO_EOF1_SSP_by_member_4x3.png",
         "source_sha256": "35fd1ffa8bda571fcafa1aca6f91a56d4c6857d18cd39b7613892cb5ccc9cfd6",
@@ -509,11 +340,12 @@
       },
       "generator": "scripts/miroc6_report.py",
       "numerical_manifest": "results/miroc6_report/input_manifest.json",
-      "updated_on": "2026-11-29"
+      "updated_on": "2026-11-29",
+      "location": "正文"
     },
     {
       "source_index": 18,
-      "title": "MIROC6 四情景三成员未来 PC1",
+      "title": "MIROC6 四情景三成员未来 PDO 时间序列",
       "repo_path": "figures/task1-4/report_miroc6/MIROC6_18_Task4_T4-2_Future_PC1_SSP_by_member_4x3.png",
       "source_file": "figures/task1-4/report_miroc6/MIROC6_18_Task4_T4-2_Future_PC1_SSP_by_member_4x3.png",
       "source_sha256": "b2d0288a0c1897ddfe1e08b9ccb0dff3496b536de3c60bc8974f17ea669c1cc7",
@@ -524,7 +356,7 @@
       "batch": "M：MIROC6 原始资料与历史缓存、ERSSTv4/GPCC；2026-11-29 重算/重绘",
       "scope": "2015—2100 年；SSP126、SSP245、SSP370、SSP585；r1、r5、r9。",
       "note": "",
-      "figure_label": "图 A14",
+      "figure_label": "图 5",
       "previous_version": {
         "source_file": "E:\\Sandro Dachuang\\task4_future_subplot_outputs\\Task4_T4-2_Future_PC1_SSP_by_member_4x3.png",
         "source_sha256": "a052a0ff1035c2401ae2fa788873ebff14c765bc8fd919504126fc896c5bdc0d",
@@ -540,69 +372,8 @@
       },
       "generator": "scripts/miroc6_report.py",
       "numerical_manifest": "results/miroc6_report/input_manifest.json",
-      "updated_on": "2026-11-29"
-    },
-    {
-      "source_index": 19,
-      "title": "MIROC6 四情景三成员正位相降水异常",
-      "repo_path": "figures/task1-4/report_miroc6/MIROC6_19_Task4_T4-3_Positive_Phase_Rainfall_SSP_by_member_4x3.png",
-      "source_file": "figures/task1-4/report_miroc6/MIROC6_19_Task4_T4-3_Positive_Phase_Rainfall_SSP_by_member_4x3.png",
-      "source_sha256": "599e60022182dcf47f2ab2dd7ca32040c27f640c90aa61de3e5f50abc4272c90",
-      "image_size": [
-        4112,
-        4899
-      ],
-      "batch": "M：MIROC6 原始资料与历史缓存、ERSSTv4/GPCC；2026-11-29 重算/重绘",
-      "scope": "2015—2100 年；SSP126、SSP245、SSP370、SSP585；r1、r5、r9。",
-      "note": "仅显示陆地；采用 GPCC 有效覆盖掩膜，并沿 Natural Earth 1:5000万 海岸线隐藏海洋填色。降水异常/合成差单位为 mm/day，方差单位为 (mm/day)²。",
-      "figure_label": "图 A15",
-      "previous_version": {
-        "source_file": "E:\\Sandro Dachuang\\task4_future_subplot_outputs\\Task4_T4-3_Positive_Phase_Rainfall_SSP_by_member_4x3.png",
-        "source_sha256": "e8a5eded6ef45336d593d64a996815b9f230307bfa226568c6c4b5cb09fa98a0",
-        "image_size": [
-          3655,
-          4403
-        ],
-        "batch": "M：MIROC6 notebook 与硬盘输出",
-        "scope": "2015—2100 年；SSP126、SSP245、SSP370、SSP585；仅 r3、r4、r6。",
-        "note": "降水单位 mm/day；MIROC6 原图保留了海域，不能与 ACCESS 陆地掩膜图直接比较面积统计。",
-        "notebook_embedded_output": "D:\\Sandro_report_work\\MIROC6_T34\\cell_004_output_05.png",
-        "notebook_png_sha256": "b3c0d98aa753216f5bc9d5a6b18a1c6512da62c68e6c2b9013d6459301291974"
-      },
-      "generator": "scripts/miroc6_report.py",
-      "numerical_manifest": "results/miroc6_report/input_manifest.json",
-      "updated_on": "2026-11-29"
-    },
-    {
-      "source_index": 20,
-      "title": "MIROC6 四情景三成员负位相降水异常",
-      "repo_path": "figures/task1-4/report_miroc6/MIROC6_20_Task4_T4-4_Negative_Phase_Rainfall_SSP_by_member_4x3.png",
-      "source_file": "figures/task1-4/report_miroc6/MIROC6_20_Task4_T4-4_Negative_Phase_Rainfall_SSP_by_member_4x3.png",
-      "source_sha256": "a2217ad22b02c6a44c3c6dfcfe514b6a2c3e1283962a0f05a8c52f4c5cc5d364",
-      "image_size": [
-        4112,
-        4899
-      ],
-      "batch": "M：MIROC6 原始资料与历史缓存、ERSSTv4/GPCC；2026-11-29 重算/重绘",
-      "scope": "2015—2100 年；SSP126、SSP245、SSP370、SSP585；r1、r5、r9。",
-      "note": "仅显示陆地；采用 GPCC 有效覆盖掩膜，并沿 Natural Earth 1:5000万 海岸线隐藏海洋填色。降水异常/合成差单位为 mm/day，方差单位为 (mm/day)²。",
-      "figure_label": "图 A16",
-      "previous_version": {
-        "source_file": "E:\\Sandro Dachuang\\task4_future_subplot_outputs\\Task4_T4-4_Negative_Phase_Rainfall_SSP_by_member_4x3.png",
-        "source_sha256": "9d850898eb7a580ec3afd453e299bce75bc06fbde4838480ae839a508cf8a223",
-        "image_size": [
-          3655,
-          4403
-        ],
-        "batch": "M：MIROC6 notebook 与硬盘输出",
-        "scope": "2015—2100 年；SSP126、SSP245、SSP370、SSP585；仅 r3、r4、r6。",
-        "note": "降水单位 mm/day；MIROC6 原图保留了海域，不能与 ACCESS 陆地掩膜图直接比较面积统计。",
-        "notebook_embedded_output": "D:\\Sandro_report_work\\MIROC6_T34\\cell_004_output_07.png",
-        "notebook_png_sha256": "4225ca4cd05a1fd9885d19cfd94a18afc72fa3aed7538ed5064389cc83077ce7"
-      },
-      "generator": "scripts/miroc6_report.py",
-      "numerical_manifest": "results/miroc6_report/input_manifest.json",
-      "updated_on": "2026-11-29"
+      "updated_on": "2026-11-29",
+      "location": "正文"
     },
     {
       "source_index": 22,
@@ -617,7 +388,7 @@
       "batch": "M：MIROC6 原始资料与历史缓存、ERSSTv4/GPCC；2026-11-29 重算/重绘",
       "scope": "2015—2100 年；SSP126、SSP245、SSP370、SSP585；r1、r5、r9。",
       "note": "仅显示陆地；采用 GPCC 有效覆盖掩膜，并沿 Natural Earth 1:5000万 海岸线隐藏海洋填色。降水异常/合成差单位为 mm/day，方差单位为 (mm/day)²。",
-      "figure_label": "图 5",
+      "figure_label": "图 6",
       "previous_version": {
         "source_file": "E:\\Sandro Dachuang\\task4_future_subplot_outputs\\Task4_T4-6_Composite_Difference_SSP_by_member_4x3.png",
         "source_sha256": "4147d3353acb497d470a78fe3f4e50690789ec38f7b5fc5443af0cb78e6ed9ad",
@@ -633,101 +404,12 @@
       },
       "generator": "scripts/miroc6_report.py",
       "numerical_manifest": "results/miroc6_report/input_manifest.json",
-      "updated_on": "2026-11-29"
-    },
-    {
-      "source_index": 24,
-      "title": "ACCESS-CM2 r1 历史 PDO 空间型与 PC1",
-      "repo_path": "figures/task1-4/report_access/task1_pdo_access_r1.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task1-4\\report_access\\task1_pdo_access_r1.png",
-      "source_sha256": "18387707906f8e42f635c7ce7d557ca06d13185aec96e6db0f6b9acc3b348a30",
-      "image_size": [
-        1562,
-        1291
-      ],
-      "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
-      "scope": "1900—2014 年；历史 r1–r5。",
-      "note": "",
-      "figure_label": "图 A17"
-    },
-    {
-      "source_index": 25,
-      "title": "ACCESS-CM2 r2 历史 PDO 空间型与 PC1",
-      "repo_path": "figures/task1-4/report_access/task1_pdo_access_r2.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task1-4\\report_access\\task1_pdo_access_r2.png",
-      "source_sha256": "9a3acbe94d46bec79630a5da41362794743c22744dad053e897696d487c79de6",
-      "image_size": [
-        1562,
-        1291
-      ],
-      "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
-      "scope": "1900—2014 年；历史 r1–r5。",
-      "note": "",
-      "figure_label": "图 A18"
-    },
-    {
-      "source_index": 26,
-      "title": "ACCESS-CM2 r3 历史 PDO 空间型与 PC1",
-      "repo_path": "figures/task1-4/report_access/task1_pdo_access_r3.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task1-4\\report_access\\task1_pdo_access_r3.png",
-      "source_sha256": "1e94bfa23725453125717481f9e437e82d32d6b3eddaa8bddc9996e4fa284f63",
-      "image_size": [
-        1562,
-        1291
-      ],
-      "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
-      "scope": "1900—2014 年；历史 r1–r5。",
-      "note": "",
-      "figure_label": "图 A19"
-    },
-    {
-      "source_index": 27,
-      "title": "ACCESS-CM2 r4 历史 PDO 空间型与 PC1",
-      "repo_path": "figures/task1-4/report_access/task1_pdo_access_r4.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task1-4\\report_access\\task1_pdo_access_r4.png",
-      "source_sha256": "3ff11d62a6bf1977b92903751a0ffd13df5865759825e7744e1e97be299f660d",
-      "image_size": [
-        1562,
-        1291
-      ],
-      "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
-      "scope": "1900—2014 年；历史 r1–r5。",
-      "note": "",
-      "figure_label": "图 A20"
-    },
-    {
-      "source_index": 28,
-      "title": "ACCESS-CM2 r5 历史 PDO 空间型与 PC1",
-      "repo_path": "figures/task1-4/report_access/task1_pdo_access_r5.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task1-4\\report_access\\task1_pdo_access_r5.png",
-      "source_sha256": "bf10627ae35fc76962aa737f95af6fbb70f249be4c240a74dd7309ff809db20e",
-      "image_size": [
-        1562,
-        1291
-      ],
-      "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
-      "scope": "1900—2014 年；历史 r1–r5。",
-      "note": "",
-      "figure_label": "图 A21"
-    },
-    {
-      "source_index": 29,
-      "title": "ERSSTv4 PDO 空间型与 PC1",
-      "repo_path": "figures/task1-4/report_access/task1_pdo_ersst.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task1-4\\report_access\\task1_pdo_ersst.png",
-      "source_sha256": "1ce29294becce42cc324495c060acb023870d3cb98dc326b71f3dcbcc7fcf62e",
-      "image_size": [
-        1562,
-        1291
-      ],
-      "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
-      "scope": "1900—2014 年；历史 r1–r5。",
-      "note": "",
-      "figure_label": "图 A22"
+      "updated_on": "2026-11-29",
+      "location": "正文"
     },
     {
       "source_index": 30,
-      "title": "ACCESS-CM2 五成员与观测 PDO 对照",
+      "title": "ACCESS-CM2 五成员与观测 PDO 空间型",
       "repo_path": "figures/task1-4/report_access/task1_pdo_members.png",
       "source_file": "C:\\Users\\86133\\Sandro\\figures\\task1-4\\report_access\\task1_pdo_members.png",
       "source_sha256": "c135aeeb4b486607bba86584ccca3e86f6fb35ffbc4ab982adda9605b9ca5297",
@@ -738,41 +420,12 @@
       "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
       "scope": "1900—2014 年；历史 r1–r5。",
       "note": "",
-      "figure_label": "图 6"
-    },
-    {
-      "source_index": 31,
-      "title": "ACCESS-CM2 五成员与观测降水合成差对照",
-      "repo_path": "figures/task1-4/report_access/task2_composite_obs_members.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task1-4\\report_access\\task2_composite_obs_members.png",
-      "source_sha256": "73d4348c12ea1147a6db5c297c74ec4a41e8ab9d3fb68c3d8a358c29bd472042",
-      "image_size": [
-        2998,
-        2026
-      ],
-      "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
-      "scope": "1900—2014 年；历史 r1–r5。",
-      "note": "仅陆地；降水异常/合成差为 mm/day，成员方差为 (mm/day)²。白点若存在，表示未校正自相关和多重比较的逐格点 p<0.1。",
-      "figure_label": "图 7"
-    },
-    {
-      "source_index": 32,
-      "title": "ACCESS 流程中的 GPCC 位相降水三联图",
-      "repo_path": "figures/task1-4/report_access/task2_obs_three_panels.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task1-4\\report_access\\task2_obs_three_panels.png",
-      "source_sha256": "2ecd5bc33ca35ae22bca6a7d8cb3fbee8cead9851cba12d384bbb119444608a2",
-      "image_size": [
-        3822,
-        1181
-      ],
-      "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
-      "scope": "1900—2014 年；历史 r1–r5。",
-      "note": "仅陆地；降水异常/合成差为 mm/day，成员方差为 (mm/day)²。白点若存在，表示未校正自相关和多重比较的逐格点 p<0.1。",
-      "figure_label": "图 A23"
+      "figure_label": "图 7",
+      "location": "正文"
     },
     {
       "source_index": 33,
-      "title": "ACCESS-CM2 与观测 PDO 时间序列",
+      "title": "ACCESS-CM2 与观测历史 PDO 时间序列",
       "repo_path": "figures/task1-4/report_access/task2_pdo_timeseries.png",
       "source_file": "C:\\Users\\86133\\Sandro\\figures\\task1-4\\report_access\\task2_pdo_timeseries.png",
       "source_sha256": "b7b191fa10162386a1b06b323a1a31f92fd2ed39d4c9c25bbf15f921532e8e45",
@@ -783,98 +436,24 @@
       "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
       "scope": "1900—2014 年；历史 r1–r5。",
       "note": "",
-      "figure_label": "图 A24"
-    },
-    {
-      "source_index": 34,
-      "title": "ACCESS-CM2 R1–R5 历史位相降水总图",
-      "repo_path": "figures/task1-4/report_access/task2_members_three_panels.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task1-4\\report_access\\task2_members_three_panels.png",
-      "source_sha256": "85943781f8056f81e2808f4ba130d49c701c35373b9b9b6d0cd76175098b68f0",
-      "image_size": [
-        2972,
-        4841
-      ],
-      "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
-      "scope": "1900—2014 年；历史 r1–r5。",
-      "note": "5 行 × 3 列；R1–R5 × 正位相/负位相/合成差，共用色标（mm/day）。仅陆地，白点为逐格点 p<0.1，未校正自相关和多重比较。",
-      "figure_label": "图 A25–A29",
-      "source_indices": [
-        34,
-        35,
-        36,
-        37,
-        38
-      ],
-      "updated_on": "2026-11-28",
-      "source_results": [
-        "results/task2_r1.nc",
-        "results/task2_r2.nc",
-        "results/task2_r3.nc",
-        "results/task2_r4.nc",
-        "results/task2_r5.nc"
-      ]
-    },
-    {
-      "source_index": 39,
-      "title": "ACCESS-CM2 历史 PDO 空间型及成员方差",
-      "repo_path": "figures/task1-4/report_access/Task3_Figure1_PDO_EOF1_Spread.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task1-4\\report_access\\Task3_Figure1_PDO_EOF1_Spread.png",
-      "source_sha256": "c5c3545ed15c6810669a2a71bc801780e97d3121cc7566a57c5d9f95f85e586f",
-      "image_size": [
-        3323,
-        1499
-      ],
-      "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
-      "scope": "1900—2014 年；历史 r1–r5。",
-      "note": "",
-      "figure_label": "图 A30"
-    },
-    {
-      "source_index": 40,
-      "title": "ACCESS-CM2 历史 PC1 与九年平滑序列",
-      "repo_path": "figures/task1-4/report_access/Task3_Figure2_PC1.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task1-4\\report_access\\Task3_Figure2_PC1.png",
-      "source_sha256": "79e1a47397d322638303b69ba9dba507e2c547652b3fb266942b4c30629f051c",
-      "image_size": [
-        2979,
-        2068
-      ],
-      "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
-      "scope": "1900—2014 年；历史 r1–r5。",
-      "note": "",
-      "figure_label": "图 A31"
-    },
-    {
-      "source_index": 41,
-      "title": "ACCESS-CM2 历史降水合成差及成员方差",
-      "repo_path": "figures/task1-4/report_access/Task3_Figure3_Rainfall_Composite_Spread.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task1-4\\report_access\\Task3_Figure3_Rainfall_Composite_Spread.png",
-      "source_sha256": "d2c741de5b79577fc1b085b569836118eddaaf3b4787f61505903d21d37cb4e6",
-      "image_size": [
-        3022,
-        1979
-      ],
-      "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
-      "scope": "1900—2014 年；历史 r1–r5。",
-      "note": "仅陆地；降水异常/合成差为 mm/day，成员方差为 (mm/day)²。面板 r(obs) 为各成员合成差与观测合成差的空间相关。2026-11-25 从逐成员结果重画，移除基于降水成员平均的标注。",
       "figure_label": "图 8",
-      "updated_on": "2026-11-25"
+      "location": "正文"
     },
     {
-      "source_index": 42,
-      "title": "ACCESS-CM2 正、负位相降水的成员方差",
-      "repo_path": "figures/task1-4/report_access/Task3_Figure4_Positive_Negative_Rainfall_Spread.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task1-4\\report_access\\Task3_Figure4_Positive_Negative_Rainfall_Spread.png",
-      "source_sha256": "7ad8ad61ffd1043faf483429337dbea5dde1b91ccc8fdd815684c95d8a3141cb",
+      "source_index": 31,
+      "title": "ACCESS-CM2 五成员与观测历史降水合成差",
+      "repo_path": "figures/task1-4/report_access/task2_composite_obs_members.png",
+      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task1-4\\report_access\\task2_composite_obs_members.png",
+      "source_sha256": "73d4348c12ea1147a6db5c297c74ec4a41e8ab9d3fb68c3d8a358c29bd472042",
       "image_size": [
-        2622,
-        1113
+        2998,
+        2026
       ],
       "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
       "scope": "1900—2014 年；历史 r1–r5。",
       "note": "仅陆地；降水异常/合成差为 mm/day，成员方差为 (mm/day)²。白点若存在，表示未校正自相关和多重比较的逐格点 p<0.1。",
-      "figure_label": "图 A32"
+      "figure_label": "图 9",
+      "location": "正文"
     },
     {
       "source_index": 43,
@@ -889,11 +468,12 @@
       "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
       "scope": "2015—2100 年；SSP245、SSP585，r1–r5。",
       "note": "",
-      "figure_label": "图 9"
+      "figure_label": "图 10",
+      "location": "正文"
     },
     {
       "source_index": 44,
-      "title": "ACCESS-CM2 两情景五成员未来 PC1",
+      "title": "ACCESS-CM2 两情景五成员未来 PDO 时间序列",
       "repo_path": "figures/task1-4/report_access/Task4_T4-2_Future_PC1_by_member.png",
       "source_file": "C:\\Users\\86133\\Sandro\\figures\\task1-4\\report_access\\Task4_T4-2_Future_PC1_by_member.png",
       "source_sha256": "0c9218dd6fb443d1f168ed38aa2a398d1c013e828e7f1df476a7164cca71996a",
@@ -904,41 +484,12 @@
       "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
       "scope": "2015—2100 年；SSP245、SSP585，r1–r5。",
       "note": "",
-      "figure_label": "图 A33"
-    },
-    {
-      "source_index": 45,
-      "title": "ACCESS-CM2 两情景五成员正位相降水异常",
-      "repo_path": "figures/task1-4/report_access/Task4_T4-3_Positive_Phase_Rainfall_by_member.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task1-4\\report_access\\Task4_T4-3_Positive_Phase_Rainfall_by_member.png",
-      "source_sha256": "cbd2ae0bf6f9d3fe57005965c221edea20b5f53aa25bb09e293905edb0fade46",
-      "image_size": [
-        4292,
-        1702
-      ],
-      "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
-      "scope": "2015—2100 年；SSP245、SSP585，r1–r5。",
-      "note": "仅陆地；降水异常/合成差为 mm/day，成员方差为 (mm/day)²。白点若存在，表示未校正自相关和多重比较的逐格点 p<0.1。",
-      "figure_label": "图 A34"
-    },
-    {
-      "source_index": 46,
-      "title": "ACCESS-CM2 两情景五成员负位相降水异常",
-      "repo_path": "figures/task1-4/report_access/Task4_T4-4_Negative_Phase_Rainfall_by_member.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task1-4\\report_access\\Task4_T4-4_Negative_Phase_Rainfall_by_member.png",
-      "source_sha256": "c5ce688e3277d4c529361bdb3ffa6f37992588d087f46d91a395bc8b96e2dd51",
-      "image_size": [
-        4292,
-        1702
-      ],
-      "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
-      "scope": "2015—2100 年；SSP245、SSP585，r1–r5。",
-      "note": "仅陆地；降水异常/合成差为 mm/day，成员方差为 (mm/day)²。白点若存在，表示未校正自相关和多重比较的逐格点 p<0.1。",
-      "figure_label": "图 A35"
+      "figure_label": "图 11",
+      "location": "正文"
     },
     {
       "source_index": 48,
-      "title": "ACCESS-CM2 两情景五成员降水合成差",
+      "title": "ACCESS-CM2 两情景五成员未来降水合成差",
       "repo_path": "figures/task1-4/report_access/Task4_T4-6_Composite_Difference_by_member.png",
       "source_file": "C:\\Users\\86133\\Sandro\\figures\\task1-4\\report_access\\Task4_T4-6_Composite_Difference_by_member.png",
       "source_sha256": "a99e8e1e7386987ca57886fce62abea52814789ffcb78f5e4934fe0318e1967a",
@@ -949,37 +500,29 @@
       "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
       "scope": "2015—2100 年；SSP245、SSP585，r1–r5。",
       "note": "仅陆地；降水异常/合成差为 mm/day，成员方差为 (mm/day)²。白点若存在，表示未校正自相关和多重比较的逐格点 p<0.1。",
-      "figure_label": "图 10"
+      "figure_label": "图 12",
+      "location": "正文"
     },
     {
-      "source_index": 49,
-      "title": "ACCESS-CM2 SSP245 相对历史的降水合成差变化",
-      "repo_path": "figures/task1-4/report_access/Task4_T4-7_Scenario_Difference_SSP245_minus_Historical.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task1-4\\report_access\\Task4_T4-7_Scenario_Difference_SSP245_minus_Historical.png",
-      "source_sha256": "2e2db94cb49ab90ba41326f057e36962b33679a8747bd0a1b1c6c3872ccaf706",
-      "image_size": [
-        4423,
-        1133
+      "source_index": "49+50",
+      "title": "ACCESS-CM2 未来相对历史的降水合成差变化",
+      "repo_path": "figures/task1-4/report_access/Task4_T4-7-8_Composite_Difference_SSP_minus_Historical.png",
+      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task1-4\\report_access\\Task4_T4-7-8_Composite_Difference_SSP_minus_Historical.png",
+      "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程。",
+      "scope": "SSP245/SSP585 2015—2100 减自身历史 1900—2014；r1—r5。",
+      "note": "十面板、共享色标；由逐成员 NetCDF 重绘，原 T4-7/T4-8 PNG 保留。",
+      "generation_script": "scripts/task4_historical_comparison.py",
+      "source_components": [
+        49,
+        50
       ],
-      "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
-      "scope": "2015—2100 年；SSP245、SSP585，r1–r5。",
-      "note": "仅陆地；降水异常/合成差为 mm/day，成员方差为 (mm/day)²。白点若存在，表示未校正自相关和多重比较的逐格点 p<0.1。每个成员自己的未来正减负合成差，减去该成员历史正减负合成差；不是未来减观测，也不是 SSP585−SSP245。",
-      "figure_label": "图 11"
-    },
-    {
-      "source_index": 50,
-      "title": "ACCESS-CM2 SSP585 相对历史的降水合成差变化",
-      "repo_path": "figures/task1-4/report_access/Task4_T4-8_Composite_Difference_SSP585_minus_Historical.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task1-4\\report_access\\Task4_T4-8_Composite_Difference_SSP585_minus_Historical.png",
-      "source_sha256": "f15e629aec214838180a6992d570074d739f258cc7f694da45ac205bf591b654",
+      "figure_label": "图 13",
+      "location": "正文",
+      "source_sha256": "5b43e04494ba371d4261190bbb643d9cb94e0399f56bcd765e0f4353aca215a5",
       "image_size": [
-        4423,
-        1133
-      ],
-      "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
-      "scope": "2015—2100 年；SSP245、SSP585，r1–r5。",
-      "note": "仅陆地；降水异常/合成差为 mm/day，成员方差为 (mm/day)²。白点若存在，表示未校正自相关和多重比较的逐格点 p<0.1。每个成员自己的未来正减负合成差，减去该成员历史正减负合成差；不是未来减观测，也不是 SSP585−SSP245。",
-      "figure_label": "图 12"
+        5416,
+        2531
+      ]
     },
     {
       "source_index": 51,
@@ -994,7 +537,8 @@
       "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
       "scope": "历史 1900—2014 年；未来 2015—2100 年。",
       "note": "使用未经九年平滑的标准化月度 PC1。历史包含 r1–r5，未来只包含指定的 r2、r3、r5。红噪声阈值是近似逐频点阈值，峰带随序列改变。",
-      "figure_label": "图 13"
+      "figure_label": "图 14",
+      "location": "正文"
     },
     {
       "source_index": 52,
@@ -1009,52 +553,8 @@
       "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
       "scope": "历史 1900—2014 年；未来 2015—2100 年。",
       "note": "使用未经九年平滑的标准化月度 PC1。历史包含 r1–r5，未来只包含指定的 r2、r3、r5。红噪声阈值是近似逐频点阈值，峰带随序列改变。",
-      "figure_label": "图 14"
-    },
-    {
-      "source_index": 53,
-      "title": "PDO 主谱峰周期与峰带方差汇总",
-      "repo_path": "figures/Task5_Figure3_Cycle_Energy_Summary.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\Task5_Figure3_Cycle_Energy_Summary.png",
-      "source_sha256": "346dc79ce94ae847a0ebd89aec90c1d895be4eb9e3a41a8144d19e3892cd5c12",
-      "image_size": [
-        2474,
-        1106
-      ],
-      "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
-      "scope": "历史 1900—2014 年；未来 2015—2100 年。",
-      "note": "使用未经九年平滑的标准化月度 PC1。历史包含 r1–r5，未来只包含指定的 r2、r3、r5。红噪声阈值是近似逐频点阈值，峰带随序列改变。",
-      "figure_label": "图 A36"
-    },
-    {
-      "source_index": 54,
-      "title": "固定 5870 gpm 副高位相轮廓",
-      "repo_path": "figures/Task6_Figure1_WPSH_5870_JJA.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\Task6_Figure1_WPSH_5870_JJA.png",
-      "source_sha256": "3b07515916d33d14d488f4a430ab44d6dc3ae3cb8e3c3e0274fe109dbd4a2813",
-      "image_size": [
-        2623,
-        1739
-      ],
-      "batch": "Z-current：现行 500 hPa 流程",
-      "scope": "NCEP 1948—2014 年；ACCESS 历史 1900—2014 年，未来 2015—2100 年；r1、r2、r5。",
-      "note": "固定 5870 gpm；缺线和未来轮廓退化保留原样。",
-      "figure_label": "图 A37"
-    },
-    {
-      "source_index": 55,
-      "title": "等面积阈值副高逐成员位相轮廓",
-      "repo_path": "figures/Task6_Figure2_WPSH_5870_by_member.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\Task6_Figure2_WPSH_5870_by_member.png",
-      "source_sha256": "016e9c4912d0f63a2e57e924922603d34e13f583dd0dc0be0eb0ad3f7c946b0c",
-      "image_size": [
-        3123,
-        2117
-      ],
-      "batch": "Z-current：现行 500 hPa 流程",
-      "scope": "NCEP 1948—2014 年；ACCESS 历史 1900—2014 年，未来 2015—2100 年；r1、r2、r5。",
-      "note": "模式使用各数据集自身气候态的等面积阈值 Tm；观测仍为 5870 gpm。此方法不是加一个常数的高度偏差订正。文件名含 5870，但模式面板实际使用 Tm，以图内阈值及代码为准。",
-      "figure_label": "图 A38"
+      "figure_label": "图 15",
+      "location": "正文"
     },
     {
       "source_index": 56,
@@ -1069,217 +569,8 @@
       "batch": "Z-current：现行 500 hPa 流程",
       "scope": "NCEP 1948—2014 年；ACCESS 历史 1900—2014 年，未来 2015—2100 年；r1、r2、r5。",
       "note": "模式使用各数据集自身气候态的等面积阈值 Tm；观测仍为 5870 gpm。此方法不是加一个常数的高度偏差订正。",
-      "figure_label": "图 15"
-    },
-    {
-      "source_index": 57,
-      "title": "早期固定阈值：1948—2014 年共同窗口比较",
-      "repo_path": "figures/task6_wpsh/Figure4_JJA_WPSH_common_period.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task6_wpsh\\Figure4_JJA_WPSH_common_period.png",
-      "source_sha256": "897d9b57cd4e01ba9252b43bd015e22874952aeffd3f8a405707d451a1617180",
-      "image_size": [
-        4200,
-        2700
-      ],
-      "batch": "Z-full：9 月 12 日开始下载的全层原始 zg 文件；早期本地 Task 6",
-      "scope": "观测及历史模式均限制高度资料为 1948—2014 年；PDO 分类仍沿用完整历史指数。",
-      "note": "与硬盘 task6_wpsh_outputs 的同名 PNG 校验码相同。此组用于固定阈值/绘图版本对照，不作为独立模式样本。",
-      "figure_label": "图 A39"
-    },
-    {
-      "source_index": 58,
-      "title": "早期固定阈值：观测与历史正负位相分栏",
-      "repo_path": "figures/task6_wpsh/Figure4_JJA_WPSH_observation_historical_phase_separated.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task6_wpsh\\Figure4_JJA_WPSH_observation_historical_phase_separated.png",
-      "source_sha256": "f530a9bdf4362bae013fc76707891d19db51adb0df2ee9fc9aac6df77aaf39d4",
-      "image_size": [
-        4200,
-        4440
-      ],
-      "batch": "Z-full：9 月 12 日开始下载的全层原始 zg 文件；早期本地 Task 6",
-      "scope": "r1、r2、r5；固定 5870 gpm。历史 1900—2014 年，未来 2015—2100 年；观测 1948—2014 年。",
-      "note": "与硬盘 task6_wpsh_outputs 的同名 PNG 校验码相同。此组用于固定阈值/绘图版本对照，不作为独立模式样本。",
-      "figure_label": "图 A40"
-    },
-    {
-      "source_index": 59,
-      "title": "早期固定阈值：观测、历史与未来总览",
-      "repo_path": "figures/task6_wpsh/Figure4_JJA_WPSH_overview.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task6_wpsh\\Figure4_JJA_WPSH_overview.png",
-      "source_sha256": "d269487c9c93715f9d02bb2435181b47fbb8ec085d8e049d33e14791efd8ada2",
-      "image_size": [
-        4200,
-        2700
-      ],
-      "batch": "Z-full：9 月 12 日开始下载的全层原始 zg 文件；早期本地 Task 6",
-      "scope": "r1、r2、r5；固定 5870 gpm。历史 1900—2014 年，未来 2015—2100 年；观测 1948—2014 年。",
-      "note": "与硬盘 task6_wpsh_outputs 的同名 PNG 校验码相同。此组用于固定阈值/绘图版本对照，不作为独立模式样本。模式面板是三成员位势高度合成场平均，不是降水成员平均。",
-      "figure_label": "图 A41"
-    },
-    {
-      "source_index": 60,
-      "title": "早期固定阈值：三成员逐一对照",
-      "repo_path": "figures/task6_wpsh/Figure4_JJA_WPSH_selected_members.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task6_wpsh\\Figure4_JJA_WPSH_selected_members.png",
-      "source_sha256": "efb343c4df16f4054e05da05750793c274132d455d9cc87572a560c4a002d17e",
-      "image_size": [
-        5400,
-        3480
-      ],
-      "batch": "Z-full：9 月 12 日开始下载的全层原始 zg 文件；早期本地 Task 6",
-      "scope": "r1、r2、r5；固定 5870 gpm。历史 1900—2014 年，未来 2015—2100 年；观测 1948—2014 年。",
-      "note": "与硬盘 task6_wpsh_outputs 的同名 PNG 校验码相同。此组用于固定阈值/绘图版本对照，不作为独立模式样本。",
-      "figure_label": "图 A42"
-    },
-    {
-      "source_index": 61,
-      "title": "早期固定阈值：SSP245 正负位相分栏",
-      "repo_path": "figures/task6_wpsh/Figure4_JJA_WPSH_ssp245_phase_separated.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task6_wpsh\\Figure4_JJA_WPSH_ssp245_phase_separated.png",
-      "source_sha256": "08c08489772d08c81e92df227714798f81e5120268d2915b845f093c1341c59d",
-      "image_size": [
-        4200,
-        3465
-      ],
-      "batch": "Z-full：9 月 12 日开始下载的全层原始 zg 文件；早期本地 Task 6",
-      "scope": "r1、r2、r5；固定 5870 gpm。历史 1900—2014 年，未来 2015—2100 年；观测 1948—2014 年。",
-      "note": "与硬盘 task6_wpsh_outputs 的同名 PNG 校验码相同。此组用于固定阈值/绘图版本对照，不作为独立模式样本。",
-      "figure_label": "图 A43"
-    },
-    {
-      "source_index": 62,
-      "title": "早期固定阈值：SSP585 正负位相分栏",
-      "repo_path": "figures/task6_wpsh/Figure4_JJA_WPSH_ssp585_phase_separated.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task6_wpsh\\Figure4_JJA_WPSH_ssp585_phase_separated.png",
-      "source_sha256": "113f65edcdcd59bdadff3dd77f21e156dc3a690dea2dd2bb03d7c3640e25fb20",
-      "image_size": [
-        4200,
-        3465
-      ],
-      "batch": "Z-full：9 月 12 日开始下载的全层原始 zg 文件；早期本地 Task 6",
-      "scope": "r1、r2、r5；固定 5870 gpm。历史 1900—2014 年，未来 2015—2100 年；观测 1948—2014 年。",
-      "note": "与硬盘 task6_wpsh_outputs 的同名 PNG 校验码相同。此组用于固定阈值/绘图版本对照，不作为独立模式样本。",
-      "figure_label": "图 A44"
-    },
-    {
-      "source_index": 63,
-      "title": "ACCESS-CM2 流函数副高指数六组总览",
-      "repo_path": "figures/task7_wpsh_eof/access_overview.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task7_wpsh_eof\\access_overview.png",
-      "source_sha256": "1625c3113896e7564a79c471d8a9dec2f7171aed3b448e2e8ee1d9765682e6da",
-      "image_size": [
-        2800,
-        1800
-      ],
-      "batch": "W：850 hPa 风场与流函数 EOF 分析",
-      "scope": "ACCESS r1、r2、r5，SSP245/SSP585；1900—2100 年，历史标准化基准 1900—2014 年。",
-      "note": "此指数衡量副高环流年际变率，与 Task 6 的 500 hPa 位相合成诊断不同。强事件为历史基准标准化指数超过 1.5。",
-      "figure_label": "图 A45"
-    },
-    {
-      "source_index": 64,
-      "title": "ACCESS-CM2 副高指数历史与未来的变率和强事件比较",
-      "repo_path": "figures/task7_wpsh_eof/access_period_comparison.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task7_wpsh_eof\\access_period_comparison.png",
-      "source_sha256": "cdd6d5bac5f88abd95bcf1dd1ddebfb4881d0dfbff9ff3e28324073a1b8b39b3",
-      "image_size": [
-        2200,
-        840
-      ],
-      "batch": "W：850 hPa 风场与流函数 EOF 分析",
-      "scope": "ACCESS r1、r2、r5，SSP245/SSP585；1900—2100 年，历史标准化基准 1900—2014 年。",
-      "note": "此指数衡量副高环流年际变率，与 Task 6 的 500 hPa 位相合成诊断不同。强事件为历史基准标准化指数超过 1.5。",
-      "figure_label": "图 17"
-    },
-    {
-      "source_index": 65,
-      "title": "ACCESS-CM2 SSP245 r1 副高流函数 EOF 与指数",
-      "repo_path": "figures/task7_wpsh_eof/access_ssp245_r1.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task7_wpsh_eof\\access_ssp245_r1.png",
-      "source_sha256": "4ad3d14ba3e3fa4775e596c10669e9fcecd6d7448b5ac6b9ba28ba349f1b8015",
-      "image_size": [
-        2583,
-        1663
-      ],
-      "batch": "W：850 hPa 风场与流函数 EOF 分析",
-      "scope": "ACCESS r1、r2、r5，SSP245/SSP585；1900—2100 年，历史标准化基准 1900—2014 年。",
-      "note": "此指数衡量副高环流年际变率，与 Task 6 的 500 hPa 位相合成诊断不同。强事件为历史基准标准化指数超过 1.5。",
-      "figure_label": "图 A46"
-    },
-    {
-      "source_index": 66,
-      "title": "ACCESS-CM2 SSP245 r2 副高流函数 EOF 与指数",
-      "repo_path": "figures/task7_wpsh_eof/access_ssp245_r2.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task7_wpsh_eof\\access_ssp245_r2.png",
-      "source_sha256": "4a99f0e2b4a2fc6a05631f1d01e852f4d25e158e039b842de85b20a76b7f56c8",
-      "image_size": [
-        2583,
-        1663
-      ],
-      "batch": "W：850 hPa 风场与流函数 EOF 分析",
-      "scope": "ACCESS r1、r2、r5，SSP245/SSP585；1900—2100 年，历史标准化基准 1900—2014 年。",
-      "note": "此指数衡量副高环流年际变率，与 Task 6 的 500 hPa 位相合成诊断不同。强事件为历史基准标准化指数超过 1.5。",
-      "figure_label": "图 A47"
-    },
-    {
-      "source_index": 67,
-      "title": "ACCESS-CM2 SSP245 r5 副高流函数 EOF 与指数",
-      "repo_path": "figures/task7_wpsh_eof/access_ssp245_r5.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task7_wpsh_eof\\access_ssp245_r5.png",
-      "source_sha256": "73ac4728429fa9020fb0e6d61b89d024177a72c6c67a52560fee514a4c8ac362",
-      "image_size": [
-        2583,
-        1663
-      ],
-      "batch": "W：850 hPa 风场与流函数 EOF 分析",
-      "scope": "ACCESS r1、r2、r5，SSP245/SSP585；1900—2100 年，历史标准化基准 1900—2014 年。",
-      "note": "此指数衡量副高环流年际变率，与 Task 6 的 500 hPa 位相合成诊断不同。强事件为历史基准标准化指数超过 1.5。",
-      "figure_label": "图 A48"
-    },
-    {
-      "source_index": 68,
-      "title": "ACCESS-CM2 SSP585 r1 副高流函数 EOF 与指数",
-      "repo_path": "figures/task7_wpsh_eof/access_ssp585_r1.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task7_wpsh_eof\\access_ssp585_r1.png",
-      "source_sha256": "402b7390de3ed3d0660f4afd08493c44de7e0648406ef5f20f7d46e7834ce6eb",
-      "image_size": [
-        2583,
-        1663
-      ],
-      "batch": "W：850 hPa 风场与流函数 EOF 分析",
-      "scope": "ACCESS r1、r2、r5，SSP245/SSP585；1900—2100 年，历史标准化基准 1900—2014 年。",
-      "note": "此指数衡量副高环流年际变率，与 Task 6 的 500 hPa 位相合成诊断不同。强事件为历史基准标准化指数超过 1.5。",
-      "figure_label": "图 A49"
-    },
-    {
-      "source_index": 69,
-      "title": "ACCESS-CM2 SSP585 r2 副高流函数 EOF 与指数",
-      "repo_path": "figures/task7_wpsh_eof/access_ssp585_r2.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task7_wpsh_eof\\access_ssp585_r2.png",
-      "source_sha256": "7aeeca43a167e98ab1df1a7a4d4455affaed1aeac4133f99cbbd05c180784209",
-      "image_size": [
-        2583,
-        1663
-      ],
-      "batch": "W：850 hPa 风场与流函数 EOF 分析",
-      "scope": "ACCESS r1、r2、r5，SSP245/SSP585；1900—2100 年，历史标准化基准 1900—2014 年。",
-      "note": "此指数衡量副高环流年际变率，与 Task 6 的 500 hPa 位相合成诊断不同。强事件为历史基准标准化指数超过 1.5。",
-      "figure_label": "图 A50"
-    },
-    {
-      "source_index": 70,
-      "title": "ACCESS-CM2 SSP585 r5 副高流函数 EOF 与指数",
-      "repo_path": "figures/task7_wpsh_eof/access_ssp585_r5.png",
-      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task7_wpsh_eof\\access_ssp585_r5.png",
-      "source_sha256": "3e5eeffb78d2a51ba3f224e9585d9659a8aac41353d9342f96a389d7b486ea47",
-      "image_size": [
-        2583,
-        1663
-      ],
-      "batch": "W：850 hPa 风场与流函数 EOF 分析",
-      "scope": "ACCESS r1、r2、r5，SSP245/SSP585；1900—2100 年，历史标准化基准 1900—2014 年。",
-      "note": "此指数衡量副高环流年际变率，与 Task 6 的 500 hPa 位相合成诊断不同。强事件为历史基准标准化指数超过 1.5。",
-      "figure_label": "图 A51"
+      "figure_label": "图 16",
+      "location": "正文"
     },
     {
       "source_index": 71,
@@ -1294,7 +585,280 @@
       "batch": "W：850 hPa 风场与流函数 EOF 分析",
       "scope": "ERA5 0.25° 全球 850 hPa 月风，1979—2020 年，共 42 个夏季。",
       "note": "此指数衡量副高环流年际变率，与 Task 6 的 500 hPa 位相合成诊断不同。强事件为历史基准标准化指数超过 1.5。",
-      "figure_label": "图 16"
+      "figure_label": "图 17",
+      "location": "正文"
+    },
+    {
+      "source_index": 64,
+      "title": "ACCESS-CM2 副高指数历史与未来的变率和强事件比较",
+      "repo_path": "figures/task7_wpsh_eof/access_period_comparison.png",
+      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task7_wpsh_eof\\access_period_comparison.png",
+      "source_sha256": "cdd6d5bac5f88abd95bcf1dd1ddebfb4881d0dfbff9ff3e28324073a1b8b39b3",
+      "image_size": [
+        2200,
+        840
+      ],
+      "batch": "W：850 hPa 风场与流函数 EOF 分析",
+      "scope": "ACCESS r1、r2、r5，SSP245/SSP585；1900—2100 年，历史标准化基准 1900—2014 年。",
+      "note": "此指数衡量副高环流年际变率，与 Task 6 的 500 hPa 位相合成诊断不同。强事件为历史基准标准化指数超过 1.5。",
+      "figure_label": "图 18",
+      "location": "正文"
+    },
+    {
+      "source_index": 53,
+      "title": "PDO 主谱峰周期与峰带方差汇总",
+      "repo_path": "figures/Task5_Figure3_Cycle_Energy_Summary.png",
+      "source_file": "C:\\Users\\86133\\Sandro\\figures\\Task5_Figure3_Cycle_Energy_Summary.png",
+      "source_sha256": "346dc79ce94ae847a0ebd89aec90c1d895be4eb9e3a41a8144d19e3892cd5c12",
+      "image_size": [
+        2474,
+        1106
+      ],
+      "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
+      "scope": "历史 1900—2014 年；未来 2015—2100 年。",
+      "note": "使用未经九年平滑的标准化月度 PC1。历史包含 r1–r5，未来只包含指定的 r2、r3、r5。红噪声阈值是近似逐频点阈值，峰带随序列改变。",
+      "figure_label": "图 A01",
+      "location": "本附录"
+    },
+    {
+      "source_index": 54,
+      "title": "固定 5870 gpm 副高位相轮廓",
+      "repo_path": "figures/Task6_Figure1_WPSH_5870_JJA.png",
+      "source_file": "C:\\Users\\86133\\Sandro\\figures\\Task6_Figure1_WPSH_5870_JJA.png",
+      "source_sha256": "3b07515916d33d14d488f4a430ab44d6dc3ae3cb8e3c3e0274fe109dbd4a2813",
+      "image_size": [
+        2623,
+        1739
+      ],
+      "batch": "Z-current：现行 500 hPa 流程",
+      "scope": "NCEP 1948—2014 年；ACCESS 历史 1900—2014 年，未来 2015—2100 年；r1、r2、r5。",
+      "note": "固定 5870 gpm；缺线和未来轮廓退化保留原样。",
+      "figure_label": "图 A02",
+      "location": "本附录"
+    },
+    {
+      "source_index": 55,
+      "title": "等面积阈值副高逐成员位相轮廓",
+      "repo_path": "figures/Task6_Figure2_WPSH_5870_by_member.png",
+      "source_file": "C:\\Users\\86133\\Sandro\\figures\\Task6_Figure2_WPSH_5870_by_member.png",
+      "source_sha256": "016e9c4912d0f63a2e57e924922603d34e13f583dd0dc0be0eb0ad3f7c946b0c",
+      "image_size": [
+        3123,
+        2117
+      ],
+      "batch": "Z-current：现行 500 hPa 流程",
+      "scope": "NCEP 1948—2014 年；ACCESS 历史 1900—2014 年，未来 2015—2100 年；r1、r2、r5。",
+      "note": "模式使用各数据集自身气候态的等面积阈值 Tm；观测仍为 5870 gpm。此方法不是加一个常数的高度偏差订正。文件名含 5870，但模式面板实际使用 Tm，以图内阈值及代码为准。",
+      "figure_label": "图 A03",
+      "location": "本附录"
+    },
+    {
+      "source_index": 57,
+      "title": "早期固定阈值：1948—2014 年共同窗口比较",
+      "repo_path": "figures/task6_wpsh/Figure4_JJA_WPSH_common_period.png",
+      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task6_wpsh\\Figure4_JJA_WPSH_common_period.png",
+      "source_sha256": "897d9b57cd4e01ba9252b43bd015e22874952aeffd3f8a405707d451a1617180",
+      "image_size": [
+        4200,
+        2700
+      ],
+      "batch": "Z-full：9 月 12 日开始下载的全层原始 zg 文件；早期本地 Task 6",
+      "scope": "观测及历史模式均限制高度资料为 1948—2014 年；PDO 分类仍沿用完整历史指数。",
+      "note": "与硬盘 task6_wpsh_outputs 的同名 PNG 校验码相同。此组用于固定阈值/绘图版本对照，不作为独立模式样本。",
+      "figure_label": "图 A04",
+      "location": "本附录"
+    },
+    {
+      "source_index": 58,
+      "title": "早期固定阈值：观测与历史正负位相分栏",
+      "repo_path": "figures/task6_wpsh/Figure4_JJA_WPSH_observation_historical_phase_separated.png",
+      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task6_wpsh\\Figure4_JJA_WPSH_observation_historical_phase_separated.png",
+      "source_sha256": "f530a9bdf4362bae013fc76707891d19db51adb0df2ee9fc9aac6df77aaf39d4",
+      "image_size": [
+        4200,
+        4440
+      ],
+      "batch": "Z-full：9 月 12 日开始下载的全层原始 zg 文件；早期本地 Task 6",
+      "scope": "r1、r2、r5；固定 5870 gpm。历史 1900—2014 年，未来 2015—2100 年；观测 1948—2014 年。",
+      "note": "与硬盘 task6_wpsh_outputs 的同名 PNG 校验码相同。此组用于固定阈值/绘图版本对照，不作为独立模式样本。",
+      "figure_label": "图 A05",
+      "location": "本附录"
+    },
+    {
+      "source_index": 59,
+      "title": "早期固定阈值：观测、历史与未来总览",
+      "repo_path": "figures/task6_wpsh/Figure4_JJA_WPSH_overview.png",
+      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task6_wpsh\\Figure4_JJA_WPSH_overview.png",
+      "source_sha256": "d269487c9c93715f9d02bb2435181b47fbb8ec085d8e049d33e14791efd8ada2",
+      "image_size": [
+        4200,
+        2700
+      ],
+      "batch": "Z-full：9 月 12 日开始下载的全层原始 zg 文件；早期本地 Task 6",
+      "scope": "r1、r2、r5；固定 5870 gpm。历史 1900—2014 年，未来 2015—2100 年；观测 1948—2014 年。",
+      "note": "与硬盘 task6_wpsh_outputs 的同名 PNG 校验码相同。此组用于固定阈值/绘图版本对照，不作为独立模式样本。模式面板是三成员位势高度合成场平均，不是降水成员平均。",
+      "figure_label": "图 A06",
+      "location": "本附录"
+    },
+    {
+      "source_index": 60,
+      "title": "早期固定阈值：三成员逐一对照",
+      "repo_path": "figures/task6_wpsh/Figure4_JJA_WPSH_selected_members.png",
+      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task6_wpsh\\Figure4_JJA_WPSH_selected_members.png",
+      "source_sha256": "efb343c4df16f4054e05da05750793c274132d455d9cc87572a560c4a002d17e",
+      "image_size": [
+        5400,
+        3480
+      ],
+      "batch": "Z-full：9 月 12 日开始下载的全层原始 zg 文件；早期本地 Task 6",
+      "scope": "r1、r2、r5；固定 5870 gpm。历史 1900—2014 年，未来 2015—2100 年；观测 1948—2014 年。",
+      "note": "与硬盘 task6_wpsh_outputs 的同名 PNG 校验码相同。此组用于固定阈值/绘图版本对照，不作为独立模式样本。",
+      "figure_label": "图 A07",
+      "location": "本附录"
+    },
+    {
+      "source_index": 61,
+      "title": "早期固定阈值：SSP245 正负位相分栏",
+      "repo_path": "figures/task6_wpsh/Figure4_JJA_WPSH_ssp245_phase_separated.png",
+      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task6_wpsh\\Figure4_JJA_WPSH_ssp245_phase_separated.png",
+      "source_sha256": "08c08489772d08c81e92df227714798f81e5120268d2915b845f093c1341c59d",
+      "image_size": [
+        4200,
+        3465
+      ],
+      "batch": "Z-full：9 月 12 日开始下载的全层原始 zg 文件；早期本地 Task 6",
+      "scope": "r1、r2、r5；固定 5870 gpm。历史 1900—2014 年，未来 2015—2100 年；观测 1948—2014 年。",
+      "note": "与硬盘 task6_wpsh_outputs 的同名 PNG 校验码相同。此组用于固定阈值/绘图版本对照，不作为独立模式样本。",
+      "figure_label": "图 A08",
+      "location": "本附录"
+    },
+    {
+      "source_index": 62,
+      "title": "早期固定阈值：SSP585 正负位相分栏",
+      "repo_path": "figures/task6_wpsh/Figure4_JJA_WPSH_ssp585_phase_separated.png",
+      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task6_wpsh\\Figure4_JJA_WPSH_ssp585_phase_separated.png",
+      "source_sha256": "113f65edcdcd59bdadff3dd77f21e156dc3a690dea2dd2bb03d7c3640e25fb20",
+      "image_size": [
+        4200,
+        3465
+      ],
+      "batch": "Z-full：9 月 12 日开始下载的全层原始 zg 文件；早期本地 Task 6",
+      "scope": "r1、r2、r5；固定 5870 gpm。历史 1900—2014 年，未来 2015—2100 年；观测 1948—2014 年。",
+      "note": "与硬盘 task6_wpsh_outputs 的同名 PNG 校验码相同。此组用于固定阈值/绘图版本对照，不作为独立模式样本。",
+      "figure_label": "图 A09",
+      "location": "本附录"
+    },
+    {
+      "source_index": 63,
+      "title": "ACCESS-CM2 流函数副高指数六组总览",
+      "repo_path": "figures/task7_wpsh_eof/access_overview.png",
+      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task7_wpsh_eof\\access_overview.png",
+      "source_sha256": "1625c3113896e7564a79c471d8a9dec2f7171aed3b448e2e8ee1d9765682e6da",
+      "image_size": [
+        2800,
+        1800
+      ],
+      "batch": "W：850 hPa 风场与流函数 EOF 分析",
+      "scope": "ACCESS r1、r2、r5，SSP245/SSP585；1900—2100 年，历史标准化基准 1900—2014 年。",
+      "note": "此指数衡量副高环流年际变率，与 Task 6 的 500 hPa 位相合成诊断不同。强事件为历史基准标准化指数超过 1.5。",
+      "figure_label": "图 A10",
+      "location": "本附录"
+    },
+    {
+      "source_index": 65,
+      "title": "ACCESS-CM2 SSP245 r1 副高流函数 EOF 与指数",
+      "repo_path": "figures/task7_wpsh_eof/access_ssp245_r1.png",
+      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task7_wpsh_eof\\access_ssp245_r1.png",
+      "source_sha256": "4ad3d14ba3e3fa4775e596c10669e9fcecd6d7448b5ac6b9ba28ba349f1b8015",
+      "image_size": [
+        2583,
+        1663
+      ],
+      "batch": "W：850 hPa 风场与流函数 EOF 分析",
+      "scope": "ACCESS r1、r2、r5，SSP245/SSP585；1900—2100 年，历史标准化基准 1900—2014 年。",
+      "note": "此指数衡量副高环流年际变率，与 Task 6 的 500 hPa 位相合成诊断不同。强事件为历史基准标准化指数超过 1.5。",
+      "figure_label": "图 A11",
+      "location": "本附录"
+    },
+    {
+      "source_index": 66,
+      "title": "ACCESS-CM2 SSP245 r2 副高流函数 EOF 与指数",
+      "repo_path": "figures/task7_wpsh_eof/access_ssp245_r2.png",
+      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task7_wpsh_eof\\access_ssp245_r2.png",
+      "source_sha256": "4a99f0e2b4a2fc6a05631f1d01e852f4d25e158e039b842de85b20a76b7f56c8",
+      "image_size": [
+        2583,
+        1663
+      ],
+      "batch": "W：850 hPa 风场与流函数 EOF 分析",
+      "scope": "ACCESS r1、r2、r5，SSP245/SSP585；1900—2100 年，历史标准化基准 1900—2014 年。",
+      "note": "此指数衡量副高环流年际变率，与 Task 6 的 500 hPa 位相合成诊断不同。强事件为历史基准标准化指数超过 1.5。",
+      "figure_label": "图 A12",
+      "location": "本附录"
+    },
+    {
+      "source_index": 67,
+      "title": "ACCESS-CM2 SSP245 r5 副高流函数 EOF 与指数",
+      "repo_path": "figures/task7_wpsh_eof/access_ssp245_r5.png",
+      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task7_wpsh_eof\\access_ssp245_r5.png",
+      "source_sha256": "73ac4728429fa9020fb0e6d61b89d024177a72c6c67a52560fee514a4c8ac362",
+      "image_size": [
+        2583,
+        1663
+      ],
+      "batch": "W：850 hPa 风场与流函数 EOF 分析",
+      "scope": "ACCESS r1、r2、r5，SSP245/SSP585；1900—2100 年，历史标准化基准 1900—2014 年。",
+      "note": "此指数衡量副高环流年际变率，与 Task 6 的 500 hPa 位相合成诊断不同。强事件为历史基准标准化指数超过 1.5。",
+      "figure_label": "图 A13",
+      "location": "本附录"
+    },
+    {
+      "source_index": 68,
+      "title": "ACCESS-CM2 SSP585 r1 副高流函数 EOF 与指数",
+      "repo_path": "figures/task7_wpsh_eof/access_ssp585_r1.png",
+      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task7_wpsh_eof\\access_ssp585_r1.png",
+      "source_sha256": "402b7390de3ed3d0660f4afd08493c44de7e0648406ef5f20f7d46e7834ce6eb",
+      "image_size": [
+        2583,
+        1663
+      ],
+      "batch": "W：850 hPa 风场与流函数 EOF 分析",
+      "scope": "ACCESS r1、r2、r5，SSP245/SSP585；1900—2100 年，历史标准化基准 1900—2014 年。",
+      "note": "此指数衡量副高环流年际变率，与 Task 6 的 500 hPa 位相合成诊断不同。强事件为历史基准标准化指数超过 1.5。",
+      "figure_label": "图 A14",
+      "location": "本附录"
+    },
+    {
+      "source_index": 69,
+      "title": "ACCESS-CM2 SSP585 r2 副高流函数 EOF 与指数",
+      "repo_path": "figures/task7_wpsh_eof/access_ssp585_r2.png",
+      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task7_wpsh_eof\\access_ssp585_r2.png",
+      "source_sha256": "7aeeca43a167e98ab1df1a7a4d4455affaed1aeac4133f99cbbd05c180784209",
+      "image_size": [
+        2583,
+        1663
+      ],
+      "batch": "W：850 hPa 风场与流函数 EOF 分析",
+      "scope": "ACCESS r1、r2、r5，SSP245/SSP585；1900—2100 年，历史标准化基准 1900—2014 年。",
+      "note": "此指数衡量副高环流年际变率，与 Task 6 的 500 hPa 位相合成诊断不同。强事件为历史基准标准化指数超过 1.5。",
+      "figure_label": "图 A15",
+      "location": "本附录"
+    },
+    {
+      "source_index": 70,
+      "title": "ACCESS-CM2 SSP585 r5 副高流函数 EOF 与指数",
+      "repo_path": "figures/task7_wpsh_eof/access_ssp585_r5.png",
+      "source_file": "C:\\Users\\86133\\Sandro\\figures\\task7_wpsh_eof\\access_ssp585_r5.png",
+      "source_sha256": "3e5eeffb78d2a51ba3f224e9585d9659a8aac41353d9342f96a389d7b486ea47",
+      "image_size": [
+        2583,
+        1663
+      ],
+      "batch": "W：850 hPa 风场与流函数 EOF 分析",
+      "scope": "ACCESS r1、r2、r5，SSP245/SSP585；1900—2100 年，历史标准化基准 1900—2014 年。",
+      "note": "此指数衡量副高环流年际变率，与 Task 6 的 500 hPa 位相合成诊断不同。强事件为历史基准标准化指数超过 1.5。",
+      "figure_label": "图 A16",
+      "location": "本附录"
     },
     {
       "source_index": 72,
@@ -1309,11 +873,12 @@
       "batch": "W：850 hPa 风场与流函数 EOF 分析",
       "scope": "NCEP/NCAR 2.5° 全球 850 hPa 月风，1979—2020 年，共 42 个夏季。",
       "note": "此指数衡量副高环流年际变率，与 Task 6 的 500 hPa 位相合成诊断不同。强事件为历史基准标准化指数超过 1.5。",
-      "figure_label": "图 A52"
+      "figure_label": "图 A17",
+      "location": "本附录"
     },
     {
       "source_index": "M1",
-      "title": "PDO 与副高的直接关联",
+      "title": "PDO与副高的直接关联",
       "repo_path": "figures/pdo_wpsh_mechanism/M1_PDO_WPSH_direct_association.png",
       "source_file": "C:\\Users\\86133\\Sandro\\figures\\pdo_wpsh_mechanism\\M1_PDO_WPSH_direct_association.png",
       "source_sha256": "fc6aaef2c39dde8974d97cf4611acf7e13006507d604f935debf9dc94d934465",
@@ -1324,7 +889,8 @@
       "batch": "J: PDO-WPSH joint mechanism analysis 2026-11-29",
       "scope": "Observations 1979-2014 / NCEP 1948-2014; ACCESS r1,r2,r5 historical and SSP245/585",
       "note": "Statistical associations and sensitivity diagnostics; no identified PDO causal effect",
-      "figure_label": "图 M1"
+      "figure_label": "图 M1",
+      "location": "正文"
     },
     {
       "source_index": "M2",
@@ -1339,7 +905,8 @@
       "batch": "J: PDO-WPSH joint mechanism analysis 2026-11-29",
       "scope": "Observations 1979-2014 / NCEP 1948-2014; ACCESS r1,r2,r5 historical and SSP245/585",
       "note": "Statistical associations and sensitivity diagnostics; no identified PDO causal effect",
-      "figure_label": "图 M2"
+      "figure_label": "图 M2",
+      "location": "正文"
     },
     {
       "source_index": "M3",
@@ -1354,11 +921,12 @@
       "batch": "J: PDO-WPSH joint mechanism analysis 2026-11-29",
       "scope": "Observations 1979-2014 / NCEP 1948-2014; ACCESS r1,r2,r5 historical and SSP245/585",
       "note": "Statistical associations and sensitivity diagnostics; no identified PDO causal effect",
-      "figure_label": "图 M3"
+      "figure_label": "图 M3",
+      "location": "本附录"
     },
     {
       "source_index": "M4",
-      "title": "PDO 副高 降水统计路径",
+      "title": "PDO副高降水统计路径检验",
       "repo_path": "figures/pdo_wpsh_mechanism/M4_Mechanism_path_audit.png",
       "source_file": "C:\\Users\\86133\\Sandro\\figures\\pdo_wpsh_mechanism\\M4_Mechanism_path_audit.png",
       "source_sha256": "b284ab1779aa082c263262ec460fcbbd5a5c1a14d4ee223612fe612b2e8e3d28",
@@ -1369,11 +937,12 @@
       "batch": "J: PDO-WPSH joint mechanism analysis 2026-11-29",
       "scope": "Observations 1979-2014 / NCEP 1948-2014; ACCESS r1,r2,r5 historical and SSP245/585",
       "note": "Statistical associations and sensitivity diagnostics; no identified PDO causal effect",
-      "figure_label": "图 M4"
+      "figure_label": "图 M4",
+      "location": "正文"
     },
     {
       "source_index": "M5",
-      "title": "时滞与年代际敏感性",
+      "title": "时间尺度与滞后",
       "repo_path": "figures/pdo_wpsh_mechanism/M5_Lag_and_decadal_sensitivity.png",
       "source_file": "C:\\Users\\86133\\Sandro\\figures\\pdo_wpsh_mechanism\\M5_Lag_and_decadal_sensitivity.png",
       "source_sha256": "b8e1229d23a8519f9b21d3d126a479e8923defa462a0cba4c0c98c2f32db7799",
@@ -1384,11 +953,12 @@
       "batch": "J: PDO-WPSH joint mechanism analysis 2026-11-29",
       "scope": "Observations 1979-2014 / NCEP 1948-2014; ACCESS r1,r2,r5 historical and SSP245/585",
       "note": "Statistical associations and sensitivity diagnostics; no identified PDO causal effect",
-      "figure_label": "图 M5"
+      "figure_label": "图 M5",
+      "location": "本附录"
     },
     {
       "source_index": "M6",
-      "title": "Task7变化的不确定性",
+      "title": "Task7变化的置信区间",
       "repo_path": "figures/pdo_wpsh_mechanism/M6_Task7_change_uncertainty.png",
       "source_file": "C:\\Users\\86133\\Sandro\\figures\\pdo_wpsh_mechanism\\M6_Task7_change_uncertainty.png",
       "source_sha256": "5d6eb5e180d61e815392a32a9cb44fc7cbf0bcb0b1febb80242f1f9edcbf8e19",
@@ -1399,7 +969,8 @@
       "batch": "J: PDO-WPSH joint mechanism analysis 2026-11-29",
       "scope": "Observations 1979-2014 / NCEP 1948-2014; ACCESS r1,r2,r5 historical and SSP245/585",
       "note": "Statistical associations and sensitivity diagnostics; no identified PDO causal effect",
-      "figure_label": "图 M6"
+      "figure_label": "图 M6",
+      "location": "本附录"
     },
     {
       "source_index": "M7",
@@ -1414,7 +985,28 @@
       "batch": "J: PDO-WPSH joint mechanism analysis 2026-11-29",
       "scope": "Observations 1979-2014 / NCEP 1948-2014; ACCESS r1,r2,r5 historical and SSP245/585",
       "note": "Statistical associations and sensitivity diagnostics; no identified PDO causal effect",
-      "figure_label": "图 M7"
+      "figure_label": "图 M7",
+      "location": "正文"
     }
-  ]
+  ],
+  "selection_updated": "2026-11-29",
+  "task1_4_selection": {
+    "MIROC6": [
+      "figures/task1-4/report_miroc6/MIROC6_13_Task3_Figure1_PDO_EOF1_Spread_4x3.png",
+      "figures/task1-4/report_miroc6/MIROC6_14_Task3_Figure2_PC1_5x2.png",
+      "figures/task1-4/report_miroc6/MIROC6_15_Task3_Figure3_Rainfall_Composite_Spread_4x3.png",
+      "figures/task1-4/report_miroc6/MIROC6_17_Task4_T4-1_Future_PDO_EOF1_SSP_by_member_4x3.png",
+      "figures/task1-4/report_miroc6/MIROC6_18_Task4_T4-2_Future_PC1_SSP_by_member_4x3.png",
+      "figures/task1-4/report_miroc6/MIROC6_22_Task4_T4-6_Composite_Difference_SSP_by_member_4x3.png"
+    ],
+    "ACCESS_CM2": [
+      "figures/task1-4/report_access/task1_pdo_members.png",
+      "figures/task1-4/report_access/task2_pdo_timeseries.png",
+      "figures/task1-4/report_access/task2_composite_obs_members.png",
+      "figures/task1-4/report_access/Task4_T4-1_Future_PDO_EOF1_by_member.png",
+      "figures/task1-4/report_access/Task4_T4-2_Future_PC1_by_member.png",
+      "figures/task1-4/report_access/Task4_T4-6_Composite_Difference_by_member.png",
+      "figures/task1-4/report_access/Task4_T4-7-8_Composite_Difference_SSP_minus_Historical.png"
+    ]
+  }
 }

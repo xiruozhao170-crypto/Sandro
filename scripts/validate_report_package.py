@@ -6,28 +6,52 @@ import json
 import re
 
 ROOT = Path(__file__).resolve().parents[1]
+MIROC6_INDICES = {13, 14, 15, 17, 18, 22}
+ACCESS_FILENAMES = {
+    'task1_pdo_members.png', 'task2_pdo_timeseries.png',
+    'task2_composite_obs_members.png',
+    'Task4_T4-1_Future_PDO_EOF1_by_member.png',
+    'Task4_T4-2_Future_PC1_by_member.png',
+    'Task4_T4-6_Composite_Difference_by_member.png',
+    'Task4_T4-7-8_Composite_Difference_SSP_minus_Historical.png',
+}
 
 def main():
     documents = list((ROOT / 'docs').glob('Report*2026-11-23.md'))
     assert len(documents) == 3
     images = []
+    images_by_document = {}
     links_checked = 0
     for path in documents:
         text = path.read_text(encoding='utf-8')
         assert '\ufffd' not in text and '{{FIG:' not in text
+        assert all(line.count('**') % 2 == 0 for line in text.splitlines() if line.startswith('**图 '))
         for target in re.findall(r'!?\[[^\]]*\]\(([^)]+)\)', text):
             if target.startswith(('https://', 'http://', '#')):
                 continue
             target = unquote(target.split('#', 1)[0])
             assert (path.parent / target).is_file(), (path.name, target)
             links_checked += 1
-        for target in re.findall(r'!\[[^\]]*\]\(([^)]+)\)', text):
-            images.append((path.parent / unquote(target)).resolve())
+        images_by_document[path.name] = [
+            (path.parent / unquote(target)).resolve()
+            for target in re.findall(r'!\[[^\]]*\]\(([^)]+)\)', text)]
+        images.extend(images_by_document[path.name])
     manifest = json.loads((ROOT / 'results/report_figure_manifest_2026-11-23.json').read_text(encoding='utf-8'))
-    assert manifest['included_research_figures'] == 72
-    assert manifest['main_figures'] == 21
-    assert manifest['appendix_research_figures'] == 51
-    assert len(images) == 73 and len(set(images)) == 73
+    assert manifest['included_research_figures'] == len(manifest['figures']) == 42
+    assert manifest['main_figures'] == 22
+    assert manifest['appendix_research_figures'] == 20
+    assert len(images) == 43 and len(set(images)) == 43
+    main_images = images_by_document['Report_2026-11-23.md']
+    appendix_images = images_by_document['Report_figure_appendix_2026-11-23.md']
+    assert len(main_images) == 22 and len(appendix_images) == 21
+    selected = {p for p in images if 'task1-4' in p.parts}
+    expected = {p.resolve() for p in (ROOT/'figures/task1-4/report_miroc6').glob('*.png')
+                if int(p.name.split('_')[1]) in MIROC6_INDICES}
+    expected |= {(ROOT/'figures/task1-4/report_access'/name).resolve() for name in ACCESS_FILENAMES}
+    assert len(expected) == 13 and selected == expected
+    assert selected <= set(main_images) and not selected.intersection(appendix_images)
+    assert set().union(*[{(ROOT/p).resolve() for p in group}
+                        for group in manifest['task1_4_selection'].values()]) == expected
     labels = set()
     for entry in manifest['figures']:
         p = ROOT / entry['repo_path']
@@ -36,12 +60,28 @@ def main():
         assert entry['figure_label'] not in labels
         labels.add(entry['figure_label'])
         assert not any(s in p.name.lower() for s in ['regioncheck', 'region_validation', 'membermean', '3membermean'])
-    assert {x['source_index'] for x in manifest['excluded']} == {0,21,23,47}
+    assert {0,21,23,47} <= {x['source_index'] for x in manifest['excluded']}
+    for entry in manifest['excluded']:
+        if entry.get('retained_in_repository'):
+            p = (ROOT/entry['repo_path']).resolve()
+            assert p.is_file() and p not in images
+    assert len([p for p in images if p.name.startswith('Task5_')]) == 3
+    assert len([p for p in images if p.name.startswith('Task6_')]) == 3
+    assert len([p for p in images if 'task6_wpsh' in p.parts]) == 6
+    assert len([p for p in images if 'task7_wpsh_eof' in p.parts]) == 10
+    assert len([p for p in images if 'pdo_wpsh_mechanism' in p.parts]) == 7
     assert len(list((ROOT/'figures/task1-4/report_miroc6').glob('*.png'))) == 21
     main_text = (ROOT/'docs/Report_2026-11-23.md').read_text(encoding='utf-8')
+    assert list(map(int,re.findall(r'^!\[图 (\d+) ',main_text,re.M))) == list(range(1,19))
+    appendix_text = (ROOT/'docs/Report_figure_appendix_2026-11-23.md').read_text(encoding='utf-8')
+    assert list(map(int,re.findall(r'^## 图 A(\d+)',appendix_text,re.M))) == list(range(1,19))
+    assert labels == ({f'图 {i}' for i in range(1,19)} | {f'图 A{i:02d}' for i in range(1,18)}
+                      | {f'图 M{i}' for i in range(1,8)})
     assert len(re.findall(r'^\d+\. ',main_text.split('## 参考文献')[1],re.M)) == 25
-    result = {'report_documents':len(documents),'research_figures':72,'reference_figures':1,
-              'main_figures':21,'appendix_research_figures':51,'references':25,
+    result = {'report_documents':len(documents),'research_figures':42,'reference_figures':1,
+              'main_figures':22,'appendix_research_figures':20,'references':25,
+              'task1_4_selected_figures':{'MIROC6':6,'ACCESS_CM2':7},
+              'all_task1_4_selected_figures_in_main_report':True,
               'local_links_checked':links_checked,'all_figure_hashes_match':True,
               'inclusion_exclusion_rules_pass':True,'scope':'Artifact integrity; scientific evidence reviewed separately.'}
     (ROOT/'results/report_package_validation_2026-11-23.json').write_text(json.dumps(result,indent=2)+'\n',encoding='utf-8')

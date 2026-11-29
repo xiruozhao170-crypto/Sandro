@@ -274,6 +274,11 @@ def save_figure(fig, index):
     entry = dict(index=index, path=path.relative_to(ROOT).as_posix(),
                  map_panels=len(geo_axes), pc_panels=len(pc_axes),
                  panel_titles=[ax.get_title() for ax in geo_axes+pc_axes])
+    if index in [13, 14, 15]:
+        entry["panel_title_styles"] = [
+            dict(fontsize=ax.title.get_fontsize(), color=ax.title.get_color(),
+                 fontweight=ax.title.get_fontweight(), fontfamily=ax.title.get_fontfamily())
+            for ax in geo_axes+pc_axes]
     if index in [3,4,5,6,7,8,9,10,12,15,16,19,20,22]:
         entry["ocean_overlay_on_every_map"] = all(
             any(getattr(getattr(artist, "_feature", None), "name", None) == "ocean"
@@ -313,6 +318,11 @@ def colorbar(fig, cf, rect, label, ticks=None, scientific=False):
     return bar
 
 
+def historical_map_title(ax, label, data, ocean):
+    detail = f"EOF1 {float(data['var_frac'])*100:.1f}%" if ocean else "PDO+ minus PDO-"
+    ax.set_title(f"{label} | {detail}", fontsize=11, color="black", fontweight="normal")
+
+
 def plot_historical(hist, obs):
     for key, index, ocean in [("eof1", 13, True), ("composite", 15, False)]:
         fig, axes = plt.subplots(4, 3, figsize=(16, 14 if ocean else 17),
@@ -321,13 +331,13 @@ def plot_historical(hist, obs):
         levels = EOF_LEVELS if ocean else RAIN_LEVELS
         for i, d in enumerate(hist):
             cf = field(flat[i], d, key, levels, ocean)
-            flat[i].set_title(f"r{i+1} | EOF1 {float(d['var_frac'])*100:.1f}%" if ocean else f"r{i+1} | PDO+ minus PDO-", fontsize=11)
+            historical_map_title(flat[i], f"r{i+1}", d, ocean)
         spread = dict(hist[0], **{key:variance(hist, key)})
         spread_levels = positive_levels(spread[key])
         sp = field(flat[10], spread, key, spread_levels, ocean, cmap="YlOrRd")
         flat[10].set_title("Spread: variance of r1-r10", fontsize=11)
         field(flat[11], obs, key, levels, ocean)
-        flat[11].set_title("Observation: ERSSTv4 EOF1" if ocean else "Observation: ERSSTv4 + GPCC", fontsize=11, color="#174a70", fontweight="bold")
+        historical_map_title(flat[11], "Observation", obs, ocean)
         fig.suptitle("Task 3 | Historical PDO EOF1 patterns, observation and member variance\n1900-2014" if ocean else "Task 3 | Historical JJA rainfall composites, observation and member variance\n1900-2014 | Land only", fontsize=16, y=.97)
         fig.subplots_adjust(left=.045, right=.97, top=.91, bottom=.16, wspace=.15, hspace=.3)
         colorbar(fig, cf, [.16,.095,.68,.018], "SST regression/covariance pattern (degC per normalized PC1)" if ocean else "JJA rainfall: PDO+ minus PDO- (mm/day)", np.linspace(levels[0],levels[-1],5))
@@ -353,8 +363,7 @@ def plot_historical_pc(hist, obs):
         ax = fig.add_subplot(gs[i//2, i%2])
         pc_axis(ax, d, f"r{i+1}", 1900, 2014, xlabel=i>=8)
     ax = fig.add_subplot(gs[5, :])
-    pc_axis(ax, obs, "Observation: ERSSTv4", 1900, 2014, xlabel=True)
-    ax.set_title("Observation: ERSSTv4", color="#174a70", fontweight="bold", fontsize=12)
+    pc_axis(ax, obs, "Observation", 1900, 2014, xlabel=True)
     fig.suptitle("Task 3 | Historical monthly PDO PC1 and 9-year running mean\nMIROC6 r1-r10 and ERSSTv4 observation | 1900-2014", fontsize=16, y=.98)
     save_figure(fig, 14)
 

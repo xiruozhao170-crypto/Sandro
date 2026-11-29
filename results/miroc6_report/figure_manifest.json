@@ -160,9 +160,107 @@
       "r9 | EOF1 26.6%",
       "r10 | EOF1 24.6%",
       "Spread: variance of r1-r10",
-      "Observation: ERSSTv4 EOF1"
+      "Observation | EOF1 20.5%"
     ],
-    "sha256": "3633824c6f9cc74edd416f1d1a3e934b3a17892b051d33da7501bfa7f5da03d8",
+    "panel_title_styles": [
+      {
+        "fontsize": 11.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      },
+      {
+        "fontsize": 11.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      },
+      {
+        "fontsize": 11.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      },
+      {
+        "fontsize": 11.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      },
+      {
+        "fontsize": 11.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      },
+      {
+        "fontsize": 11.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      },
+      {
+        "fontsize": 11.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      },
+      {
+        "fontsize": 11.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      },
+      {
+        "fontsize": 11.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      },
+      {
+        "fontsize": 11.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      },
+      {
+        "fontsize": 11.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      },
+      {
+        "fontsize": 11.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      }
+    ],
+    "sha256": "c5d20d7de39063b15ec659b77be0372a6b9e5b3714ba04e59b8b50e9f6dca14a",
     "image_size": [
       4604,
       4108
@@ -185,12 +283,110 @@
       "r9 | PDO+ minus PDO-",
       "r10 | PDO+ minus PDO-",
       "Spread: variance of r1-r10",
-      "Observation: ERSSTv4 + GPCC"
+      "Observation | PDO+ minus PDO-"
+    ],
+    "panel_title_styles": [
+      {
+        "fontsize": 11.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      },
+      {
+        "fontsize": 11.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      },
+      {
+        "fontsize": 11.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      },
+      {
+        "fontsize": 11.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      },
+      {
+        "fontsize": 11.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      },
+      {
+        "fontsize": 11.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      },
+      {
+        "fontsize": 11.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      },
+      {
+        "fontsize": 11.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      },
+      {
+        "fontsize": 11.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      },
+      {
+        "fontsize": 11.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      },
+      {
+        "fontsize": 11.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      },
+      {
+        "fontsize": 11.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      }
     ],
     "ocean_overlay_on_every_map": true,
-    "sha256": "ae1382f8c1870ec3e60deaffbbb2a6f0502c7f392e5cc68fa8a32d1cc52b87b8",
+    "sha256": "e0668a2885fdf754c4ff30e0f755f909923e422aac042b32659f15016ac6669b",
     "image_size": [
-      4040,
+      4039,
       4950
     ]
   },
@@ -210,9 +406,99 @@
       "r8",
       "r9",
       "r10",
-      "Observation: ERSSTv4"
+      "Observation"
     ],
-    "sha256": "bb0ad55f99921f22a6edbc2f7d6527c541e7dcf7feff62ec14dac43c64e713a2",
+    "panel_title_styles": [
+      {
+        "fontsize": 12.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      },
+      {
+        "fontsize": 12.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      },
+      {
+        "fontsize": 12.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      },
+      {
+        "fontsize": 12.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      },
+      {
+        "fontsize": 12.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      },
+      {
+        "fontsize": 12.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      },
+      {
+        "fontsize": 12.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      },
+      {
+        "fontsize": 12.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      },
+      {
+        "fontsize": 12.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      },
+      {
+        "fontsize": 12.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      },
+      {
+        "fontsize": 12.0,
+        "color": "black",
+        "fontweight": "normal",
+        "fontfamily": [
+          "sans-serif"
+        ]
+      }
+    ],
+    "sha256": "910cf8e45d63e9d5b3c88f4de488dfeddc2e6659d00154b1a792669a5bb0d29d",
     "image_size": [
       4647,
       4649
