@@ -1,0 +1,213 @@
+{
+  "numerical_inputs": {
+    "results/miroc6_report/historical_r1.npz": "f9649e96af536ae2311dcccf947d7f0da6572fb8535717b9527e63fd17698122",
+    "results/miroc6_report/historical_r10.npz": "367ee48f6693886319c9109c3f5ecd6fc0e250311772feeeeb6ec4ba1cb9c4ea",
+    "results/miroc6_report/historical_r2.npz": "0890d3fbd7a78e552272982159d62f5ef6f6a84c9dc52a5bbe8a35ed3bac3084",
+    "results/miroc6_report/historical_r3.npz": "c4b2d2024f5c85792918d2574e173ab564cfb2eb1c58270852500a675fcd43b8",
+    "results/miroc6_report/historical_r4.npz": "97b166debb79d8013306647ce316ff377ee964696aca5c0c408d3aafb43b5bdc",
+    "results/miroc6_report/historical_r5.npz": "a2bdf92bc13ff80cb1f70d1e5321badfd13bbaaab720f0b0a0ffa0c10f99f89b",
+    "results/miroc6_report/historical_r6.npz": "31b6d83d66c4aba3ff2e78728bb1e4ea895d76d1c2b26df6565e52bbd943d479",
+    "results/miroc6_report/historical_r7.npz": "ef4ccda6ec2656993eb4fea14ee33a1fff76a817a6310fee269df35ce25de445",
+    "results/miroc6_report/historical_r8.npz": "dba676aab44aae5fa0c21f0cae98b3340ff1cbb54f15a6d38b3236b4378288b0",
+    "results/miroc6_report/historical_r9.npz": "8776fafec4bcba9d27f39e64be88285ed83567bb3c9f308817d2e7e9b64f7004",
+    "results/miroc6_report/observation.npz": "aa2534093a61f5c63a85a432b908e6ba6ae4aa27b9289e7343fd7c779a0b2052",
+    "results/miroc6_report/ssp126_r1.npz": "a279f9dd7dfd74bc2dee3da0a6b59675d46e1f6cdfcd089860f2693c942c6b06",
+    "results/miroc6_report/ssp126_r5.npz": "2df29160040ae4678479de281547752b3cbd3b3322437329b5b91eea6b0408d6",
+    "results/miroc6_report/ssp126_r9.npz": "e58955cb7e3d29b72b126fa236297ee70a9485892ab7b7fe286c57d66a2a6ff9",
+    "results/miroc6_report/ssp245_r1.npz": "857f8f55bb33013b79da1804199e02b8bb93d769ec99da4d681c11ec7f9c6599",
+    "results/miroc6_report/ssp245_r5.npz": "dfab7b478060549e226d884ac9f1d77824f5de6836ccda3431ffeb7391b88197",
+    "results/miroc6_report/ssp245_r9.npz": "b591ed343980cc40a37f234bbcf2d881c6aad959e82224a024f6af5fb5812bd6",
+    "results/miroc6_report/ssp370_r1.npz": "c1824e43e9a53f8d9badef9ae52c59fccf26bd287927feb5cdfac0ec9fc3b123",
+    "results/miroc6_report/ssp370_r5.npz": "e90ddd2e2e475d923f7e1a52cbf654a0c8fa7397bfe4a9a0191d87a7139e3e2c",
+    "results/miroc6_report/ssp370_r9.npz": "692a70f6fe3e13a863182d29b92b8a106dc508121be4d182821aa9ebdee69d53",
+    "results/miroc6_report/ssp585_r1.npz": "e44337fec2b3c196b547a9a7131db00fa3cdd68ddc89ecb7cddac139a8f0c92b",
+    "results/miroc6_report/ssp585_r5.npz": "61ca58af0a78dbd1e577cf2be2a3c4b3f815b99375539fbccd072a151209a4ab",
+    "results/miroc6_report/ssp585_r9.npz": "664cc85d59947a0694355ea07ca185287a577f18c09930a7af9a42b9ad6bdd01",
+    "results/pdo_wpsh_mechanism/associations.csv": "54cca3eb9cabe46f6b384b8fde0adf11533d756bb617d1cb9b682be630ccc37c",
+    "results/pdo_wpsh_mechanism/path_products.csv": "81a1d17bef69244a3b44c857e1ae1650968a85a116b0af767b4e1e840a11e4ca",
+    "results/pdo_wpsh_mechanism/task7_uncertainty.csv": "f66cafc5ddadb255751d08b12b068b6d54e843e0f464ffb5614fa455ee386528",
+    "results/task1_pdo_access_r1.nc": "096f532bea2795147804c3291af7d4566447604068125176c74c2de874fc2bdb",
+    "results/task1_pdo_access_r2.nc": "9cef83ac44c9765bac87c693507a845278d7344d56c0a06aec23dc5de45db1a7",
+    "results/task1_pdo_access_r3.nc": "24c1b225414b741f7659f2b909501271999fc0a441dfd69cacf9a1bc0a06e4db",
+    "results/task1_pdo_access_r4.nc": "7ce1b5490faeb95db421bbc4e6b9917f12ebdf041b52063520bea6a8df251477",
+    "results/task1_pdo_access_r5.nc": "94a4c3725fed4b2eb08ce1ca9baf534930fa82cde51dd5127a30cac0723304cf",
+    "results/task1_pdo_ersst.nc": "50f34a8bf26b383c90f95f6d0f0cc09945a664d6fcc3a0f38110c8788b9a7a35",
+    "results/task2_obs.nc": "2e2f88e3d54e89a3b95f4d2498da4448cd6285d339699205a157fd56649fd053",
+    "results/task2_r1.nc": "1f5fd25ba2767a660bdcb001387edd460f78e1a5fa1b188d572d991a06c499b5",
+    "results/task2_r2.nc": "90b3d32ed3f5bdb0fc8e3666e1bb862ab5e3a232a95344f75a52cb7d4690a4ef",
+    "results/task2_r3.nc": "5e78dbc5d75a25087c2ac2e718c97c6aa97e3e692a500dad01cc0386939ade18",
+    "results/task2_r4.nc": "03aa3a7088d2bf54bcfbd6b4f6134507516e65b30f098ba6dc5312b66db5f763",
+    "results/task2_r5.nc": "ae612916eb543678877e185b5ee6aba9e80d8a0724baeb3d66ef618d0713b4c6",
+    "results/task4_ssp245_r1.nc": "6336d90f3a285ad32774a98339e1a2b22613406dbd23819b8bc12c301846a487",
+    "results/task4_ssp245_r2.nc": "335825a935d089ce3486f7f5cfffdb31f70ae31f6803dd54b2c46224d93acf64",
+    "results/task4_ssp245_r3.nc": "28b703ef8bccb94a342cd7cfb2eb1fc373deb857aab49a45baab96fb52fc19c3",
+    "results/task4_ssp245_r4.nc": "2ec2e7f0fd7a8be1282fcfff6e21be079bf9113c8fa8aaf02c59595e83147092",
+    "results/task4_ssp245_r5.nc": "566e1b53395eabb02c06eaad563b8ccebd64ee897beab346aa3855132f968076",
+    "results/task4_ssp585_r1.nc": "f0487cf4fbd64a5566fa960c2523f964dddb045fc7ba260a9c662cb5e0e8d258",
+    "results/task4_ssp585_r2.nc": "319c6333700d23e740a067ad3cf578b3a04660cdab59b102b65ee83355ded2b9",
+    "results/task4_ssp585_r3.nc": "7fdf5956007bc33b36b386dc584c2661d6d9cc6d2f420d8568284b05fe35c576",
+    "results/task4_ssp585_r4.nc": "0a6217951ad6ba8bf8dd61d9a967f9808060595657bf5fb75c751ccd2ad4a14b",
+    "results/task4_ssp585_r5.nc": "ae45f8a56a1348903d197f49091790d883ad24ec95eae0afbc85a27fd7c46439",
+    "results/task6_wpsh/historical_r1.nc": "11096c75ba9f80536dc3e6e175519d0f83586ea731b9ad642511e381ae5c546f",
+    "results/task6_wpsh/historical_r2.nc": "e6347b3e7fb60d05c32b0757ba2444a8d7f52a70a51d7cc0523d520db26dcedf",
+    "results/task6_wpsh/historical_r5.nc": "38b84060cc68603c1fd821d28ef15a18aab9f4e896a61448a05bfe9d26475ed6",
+    "results/task6_wpsh/obs.nc": "031be93443e4b3557dcbe3715eafa696a92fbbb242492e45397fed031a9ae389",
+    "results/task6_wpsh/ssp245_r1.nc": "7ebdd1ef0cb7e4a73edccb314c76a33d08d12164b3d0f99f149c52ea60a3d2cc",
+    "results/task6_wpsh/ssp245_r2.nc": "11ea59dab0b91ed182543c17398aca2b10ef169031f6e1b2edb80271dbc5ddb7",
+    "results/task6_wpsh/ssp245_r5.nc": "eec8ae7b22e874b96fe727a41c975d160e14712fb154e053eab050217fc85264",
+    "results/task6_wpsh/ssp585_r1.nc": "9f91206f264ab75f5f1b0711428c6f2db35f56eef83ba14e1003aee3f3751502",
+    "results/task6_wpsh/ssp585_r2.nc": "7b28850d01ffadc79ff1b915464e18b90cbbee703994e9c69787c484bf328bdf",
+    "results/task6_wpsh/ssp585_r5.nc": "990dc3dad7049c618bc2269a1b2f2589832c59e079e1c61fc099815069c0edbb"
+  },
+  "numerical_inputs_unchanged": true,
+  "numerical_summaries_unchanged": true,
+  "redrawn_figures": [
+    {
+      "path": "figures/task1-4/report_miroc6/MIROC6_13_Task3_Figure1_PDO_EOF1_Spread_4x3.png",
+      "sha256": "96a1d5b0f371b869afda00bf2ac6d11d45793824d864752ecb5927d1bfeb7b46",
+      "title": "Historical PDO EOF1 patterns, observation and member variance\nMIROC6 and ERSSTv4 | 1900-2014",
+      "text_elements_checked": 15,
+      "no_internal_workflow_label": true
+    },
+    {
+      "path": "figures/task1-4/report_miroc6/MIROC6_15_Task3_Figure3_Rainfall_Composite_Spread_4x3.png",
+      "sha256": "3f1318db22f21826815c8a82a1e0765bc1467d236acaa06d1b454be68925001d",
+      "title": "Historical JJA rainfall composites, observation and member variance\nMIROC6 and ERSSTv4/GPCC | 1900-2014 | Land only",
+      "text_elements_checked": 15,
+      "no_internal_workflow_label": true
+    },
+    {
+      "path": "figures/task1-4/report_miroc6/MIROC6_14_Task3_Figure2_PC1_5x2.png",
+      "sha256": "82430370ecb83194845a30e1195a860e3abfefd3c8961fe3e3e993c465507f24",
+      "title": "Historical monthly PDO PC1 and 9-year running mean\nMIROC6 r1-r10 and ERSSTv4 observation | 1900-2014",
+      "text_elements_checked": 37,
+      "no_internal_workflow_label": true
+    },
+    {
+      "path": "figures/task1-4/report_miroc6/MIROC6_17_Task4_T4-1_Future_PDO_EOF1_SSP_by_member_4x3.png",
+      "sha256": "e5c129a1fd1b1c1c293e45206467eb9bdc6d52f50e782e73c8bf9998b1424420",
+      "title": "Future PDO EOF1 patterns\nMIROC6 r1, r5, r9 | 2015-2100",
+      "text_elements_checked": 14,
+      "no_internal_workflow_label": true
+    },
+    {
+      "path": "figures/task1-4/report_miroc6/MIROC6_22_Task4_T4-6_Composite_Difference_SSP_by_member_4x3.png",
+      "sha256": "233063d4dc8507f9e4c3594e02b82c3d15fe192adaffab7543d5192d72221d91",
+      "title": "Future JJA rainfall composites: PDO+ minus PDO-\nMIROC6 r1, r5, r9 | 2015-2100 | Land only",
+      "text_elements_checked": 14,
+      "no_internal_workflow_label": true
+    },
+    {
+      "path": "figures/task1-4/report_miroc6/MIROC6_18_Task4_T4-2_Future_PC1_SSP_by_member_4x3.png",
+      "sha256": "5a2298a5ba70bf93396dd20ac80179d7730d942697461cd9c080f8d6bce438a8",
+      "title": "Future monthly PDO PC1 and 9-year running mean\nMIROC6 r1, r5, r9 | 2015-2100",
+      "text_elements_checked": 328,
+      "no_internal_workflow_label": true
+    },
+    {
+      "path": "figures/task1-4/report_access/task1_pdo_members.png",
+      "sha256": "49822161f6e095b3320f9ed47aad3b43ae9e49c173ac76cfe4c822443556c4a5",
+      "title": "PDO pattern, observations vs ACCESS-CM2 historical members (1900-2014)",
+      "text_elements_checked": 91,
+      "no_internal_workflow_label": true
+    },
+    {
+      "path": "figures/task1-4/report_access/task2_composite_obs_members.png",
+      "sha256": "3f84fb6f23e8a96f5363bddcbb7a3382e22e278a7352f38465b4d3f2f0e1d88b",
+      "title": "East China JJA Rainfall Composite (Pos $-$ Neg), obs + ACCESS-CM2 r1\u2013r5\n1900\u20132014  |  9-yr running mean phases  |  white dots: p<0.1",
+      "text_elements_checked": 8,
+      "no_internal_workflow_label": true
+    },
+    {
+      "path": "figures/task1-4/report_access/Task4_T4-1_Future_PDO_EOF1_by_member.png",
+      "sha256": "8883d99bd20744c60272f92f483274cbc1ee8832461ccfa4cb7b6de970406ce7",
+      "title": "Future PDO EOF1 Covariance Patterns (r1\u2013r5)\nACCESS-CM2 2015\u20132100  (\u00b0C per normalized PC1)",
+      "text_elements_checked": 12,
+      "no_internal_workflow_label": true
+    },
+    {
+      "path": "figures/task1-4/report_access/Task4_T4-2_Future_PC1_by_member.png",
+      "sha256": "4db8ad64af9f5037045b0c5e4c79eaa6a9edc6a21727ab033200e8a6193b3bab",
+      "title": "Future PDO PC1 and 9-yr Running Mean (r1\u2013r5)\nACCESS-CM2 2015\u20132100",
+      "text_elements_checked": 418,
+      "no_internal_workflow_label": true
+    },
+    {
+      "path": "figures/task1-4/report_access/Task4_T4-6_Composite_Difference_by_member.png",
+      "sha256": "b5bb6469cb64e2df6bb3b964830dcc6400b091eab3cd81572f67ab5773edc6da",
+      "title": "JJA Rainfall Composite Difference (Pos$-$Neg) by member\nACCESS-CM2 2015\u20132100",
+      "text_elements_checked": 12,
+      "no_internal_workflow_label": true
+    },
+    {
+      "path": "figures/task1-4/report_access/Task4_T4-7-8_Composite_Difference_SSP_minus_Historical.png",
+      "sha256": "02ba657c4011e6356069dde0da02f658d3d2474b2babe967d6183d11b7cae4c1",
+      "title": "Change in JJA rainfall composite (Pos \u2212 Neg) | ACCESS-CM2\nFuture (2015\u20132100) \u2212 same-member historical (1900\u20132014)",
+      "text_elements_checked": 12,
+      "no_internal_workflow_label": true
+    },
+    {
+      "path": "figures/Task5_Figure1_Historical_PC1_Spectrum.png",
+      "sha256": "98b316ec95651c7854c2711082c5e0cff19ae3ad8beba6fd0626d1af46e4d8fa",
+      "title": "Power spectrum of the historical PDO PC1 (1900\u20132014, monthly)\nblack: periodogram | red: AR1 red noise | gray: 90% (dashed) and 95% (solid) confidence levels",
+      "text_elements_checked": 210,
+      "no_internal_workflow_label": true
+    },
+    {
+      "path": "figures/Task5_Figure2_Future_PC1_Spectrum.png",
+      "sha256": "87d6d35d1931e5af406bce979dcc2f0ca3d768691eff5ea01cb77f78e3ad9adc",
+      "title": "Power spectrum of the future PDO PC1 (2015\u20132100, monthly, selected r2/r3/r5)\nblack: periodogram | red: AR1 red noise | gray: 90% (dashed) and 95% (solid) confidence levels",
+      "text_elements_checked": 220,
+      "no_internal_workflow_label": true
+    },
+    {
+      "path": "figures/Task5_Figure3_Cycle_Energy_Summary.png",
+      "sha256": "eff670e4e843a05fe1e25b39eeb9d2bce410eb90b4fb6c56a2f887fe676b39fb",
+      "title": "PDO PC1 dominant period and peak-band variance\n(periodogram peak above red-noise background)",
+      "text_elements_checked": 119,
+      "no_internal_workflow_label": true
+    },
+    {
+      "path": "figures/Task6_Figure1_WPSH_5870_JJA.png",
+      "sha256": "8454b6397ab6414dc3ecc4b165a1af5231f995c2c98ddf8ff7bf4e15cf0cf17f",
+      "title": "WPSH position by PDO phase \u2014 5870-gpm contour of JJA-mean 500-hPa geopotential height\n(after Dong 2016 ASL Fig. 4; phase years identical to the historical / future rainfall composites)",
+      "text_elements_checked": 14,
+      "no_internal_workflow_label": true
+    },
+    {
+      "path": "figures/Task6_Figure2_WPSH_5870_by_member.png",
+      "sha256": "87f051f3565ef0393dcf3dab6aeb5bc4d66f194468f7f35bc61960c649410d2a",
+      "title": "WPSH contour (JJA zg500) by member, ACCESS-CM2, drawn at each dataset's 5870-equivalent threshold $T_m$\n($T_m$: same enclosed area over 10\u201340\u00b0N/110\u2013180\u00b0E in the dataset's own climatology as the observed 5870-gpm area); historical 1900\u20132014 vs ssp245 / ssp585 2015\u20132100",
+      "text_elements_checked": 13,
+      "no_internal_workflow_label": true
+    },
+    {
+      "path": "figures/Task6_Figure3_WPSH_equivalent_threshold.png",
+      "sha256": "c25daf8444e3969b225dafcfb03eac0f50a473cf1e17da444666f73e414713d9",
+      "title": "Equivalent-area WPSH contours by PDO phase | ACCESS-CM2 and NCEP\nModel thresholds match the observed climatological area fraction over 10\u201340\u00b0N, 110\u2013180\u00b0E",
+      "text_elements_checked": 14,
+      "no_internal_workflow_label": true
+    },
+    {
+      "path": "figures/pdo_wpsh_mechanism/M1_PDO_WPSH_direct_association.png",
+      "sha256": "f4113fd77be45bc9478ceacee9ca5960477c6c372a22c81aea7faee1a90d5382",
+      "title": "PDO-WPSH associations with and without ENSO adjustment",
+      "text_elements_checked": 98,
+      "no_internal_workflow_label": true
+    },
+    {
+      "path": "figures/pdo_wpsh_mechanism/M4_Mechanism_path_audit.png",
+      "sha256": "25c990cbf09bc024e95eca38b650545ba2280d7700808b6b76abba66b1e8aa44",
+      "title": "PDO-WPSH-rainfall conditional pathway estimates",
+      "text_elements_checked": 62,
+      "no_internal_workflow_label": true
+    },
+    {
+      "path": "figures/pdo_wpsh_mechanism/M6_Task7_change_uncertainty.png",
+      "sha256": "379d6b76a95ad6337ed112ee3123b8f938609f1d26236c13919b10053d332c36",
+      "title": "Future WPSH variability and strong-event frequency",
+      "text_elements_checked": 62,
+      "no_internal_workflow_label": true
+    }
+  ]
+}

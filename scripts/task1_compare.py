@@ -72,7 +72,7 @@ def main():
             title += f", r(obs)={r:.2f}"
         ax.set_title(title, fontsize=10)
         fig.colorbar(cf, ax=ax, shrink=0.8)
-    fig.suptitle("Task 1: PDO pattern, observations vs ACCESS-CM2 historical members "
+    fig.suptitle("PDO pattern, observations vs ACCESS-CM2 historical members "
                  "(1900-2014)", fontsize=12)
     fig.tight_layout()
     fig.savefig(FIG / "task1_pdo_members.png", dpi=200, bbox_inches="tight")

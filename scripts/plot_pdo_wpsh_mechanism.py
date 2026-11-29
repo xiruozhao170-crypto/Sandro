@@ -48,7 +48,7 @@ def correlation_figure(a):
     forest(axs[0],a,'pdo_wpsh_raw','(a) PDO versus WPSH',True)
     forest(axs[1],a,'pdo_wpsh_adjusted','(b) Adjusted for winter + summer ENSO')
     axs[0].set_yticks(range(len(ORDER)),[LABELS[t] for t in ORDER])
-    fig.suptitle('Direct PDO-WPSH link: weak observational support and member dependence',fontsize=15,y=1.02)
+    fig.suptitle('PDO-WPSH associations with and without ENSO adjustment',fontsize=15,y=1.02)
     fig.text(.5,-.01,'JJA indices; linear trends removed. Bars: 95% paired block-bootstrap CI (5-year blocks).\nFilled circles: BH q < 0.05 from HAC tests within each panel. Reanalyses and scenarios are not independent models.',ha='center',fontsize=9)
     fig.tight_layout();save(fig,'M1_PDO_WPSH_direct_association')
 
@@ -126,7 +126,7 @@ def paths_figure(a):
     ax.set(yticks=range(len(ORDER)),yticklabels=[LABELS[t].replace(' / observations','').replace('ACCESS ','') for t in ORDER],
            ylim=(11.5,-.6),xlabel='Standardized indirect association a × b',title='(b) PDO → WPSH → Yangtze rainfall')
     ax.yaxis.tick_right();ax.tick_params(axis='y',labelsize=8)
-    fig.suptitle('The missing link is tested explicitly; causal mediation is not established',fontsize=14,y=1.01)
+    fig.suptitle('PDO-WPSH-rainfall conditional pathway estimates',fontsize=14,y=1.01)
     fig.text(.5,-.02,'All path models include winter and summer ENSO. Bars: pointwise 95% paired block-bootstrap CI.\nPath arrows express regression hypotheses; contemporaneous observational data do not identify causal effects.',ha='center',fontsize=9)
     fig.tight_layout();save(fig,'M4_Mechanism_path_audit')
 
@@ -165,8 +165,8 @@ def future_figure():
     axs[0].set(yticks=range(6),yticklabels=[t.replace('access_','').upper() for t in d.case],ylim=(5.5,-.6),
                xlabel='Future / historical standard deviation',title='(a) WPSH variability')
     axs[1].set(xlabel='Future − historical event rate (percentage points)',title='(b) Strong-event frequency (index > 1.5)')
-    fig.suptitle('Task 7: positive point estimates do not imply six significant changes',fontsize=14)
-    fig.text(.5,-.02,'Historical 1900-2014 versus future 2015-2100; original historical-normalized Task7 index.\nBars: pointwise 95% circular 5-year block-bootstrap CI, 3,999 resamples; no ensemble / multimodel inference.',ha='center',fontsize=9)
+    fig.suptitle('Future WPSH variability and strong-event frequency',fontsize=14)
+    fig.text(.5,-.02,'Historical 1900-2014 versus future 2015-2100; historically normalized WPSH index.\nBars: pointwise 95% circular 5-year block-bootstrap CI, 3,999 resamples; no ensemble / multimodel inference.',ha='center',fontsize=9)
     fig.tight_layout();save(fig,'M6_Task7_change_uncertainty')
 
 

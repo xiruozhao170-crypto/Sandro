@@ -1,4 +1,4 @@
-"""Task 4: PDO-rainfall composites under future scenarios (ACCESS-CM2).
+"""PDO-rainfall composites under future scenarios (ACCESS-CM2).
 
 Runs all five members (r1-r5) and repeats the Task 2/3 procedure for
 ssp245 and ssp585 (2015-2100), exactly as in the historical run:
@@ -145,7 +145,7 @@ def main():
          f"({results[(scen, m)]['pdo']['varfrac'][0]*100:.0f}%)"
          for scen, m in cells],
         FIG / "Task4_T4-1_Future_PDO_EOF1_by_member.png",
-        "Task 4-1: Future PDO EOF1 Covariance Patterns (r1–r5)\n"
+        "Future PDO EOF1 Covariance Patterns (r1–r5)\n"
         "ACCESS-CM2 2015–2100  (°C per normalized PC1)",
         "RdBu_r", "°C per normalized PC1", east_china=False)
 
@@ -155,7 +155,7 @@ def main():
              f"neg={results[(scen, m)]['comp']['n_neg']}yr)"
              for scen, m in cells],
             FIG / "Task4_T4-2_Future_PC1_by_member.png",
-            "Task 4-2: Future PDO PC1 and 9-yr Running Mean (r1–r5)\n"
+            "Future PDO PC1 and 9-yr Running Mean (r1–r5)\n"
             "ACCESS-CM2 2015–2100")
 
     # T4-3 / T4-4 phase rainfall maps
@@ -167,7 +167,7 @@ def main():
             [(results[c]["comp"][key].values, rl, rn) for c in cells],
             [f"{scen} {m}" for scen, m in cells],
             FIG / name,
-            f"Task 4: {ttl} (r1–r5)\nACCESS-CM2 2015–2100  |  "
+            f"{ttl} (r1–r5)\nACCESS-CM2 2015–2100  |  "
             "9-yr running mean phases", "BrBG", "mm/day")
 
     # T4-6 composite difference by member
@@ -175,7 +175,7 @@ def main():
         [(results[c]["comp"]["diff"].values, rl, rn) for c in cells],
         [f"{scen} {m} (Pos$-$Neg)" for scen, m in cells],
         FIG / "Task4_T4-6_Composite_Difference_by_member.png",
-        "Task 4-6: JJA Rainfall Composite Difference (Pos$-$Neg) by member\n"
+        "JJA Rainfall Composite Difference (Pos$-$Neg) by member\n"
         "ACCESS-CM2 2015–2100", "BrBG", "mm/day")
 
     # T4-7 / T4-8: each member's future composite minus its own historical one
@@ -198,7 +198,7 @@ def main():
         fig.colorbar(cf, ax=axes.ravel().tolist(), label="mm/day",
                      orientation="horizontal", fraction=0.05, pad=0.03,
                      aspect=45)
-        fig.suptitle(f"Task {tag}: Composite Difference (Pos$-$Neg), "
+        fig.suptitle(f"Composite Difference (Pos$-$Neg), "
                      f"{scen.upper()} (2015–2100) $-$ historical (1900–2014) "
                      "by member\nACCESS-CM2", fontsize=13, y=1.06)
         fig.savefig(FIG / name, dpi=200, bbox_inches="tight")

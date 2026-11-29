@@ -52,7 +52,7 @@ def main():
     cax = fig.add_axes([.24, .065, .52, .025])
     fig.colorbar(cf, cax=cax, label="Change in composite difference (mm/day)",
                  orientation="horizontal")
-    fig.suptitle("Task 4-7 / 4-8: Change in JJA rainfall composite (Pos − Neg) | ACCESS-CM2\n"
+    fig.suptitle("Change in JJA rainfall composite (Pos − Neg) | ACCESS-CM2\n"
                  "Future (2015–2100) − same-member historical (1900–2014)", fontsize=15, y=.97)
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(OUTPUT, dpi=250, bbox_inches="tight")

@@ -182,7 +182,7 @@ def summary_figure(order, specs, groups, path):
     handles = [plt.Rectangle((0, 0), 1, 1, color=c) for c in colors.values()]
     axes[1].legend(handles, colors.keys(), frameon=False, fontsize=9,
                    loc="lower right")
-    fig.suptitle("Task 5: PDO PC1 dominant cycle and its energy\n"
+    fig.suptitle("PDO PC1 dominant period and peak-band variance\n"
                  "(periodogram peak above red-noise background)", fontsize=13)
     fig.tight_layout(rect=[0, 0, 1, 0.9])
     fig.savefig(path, dpi=200, bbox_inches="tight")
@@ -214,15 +214,15 @@ def main():
     spectrum_figure(
         [(f"{l}   (r1={specs[l]['r1']:.2f})", specs[l]) for l in hist_labels],
         FIG / "Task5_Figure1_Historical_PC1_Spectrum.png",
-        "Task 5 Figure 1: Power spectrum of the historical PDO PC1 "
+        "Power spectrum of the historical PDO PC1 "
         "(1900–2014, monthly)\nblack: periodogram | red: AR1 red noise | "
         "gray: 90% (dashed) and 95% (solid) confidence levels")
 
     spectrum_figure(
         [(f"{l}   (r1={specs[l]['r1']:.2f})", specs[l]) for l in fut_labels],
         FIG / "Task5_Figure2_Future_PC1_Spectrum.png",
-        "Task 5 Figure 2: Power spectrum of the future PDO PC1 "
-        "(2015–2100, monthly, best-3 members)\nblack: periodogram | red: AR1 "
+        "Power spectrum of the future PDO PC1 "
+        "(2015–2100, monthly, selected r2/r3/r5)\nblack: periodogram | red: AR1 "
         "red noise | gray: 90% (dashed) and 95% (solid) confidence levels")
 
     order = hist_labels + fut_labels

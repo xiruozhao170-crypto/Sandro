@@ -260,7 +260,7 @@
         ]
       }
     ],
-    "sha256": "c5d20d7de39063b15ec659b77be0372a6b9e5b3714ba04e59b8b50e9f6dca14a",
+    "sha256": "96a1d5b0f371b869afda00bf2ac6d11d45793824d864752ecb5927d1bfeb7b46",
     "image_size": [
       4604,
       4108
@@ -384,7 +384,7 @@
       }
     ],
     "ocean_overlay_on_every_map": true,
-    "sha256": "e0668a2885fdf754c4ff30e0f755f909923e422aac042b32659f15016ac6669b",
+    "sha256": "3f1318db22f21826815c8a82a1e0765bc1467d236acaa06d1b454be68925001d",
     "image_size": [
       4039,
       4950
@@ -498,7 +498,7 @@
         ]
       }
     ],
-    "sha256": "910cf8e45d63e9d5b3c88f4de488dfeddc2e6659d00154b1a792669a5bb0d29d",
+    "sha256": "82430370ecb83194845a30e1195a860e3abfefd3c8961fe3e3e993c465507f24",
     "image_size": [
       4647,
       4649
@@ -539,7 +539,7 @@
       "SSP585 | r5 | 21.2%",
       "SSP585 | r9 | 25.5%"
     ],
-    "sha256": "182816aaa95888ddf1c1881080608efaa0653ba761d4b357bbcbf20a2e2d410f",
+    "sha256": "e5c129a1fd1b1c1c293e45206467eb9bdc6d52f50e782e73c8bf9998b1424420",
     "image_size": [
       4604,
       4066
@@ -617,7 +617,7 @@
       "SSP585 | r9"
     ],
     "ocean_overlay_on_every_map": true,
-    "sha256": "39cc09c4f0149d4afb7f73faddfa75d685c4495f2a182d6894ab45d168132d66",
+    "sha256": "233063d4dc8507f9e4c3594e02b82c3d15fe192adaffab7543d5192d72221d91",
     "image_size": [
       4112,
       4899
@@ -642,7 +642,7 @@
       "SSP585 | r5",
       "SSP585 | r9"
     ],
-    "sha256": "b2d0288a0c1897ddfe1e08b9ccb0dff3496b536de3c60bc8974f17ea669c1cc7",
+    "sha256": "5a2298a5ba70bf93396dd20ac80179d7730d942697461cd9c080f8d6bce438a8",
     "image_size": [
       4764,
       3539

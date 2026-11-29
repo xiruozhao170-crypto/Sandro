@@ -217,7 +217,7 @@
       "title": "MIROC6 十成员与观测历史 PDO 空间型及成员方差",
       "repo_path": "figures/task1-4/report_miroc6/MIROC6_13_Task3_Figure1_PDO_EOF1_Spread_4x3.png",
       "source_file": "figures/task1-4/report_miroc6/MIROC6_13_Task3_Figure1_PDO_EOF1_Spread_4x3.png",
-      "source_sha256": "c5d20d7de39063b15ec659b77be0372a6b9e5b3714ba04e59b8b50e9f6dca14a",
+      "source_sha256": "96a1d5b0f371b869afda00bf2ac6d11d45793824d864752ecb5927d1bfeb7b46",
       "image_size": [
         4604,
         4108
@@ -250,7 +250,7 @@
       "title": "MIROC6 十成员与观测历史 PDO 时间序列",
       "repo_path": "figures/task1-4/report_miroc6/MIROC6_14_Task3_Figure2_PC1_5x2.png",
       "source_file": "figures/task1-4/report_miroc6/MIROC6_14_Task3_Figure2_PC1_5x2.png",
-      "source_sha256": "910cf8e45d63e9d5b3c88f4de488dfeddc2e6659d00154b1a792669a5bb0d29d",
+      "source_sha256": "82430370ecb83194845a30e1195a860e3abfefd3c8961fe3e3e993c465507f24",
       "image_size": [
         4647,
         4649
@@ -283,7 +283,7 @@
       "title": "MIROC6 十成员与观测历史降水合成差及成员方差",
       "repo_path": "figures/task1-4/report_miroc6/MIROC6_15_Task3_Figure3_Rainfall_Composite_Spread_4x3.png",
       "source_file": "figures/task1-4/report_miroc6/MIROC6_15_Task3_Figure3_Rainfall_Composite_Spread_4x3.png",
-      "source_sha256": "e0668a2885fdf754c4ff30e0f755f909923e422aac042b32659f15016ac6669b",
+      "source_sha256": "3f1318db22f21826815c8a82a1e0765bc1467d236acaa06d1b454be68925001d",
       "image_size": [
         4039,
         4950
@@ -316,7 +316,7 @@
       "title": "MIROC6 四情景三成员未来 PDO 空间型",
       "repo_path": "figures/task1-4/report_miroc6/MIROC6_17_Task4_T4-1_Future_PDO_EOF1_SSP_by_member_4x3.png",
       "source_file": "figures/task1-4/report_miroc6/MIROC6_17_Task4_T4-1_Future_PDO_EOF1_SSP_by_member_4x3.png",
-      "source_sha256": "182816aaa95888ddf1c1881080608efaa0653ba761d4b357bbcbf20a2e2d410f",
+      "source_sha256": "e5c129a1fd1b1c1c293e45206467eb9bdc6d52f50e782e73c8bf9998b1424420",
       "image_size": [
         4604,
         4066
@@ -348,7 +348,7 @@
       "title": "MIROC6 四情景三成员未来 PDO 时间序列",
       "repo_path": "figures/task1-4/report_miroc6/MIROC6_18_Task4_T4-2_Future_PC1_SSP_by_member_4x3.png",
       "source_file": "figures/task1-4/report_miroc6/MIROC6_18_Task4_T4-2_Future_PC1_SSP_by_member_4x3.png",
-      "source_sha256": "b2d0288a0c1897ddfe1e08b9ccb0dff3496b536de3c60bc8974f17ea669c1cc7",
+      "source_sha256": "5a2298a5ba70bf93396dd20ac80179d7730d942697461cd9c080f8d6bce438a8",
       "image_size": [
         4764,
         3539
@@ -380,7 +380,7 @@
       "title": "MIROC6 四情景三成员正减负位相降水合成差",
       "repo_path": "figures/task1-4/report_miroc6/MIROC6_22_Task4_T4-6_Composite_Difference_SSP_by_member_4x3.png",
       "source_file": "figures/task1-4/report_miroc6/MIROC6_22_Task4_T4-6_Composite_Difference_SSP_by_member_4x3.png",
-      "source_sha256": "39cc09c4f0149d4afb7f73faddfa75d685c4495f2a182d6894ab45d168132d66",
+      "source_sha256": "233063d4dc8507f9e4c3594e02b82c3d15fe192adaffab7543d5192d72221d91",
       "image_size": [
         4112,
         4899
@@ -412,10 +412,10 @@
       "title": "ACCESS-CM2 五成员与观测 PDO 空间型",
       "repo_path": "figures/task1-4/report_access/task1_pdo_members.png",
       "source_file": "C:\\Users\\86133\\Sandro\\figures\\task1-4\\report_access\\task1_pdo_members.png",
-      "source_sha256": "c135aeeb4b486607bba86584ccca3e86f6fb35ffbc4ab982adda9605b9ca5297",
+      "source_sha256": "49822161f6e095b3320f9ed47aad3b43ae9e49c173ac76cfe4c822443556c4a5",
       "image_size": [
         3146,
-        1222
+        1221
       ],
       "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
       "scope": "1900—2014 年；历史 r1–r5。",
@@ -444,9 +444,9 @@
       "title": "ACCESS-CM2 五成员与观测历史降水合成差",
       "repo_path": "figures/task1-4/report_access/task2_composite_obs_members.png",
       "source_file": "C:\\Users\\86133\\Sandro\\figures\\task1-4\\report_access\\task2_composite_obs_members.png",
-      "source_sha256": "73d4348c12ea1147a6db5c297c74ec4a41e8ab9d3fb68c3d8a358c29bd472042",
+      "source_sha256": "3f84fb6f23e8a96f5363bddcbb7a3382e22e278a7352f38465b4d3f2f0e1d88b",
       "image_size": [
-        2998,
+        2994,
         2026
       ],
       "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
@@ -460,7 +460,7 @@
       "title": "ACCESS-CM2 两情景五成员未来 PDO 空间型",
       "repo_path": "figures/task1-4/report_access/Task4_T4-1_Future_PDO_EOF1_by_member.png",
       "source_file": "C:\\Users\\86133\\Sandro\\figures\\task1-4\\report_access\\Task4_T4-1_Future_PDO_EOF1_by_member.png",
-      "source_sha256": "d9eedbe86b217f98b45a7cdcd3d93d448ada1e7f2d0e3155854d7f1adedee3ec",
+      "source_sha256": "8883d99bd20744c60272f92f483274cbc1ee8832461ccfa4cb7b6de970406ce7",
       "image_size": [
         4423,
         1182
@@ -476,10 +476,10 @@
       "title": "ACCESS-CM2 两情景五成员未来 PDO 时间序列",
       "repo_path": "figures/task1-4/report_access/Task4_T4-2_Future_PC1_by_member.png",
       "source_file": "C:\\Users\\86133\\Sandro\\figures\\task1-4\\report_access\\Task4_T4-2_Future_PC1_by_member.png",
-      "source_sha256": "0c9218dd6fb443d1f168ed38aa2a398d1c013e828e7f1df476a7164cca71996a",
+      "source_sha256": "4db8ad64af9f5037045b0c5e4c79eaa6a9edc6a21727ab033200e8a6193b3bab",
       "image_size": [
-        4778,
-        1382
+        4779,
+        1381
       ],
       "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
       "scope": "2015—2100 年；SSP245、SSP585，r1–r5。",
@@ -492,9 +492,9 @@
       "title": "ACCESS-CM2 两情景五成员未来降水合成差",
       "repo_path": "figures/task1-4/report_access/Task4_T4-6_Composite_Difference_by_member.png",
       "source_file": "C:\\Users\\86133\\Sandro\\figures\\task1-4\\report_access\\Task4_T4-6_Composite_Difference_by_member.png",
-      "source_sha256": "a99e8e1e7386987ca57886fce62abea52814789ffcb78f5e4934fe0318e1967a",
+      "source_sha256": "b5bb6469cb64e2df6bb3b964830dcc6400b091eab3cd81572f67ab5773edc6da",
       "image_size": [
-        4291,
+        4292,
         1702
       ],
       "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
@@ -518,7 +518,7 @@
       ],
       "figure_label": "图 13",
       "location": "正文",
-      "source_sha256": "5b43e04494ba371d4261190bbb643d9cb94e0399f56bcd765e0f4353aca215a5",
+      "source_sha256": "02ba657c4011e6356069dde0da02f658d3d2474b2babe967d6183d11b7cae4c1",
       "image_size": [
         5416,
         2531
@@ -529,7 +529,7 @@
       "title": "观测与 ACCESS-CM2 历史 PDO 功率谱",
       "repo_path": "figures/Task5_Figure1_Historical_PC1_Spectrum.png",
       "source_file": "C:\\Users\\86133\\Sandro\\figures\\Task5_Figure1_Historical_PC1_Spectrum.png",
-      "source_sha256": "ab2c1fdd16d9cbfb49da23a439e4e9e09152863b544df3e5dc030c325bef103a",
+      "source_sha256": "98b316ec95651c7854c2711082c5e0cff19ae3ad8beba6fd0626d1af46e4d8fa",
       "image_size": [
         3179,
         1675
@@ -545,9 +545,9 @@
       "title": "ACCESS-CM2 未来 PDO 功率谱",
       "repo_path": "figures/Task5_Figure2_Future_PC1_Spectrum.png",
       "source_file": "C:\\Users\\86133\\Sandro\\figures\\Task5_Figure2_Future_PC1_Spectrum.png",
-      "source_sha256": "722060f77773c42c732525903c5aa7451a3fb2afef53dabab5ce795689c19d96",
+      "source_sha256": "87d6d35d1931e5af406bce979dcc2f0ca3d768691eff5ea01cb77f78e3ad9adc",
       "image_size": [
-        3180,
+        3179,
         1675
       ],
       "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
@@ -561,7 +561,7 @@
       "title": "等面积阈值副高位相轮廓总览",
       "repo_path": "figures/Task6_Figure3_WPSH_equivalent_threshold.png",
       "source_file": "C:\\Users\\86133\\Sandro\\figures\\Task6_Figure3_WPSH_equivalent_threshold.png",
-      "source_sha256": "dcb0869e2fed7ce1eec0285814ca6c49e96915d3ac02b4a470be647e6d4823fa",
+      "source_sha256": "c25daf8444e3969b225dafcfb03eac0f50a473cf1e17da444666f73e414713d9",
       "image_size": [
         2623,
         1739
@@ -609,10 +609,10 @@
       "title": "PDO 主谱峰周期与峰带方差汇总",
       "repo_path": "figures/Task5_Figure3_Cycle_Energy_Summary.png",
       "source_file": "C:\\Users\\86133\\Sandro\\figures\\Task5_Figure3_Cycle_Energy_Summary.png",
-      "source_sha256": "346dc79ce94ae847a0ebd89aec90c1d895be4eb9e3a41a8144d19e3892cd5c12",
+      "source_sha256": "eff670e4e843a05fe1e25b39eeb9d2bce410eb90b4fb6c56a2f887fe676b39fb",
       "image_size": [
-        2474,
-        1106
+        2471,
+        1107
       ],
       "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
       "scope": "历史 1900—2014 年；未来 2015—2100 年。",
@@ -625,7 +625,7 @@
       "title": "固定 5870 gpm 副高位相轮廓",
       "repo_path": "figures/Task6_Figure1_WPSH_5870_JJA.png",
       "source_file": "C:\\Users\\86133\\Sandro\\figures\\Task6_Figure1_WPSH_5870_JJA.png",
-      "source_sha256": "3b07515916d33d14d488f4a430ab44d6dc3ae3cb8e3c3e0274fe109dbd4a2813",
+      "source_sha256": "8454b6397ab6414dc3ecc4b165a1af5231f995c2c98ddf8ff7bf4e15cf0cf17f",
       "image_size": [
         2623,
         1739
@@ -641,7 +641,7 @@
       "title": "等面积阈值副高逐成员位相轮廓",
       "repo_path": "figures/Task6_Figure2_WPSH_5870_by_member.png",
       "source_file": "C:\\Users\\86133\\Sandro\\figures\\Task6_Figure2_WPSH_5870_by_member.png",
-      "source_sha256": "016e9c4912d0f63a2e57e924922603d34e13f583dd0dc0be0eb0ad3f7c946b0c",
+      "source_sha256": "87f051f3565ef0393dcf3dab6aeb5bc4d66f194468f7f35bc61960c649410d2a",
       "image_size": [
         3123,
         2117
@@ -881,7 +881,7 @@
       "title": "PDO与副高的直接关联",
       "repo_path": "figures/pdo_wpsh_mechanism/M1_PDO_WPSH_direct_association.png",
       "source_file": "C:\\Users\\86133\\Sandro\\figures\\pdo_wpsh_mechanism\\M1_PDO_WPSH_direct_association.png",
-      "source_sha256": "fc6aaef2c39dde8974d97cf4611acf7e13006507d604f935debf9dc94d934465",
+      "source_sha256": "f4113fd77be45bc9478ceacee9ca5960477c6c372a22c81aea7faee1a90d5382",
       "image_size": [
         3096,
         1784
@@ -929,7 +929,7 @@
       "title": "PDO副高降水统计路径检验",
       "repo_path": "figures/pdo_wpsh_mechanism/M4_Mechanism_path_audit.png",
       "source_file": "C:\\Users\\86133\\Sandro\\figures\\pdo_wpsh_mechanism\\M4_Mechanism_path_audit.png",
-      "source_sha256": "b284ab1779aa082c263262ec460fcbbd5a5c1a14d4ee223612fe612b2e8e3d28",
+      "source_sha256": "25c990cbf09bc024e95eca38b650545ba2280d7700808b6b76abba66b1e8aa44",
       "image_size": [
         3335,
         1784
@@ -958,10 +958,10 @@
     },
     {
       "source_index": "M6",
-      "title": "Task7变化的置信区间",
+      "title": "副高变率变化的置信区间",
       "repo_path": "figures/pdo_wpsh_mechanism/M6_Task7_change_uncertainty.png",
       "source_file": "C:\\Users\\86133\\Sandro\\figures\\pdo_wpsh_mechanism\\M6_Task7_change_uncertainty.png",
-      "source_sha256": "5d6eb5e180d61e815392a32a9cb44fc7cbf0bcb0b1febb80242f1f9edcbf8e19",
+      "source_sha256": "379d6b76a95ad6337ed112ee3123b8f938609f1d26236c13919b10053d332c36",
       "image_size": [
         2855,
         1254

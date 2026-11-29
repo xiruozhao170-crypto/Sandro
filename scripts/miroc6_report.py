@@ -323,7 +323,7 @@ def historical_map_title(ax, label, data, ocean):
     ax.set_title(f"{label} | {detail}", fontsize=11, color="black", fontweight="normal")
 
 
-def plot_historical(hist, obs):
+def plot_historical(hist, obs, selected_only=False):
     for key, index, ocean in [("eof1", 13, True), ("composite", 15, False)]:
         fig, axes = plt.subplots(4, 3, figsize=(16, 14 if ocean else 17),
                                  subplot_kw={"projection": ccrs.PlateCarree(central_longitude=180) if ocean else CRS})
@@ -338,19 +338,21 @@ def plot_historical(hist, obs):
         flat[10].set_title("Spread: variance of r1-r10", fontsize=11)
         field(flat[11], obs, key, levels, ocean)
         historical_map_title(flat[11], "Observation", obs, ocean)
-        fig.suptitle("Task 3 | Historical PDO EOF1 patterns, observation and member variance\n1900-2014" if ocean else "Task 3 | Historical JJA rainfall composites, observation and member variance\n1900-2014 | Land only", fontsize=16, y=.97)
+        fig.suptitle("Historical PDO EOF1 patterns, observation and member variance\nMIROC6 and ERSSTv4 | 1900-2014" if ocean else "Historical JJA rainfall composites, observation and member variance\nMIROC6 and ERSSTv4/GPCC | 1900-2014 | Land only", fontsize=16, y=.97)
         fig.subplots_adjust(left=.045, right=.97, top=.91, bottom=.16, wspace=.15, hspace=.3)
         colorbar(fig, cf, [.16,.095,.68,.018], "SST regression/covariance pattern (degC per normalized PC1)" if ocean else "JJA rainfall: PDO+ minus PDO- (mm/day)", np.linspace(levels[0],levels[-1],5))
         colorbar(fig, sp, [.16,.035,.68,.018], "Member variance of SST pattern (degC squared)" if ocean else "Member variance of rainfall composite ((mm/day) squared)", np.linspace(0,spread_levels[-1],5), True)
         save_figure(fig, index)
     plot_historical_pc(hist, obs)
+    if selected_only:
+        return
     fig, axes = plt.subplots(1, 2, figsize=(12, 7), subplot_kw={"projection":CRS})
     arrays = [variance(hist,key) for key in ["pos_mean","neg_mean"]]
     levels = positive_levels(np.stack(arrays))
     for ax,key,arr,title in zip(axes,["pos_mean","neg_mean"],arrays,["PDO positive phase","PDO negative phase"]):
         cf = field(ax,dict(hist[0],**{key:arr}),key,levels,cmap="YlOrRd")
         ax.set_title(title, fontsize=12)
-    fig.suptitle("Task 3 | Inter-member variance of JJA rainfall anomalies\nMIROC6 r1-r10 | 1900-2014 | Land only", fontsize=14)
+    fig.suptitle("Inter-member variance of JJA rainfall anomalies\nMIROC6 r1-r10 | 1900-2014 | Land only", fontsize=14)
     fig.subplots_adjust(left=.06,right=.97,top=.85,bottom=.18,wspace=.18)
     colorbar(fig,cf,[.2,.08,.6,.025],"Sample variance ((mm/day) squared)",scientific=True)
     save_figure(fig,16)
@@ -364,7 +366,7 @@ def plot_historical_pc(hist, obs):
         pc_axis(ax, d, f"r{i+1}", 1900, 2014, xlabel=i>=8)
     ax = fig.add_subplot(gs[5, :])
     pc_axis(ax, obs, "Observation", 1900, 2014, xlabel=True)
-    fig.suptitle("Task 3 | Historical monthly PDO PC1 and 9-year running mean\nMIROC6 r1-r10 and ERSSTv4 observation | 1900-2014", fontsize=16, y=.98)
+    fig.suptitle("Historical monthly PDO PC1 and 9-year running mean\nMIROC6 r1-r10 and ERSSTv4 observation | 1900-2014", fontsize=16, y=.98)
     save_figure(fig, 14)
 
 
@@ -382,9 +384,11 @@ def pc_axis(ax, data, title, start, end, xlabel=False):
     ax.legend(loc="upper right",fontsize=7,frameon=False)
 
 
-def plot_future():
+def plot_future(selected_only=False):
     cases = {(s,m):load_case(f"{s}_{m}") for s in SCENARIOS for m in MEMBERS}
     for index,key,title in [(17,"eof1","PDO EOF1 patterns"),(19,"pos_mean","PDO positive-phase JJA rainfall anomalies"),(20,"neg_mean","PDO negative-phase JJA rainfall anomalies"),(22,"composite","JJA rainfall composites: PDO+ minus PDO-")]:
+        if selected_only and index not in [17,22]:
+            continue
         ocean = key == "eof1"
         fig, axes = plt.subplots(4,3,figsize=(16,14 if ocean else 17),subplot_kw={"projection":ccrs.PlateCarree(central_longitude=180) if ocean else CRS})
         levels = EOF_LEVELS if ocean else RAIN_LEVELS
@@ -393,7 +397,7 @@ def plot_future():
                 d=cases[s,m]
                 cf=field(axes[row,col],d,key,levels,ocean)
                 axes[row,col].set_title(f"{s.upper()} | {m}" + (f" | {float(d['var_frac'])*100:.1f}%" if ocean else ""),fontsize=11)
-        fig.suptitle(f"Task 4 | Future {title}\nMIROC6 r1, r5, r9 | 2015-2100"+("" if ocean else " | Land only"),fontsize=16,y=.97)
+        fig.suptitle(f"Future {title}\nMIROC6 r1, r5, r9 | 2015-2100"+("" if ocean else " | Land only"),fontsize=16,y=.97)
         fig.subplots_adjust(left=.045,right=.97,top=.91,bottom=.10,wspace=.15,hspace=.28)
         colorbar(fig,cf,[.16,.045,.68,.02],"SST regression/covariance pattern (degC per normalized PC1)" if ocean else "JJA rainfall anomaly / composite (mm/day)",np.linspace(levels[0],levels[-1],5))
         save_figure(fig,index)
@@ -405,7 +409,7 @@ def plot_future_pc(cases):
     for row,s in enumerate(SCENARIOS):
         for col,m in enumerate(MEMBERS):
             pc_axis(axes[row,col],cases[s,m],f"{s.upper()} | {m}",2015,2100,row==3)
-    fig.suptitle("Task 4 | Future monthly PDO PC1 and 9-year running mean\nMIROC6 r1, r5, r9 | 2015-2100",fontsize=16)
+    fig.suptitle("Future monthly PDO PC1 and 9-year running mean\nMIROC6 r1, r5, r9 | 2015-2100",fontsize=16)
     fig.tight_layout(rect=[0,0,1,.94],h_pad=2)
     save_figure(fig,18)
 
@@ -434,7 +438,7 @@ def rain_triptych(rows,index):
             axes[i,j].set_title(f"{label}\n{title}",fontsize=10)
             cb=fig.colorbar(cf,ax=axes[i,j],orientation="horizontal",shrink=.9,pad=.08)
             cb.set_label("mm/day",fontsize=9)
-    fig.suptitle("Task 2 | JJA rainfall anomalies and PDO phase composites\n1900-2014 | Land only | White dots: Welch p < 0.1",fontsize=14)
+    fig.suptitle("JJA rainfall anomalies and PDO phase composites\n1900-2014 | Land only | White dots: Welch p < 0.1",fontsize=14)
     fig.subplots_adjust(left=.05,right=.97,top=.85 if len(rows)==1 else .91,bottom=.06,wspace=.25,hspace=.35)
     save_figure(fig,index)
 

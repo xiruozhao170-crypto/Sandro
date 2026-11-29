@@ -10,7 +10,9 @@
     "ACCESS_CM2": 7
   },
   "all_task1_4_selected_figures_in_main_report": true,
-  "local_links_checked": 125,
+  "reader_facing_workflow_labels_removed": true,
+  "conclusions_answer_four_research_questions": true,
+  "local_links_checked": 128,
   "all_figure_hashes_match": true,
   "inclusion_exclusion_rules_pass": true,
   "scope": "Artifact integrity; scientific evidence reviewed separately."

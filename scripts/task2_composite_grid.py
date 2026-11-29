@@ -49,7 +49,7 @@ def main():
                      fontsize=11)
     fig.colorbar(cf, ax=axes.ravel().tolist(), label="mm/day",
                  orientation="horizontal", fraction=0.05, pad=0.03, aspect=45)
-    fig.suptitle("Task 2: East China JJA Rainfall Composite (Pos $-$ Neg), "
+    fig.suptitle("East China JJA Rainfall Composite (Pos $-$ Neg), "
                  "obs + ACCESS-CM2 r1–r5\n1900–2014  |  9-yr running "
                  "mean phases  |  white dots: p<0.1", fontsize=13)
     fig.savefig(FIG / "task2_composite_obs_members.png", dpi=200,

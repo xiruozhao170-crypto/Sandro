@@ -1,4 +1,4 @@
-"""Task 6: WPSH position (5870-gpm contour of JJA 500-hPa height) by PDO phase.
+"""WPSH position (5870-gpm contour of JJA 500-hPa height) by PDO phase.
 
 Reproduces the design of Dong (2016, Atmos. Sci. Lett. 17:115-120,
 doi:10.1002/asl.634) Figure 4 with this project's data: the JJA-mean
@@ -160,40 +160,7 @@ def missing_members(comps, exp, thresh=THRESH):
     return out
 
 
-def main():
-    # ---- gather data -----------------------------------------------------
-    comps = {}  # key -> composites dict
-
-    def box_mean(field):
-        sub = field.sel(lat=slice(10, 40), lon=slice(110, 180))
-        w = np.cos(np.deg2rad(sub.lat))
-        return float(sub.weighted(w).mean())
-
-    obs_pos, obs_neg = phase_years(RES / "task2_obs.nc")
-    obs_yearly = jja_by_year([PROC / "zg500_ncep_194801-latest.nc"], 1948, 2014)
-    comps["obs"] = composites(obs_yearly, obs_pos, obs_neg)
-    obs_box = box_mean(obs_yearly.mean("year"))
-
-    bias = {}  # member -> zg500 climatological bias vs NCEP [gpm], 1948-2014
-    for m in MEMBERS:
-        pos, neg = phase_years(RES / f"task2_{m}.nc")
-        files = sorted(PROC.glob(f"zg500_historical_{m}i1p1f1_*.nc"))
-        hist_yearly = jja_by_year(files, 1900, 2014)
-        comps[("historical", m)] = composites(hist_yearly, pos, neg)
-        bias[m] = round(box_mean(
-            hist_yearly.sel(year=slice(1948, 2014)).mean("year")) - obs_box, 1)
-        for scen in SCENARIOS:
-            pos, neg = phase_years(RES / f"task4_{scen}_{m}.nc")
-            files = sorted(PROC.glob(f"zg500_{scen}_{m}i1p1f1_*.nc"))
-            comps[(scen, m)] = composites(
-                jja_by_year(files, 2015, 2100), pos, neg)
-
-    # 5870-equivalent threshold per model dataset (equal enclosed area in
-    # AREA_BOX between the dataset's own climatology and NCEP >=5870)
-    f_obs = area_frac(comps["obs"]["clim"], THRESH)
-    teq = {key: round(eq_thresh(c["clim"], f_obs), 1)
-           for key, c in comps.items() if key != "obs"}
-
+def plot_results(comps, f_obs, teq):
     # ---- Figure 1: 2x2 overview ------------------------------------------
     proj = ccrs.PlateCarree(central_longitude=150)
     fig, axes = plt.subplots(2, 2, figsize=(13, 8.6), constrained_layout=True,
@@ -219,7 +186,7 @@ def main():
             elif key in SCENARIOS:
                 ax.text(0.02, 0.04, "warming lifts the whole field above "
                         "5870 gpm south of the line —\nthe raw 5870 isoline "
-                        "no longer bounds the WPSH (see Fig. 3)",
+                        "no longer bounds the WPSH; compare equivalent-area contours",
                         transform=ax.transAxes, fontsize=8, color="0.35")
         ax.set_title(title, fontsize=10)
     handles = [Line2D([], [], color=C_POS, lw=2, label="PDO positive"),
@@ -230,10 +197,10 @@ def main():
                        label=f"member {m}") for m in MEMBERS]
     fig.legend(handles=handles, loc="lower center", ncol=6, fontsize=9,
                frameon=False)
-    fig.suptitle("Task 6: WPSH position by PDO phase — 5870-gpm contour "
+    fig.suptitle("WPSH position by PDO phase — 5870-gpm contour "
                  "of JJA-mean 500-hPa geopotential height\n"
                  "(after Dong 2016 ASL Fig. 4; phase years identical to the "
-                 "Task 2 / Task 4 rainfall composites)", fontsize=12)
+                 "historical / future rainfall composites)", fontsize=12)
     fig.savefig(FIG / "Task6_Figure1_WPSH_5870_JJA.png", dpi=200,
                 bbox_inches="tight")
     plt.close(fig)
@@ -259,7 +226,7 @@ def main():
                       label="all-year JJA climatology")]
     fig.legend(handles=handles, loc="lower center", ncol=3, fontsize=10,
                frameon=False)
-    fig.suptitle("Task 6: WPSH contour (JJA zg500) by member, ACCESS-CM2, "
+    fig.suptitle("WPSH contour (JJA zg500) by member, ACCESS-CM2, "
                  "drawn at each dataset's 5870-equivalent threshold $T_m$\n"
                  "($T_m$: same enclosed area over 10–40°N/110–180°E in the "
                  "dataset's own climatology as the observed 5870-gpm area); "
@@ -295,15 +262,50 @@ def main():
                        label=f"member {m}") for m in MEMBERS]
     fig.legend(handles=handles, loc="lower center", ncol=6, fontsize=9,
                frameon=False)
-    fig.suptitle("Task 6 (equivalent threshold): model contours at $T_m$, "
-                 "the isoline enclosing the same 10–40°N/110–180°E area in "
-                 "each dataset's own JJA climatology\nas the 5870-gpm line "
-                 "does in NCEP 1948–2014 — corrects the model's "
-                 "latitude-dependent low bias and the mean height rise "
-                 "under warming", fontsize=11)
+    fig.suptitle("Equivalent-area WPSH contours by PDO phase | ACCESS-CM2 and NCEP\n"
+                 "Model thresholds match the observed climatological area fraction "
+                 "over 10–40°N, 110–180°E", fontsize=12)
     fig.savefig(FIG / "Task6_Figure3_WPSH_equivalent_threshold.png", dpi=200,
                 bbox_inches="tight")
     plt.close(fig)
+
+
+def main():
+    # ---- gather data -----------------------------------------------------
+    comps = {}  # key -> composites dict
+
+    def box_mean(field):
+        sub = field.sel(lat=slice(10, 40), lon=slice(110, 180))
+        w = np.cos(np.deg2rad(sub.lat))
+        return float(sub.weighted(w).mean())
+
+    obs_pos, obs_neg = phase_years(RES / "task2_obs.nc")
+    obs_yearly = jja_by_year([PROC / "zg500_ncep_194801-latest.nc"], 1948, 2014)
+    comps["obs"] = composites(obs_yearly, obs_pos, obs_neg)
+    obs_box = box_mean(obs_yearly.mean("year"))
+
+    bias = {}  # member -> zg500 climatological bias vs NCEP [gpm], 1948-2014
+    for m in MEMBERS:
+        pos, neg = phase_years(RES / f"task2_{m}.nc")
+        files = sorted(PROC.glob(f"zg500_historical_{m}i1p1f1_*.nc"))
+        hist_yearly = jja_by_year(files, 1900, 2014)
+        comps[("historical", m)] = composites(hist_yearly, pos, neg)
+        bias[m] = round(box_mean(
+            hist_yearly.sel(year=slice(1948, 2014)).mean("year")) - obs_box, 1)
+        for scen in SCENARIOS:
+            pos, neg = phase_years(RES / f"task4_{scen}_{m}.nc")
+            files = sorted(PROC.glob(f"zg500_{scen}_{m}i1p1f1_*.nc"))
+            comps[(scen, m)] = composites(
+                jja_by_year(files, 2015, 2100), pos, neg)
+
+    # 5870-equivalent threshold per model dataset (equal enclosed area in
+    # AREA_BOX between the dataset's own climatology and NCEP >=5870)
+    f_obs = area_frac(comps["obs"]["clim"], THRESH)
+    teq = {key: round(eq_thresh(c["clim"], f_obs), 1)
+           for key, c in comps.items() if key != "obs"}
+
+    plot_results(comps, f_obs, teq)
+    rows = ["historical"] + SCENARIOS
 
     # ---- summary ----------------------------------------------------------
     def entry(c, thresh=THRESH):
