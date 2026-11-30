@@ -24,9 +24,9 @@ We address four questions. First, can MIROC6 and ACCESS-CM2 reproduce the PDO SS
 
 ### 2.1 Observational references and reanalyses
 
-We use monthly ERSSTv4 SST and the GPCC Full Data Monthly v2018 precipitation product at 0.5° resolution for the historical comparison, 1900–2014. ERSSTv4 is a reconstructed SST product and GPCC is a land-only gridded product based on rain gauges. Accordingly, “observations” refers to these gridded reference datasets, rather than direct continuous measurements at every grid cell. Dataset descriptions are provided by Huang et al. (2015) and Schneider et al. (2018).
+We use monthly ERSSTv4 SST and the GPCC Full Data Monthly v2018 precipitation product at 0.5° resolution for the historical comparison, 1900–2014. ERSSTv4 is a reconstructed SST product and GPCC is a land-only gridded product based on rain gauges.
 
-The WPSH-position analysis uses monthly 500 hPa geopotential height from NCEP/NCAR Reanalysis 1 for 1948–2014. Its overlap with the PDO classification includes 27 positive-phase and 36 negative-phase summers. The WPSH-variability analysis uses global monthly 850 hPa winds from ERA5 at 0.25° and NCEP/NCAR at 2.5°, covering 42 summers in 1979–2020. These reanalyses are described by Hersbach et al. (2020) and Kalnay et al. (1996).
+The WPSH-position analysis uses monthly 500 hPa geopotential height from NCEP/NCAR Reanalysis 1 for 1948–2014. Its overlap with the PDO classification includes 27 positive-phase and 36 negative-phase summers. The WPSH-variability analysis uses global monthly 850 hPa winds from ERA5 at 0.25° and NCEP/NCAR at 2.5°, covering 42 summers in 1979–2020.
 
 ### 2.2 Models, members and scenarios
 
@@ -52,11 +52,11 @@ MIROC6 future analysis covers SSP126, SSP245, SSP370 and SSP585, whereas ACCESS-
 
 Monthly SST is selected over 20°–60°N, 110°–250°E. We remove the grid-cell linear trend and monthly climatology, then perform EOF analysis with √cosφ latitude weighting. PC1 is scaled to unit variance and EOF1 defines the PDO in this study. Its sign is aligned so that the core region, 35°–45°N, 160°–200°E, is cold in the positive PDO phase. The plotted SST pattern is the regression/covariance pattern against standardised PC1, expressed in SST units rather than as a dimensionless eigenvector. EOFs are calculated with the eofs package described by Dawson (2016).
 
-MIROC6 uses previously interpolated regular-grid data. Native-grid ACCESS tos is interpolated to a 2° regular grid using spherical nearest-neighbour distance weighting, and rainfall is interpolated to the GPCC 0.5° grid. Detrending, climatology calculation and EOF analysis are performed separately for the historical period and each future scenario. We do not additionally subtract global mean SST. Future and historical EOF1 are not guaranteed to represent exactly the same physical mode; substantial pattern changes require separate consideration when interpreting index comparisons.
+MIROC6 uses previously interpolated regular-grid data. Native-grid ACCESS tos is interpolated to a 2° regular grid using spherical nearest-neighbour distance weighting, and rainfall is interpolated to the GPCC 0.5° grid. Detrending, climatology calculation and EOF analysis are performed separately for the historical period and each future scenario.
 
 ### 3.2 Phase classification and rainfall composites
 
-We apply a centred 108-month running mean to standardised monthly PC1. The sign of its June–August (JJA) mean defines each summer as positive or negative PDO. There are 107 classifiable historical summers (1904–2010) and 78 future summers (2019–2096), with endpoints determined by the running window and missing-value treatment. Classification uses a zero threshold, rather than the ±1 standard deviation event criterion considered in the original proposal. Unsmoothed monthly PC1 is retained for spectral analysis.
+We apply a centred 108-month running mean to standardised monthly PC1. The sign of its June–August (JJA) mean defines each summer as positive or negative PDO. Unsmoothed monthly PC1 is retained for spectral analysis.
 
 Observed monthly precipitation totals are divided by the number of days in the month to obtain mm/day; model pr is converted from kg m⁻² s⁻¹ to the same unit. The three summer months are averaged with equal weights, and each analysis period's summer climatology is removed. The result is a summer mean rainfall-rate anomaly, rather than accumulated summer rainfall. We define
 
@@ -64,9 +64,9 @@ $$
 D(x)=\overline{P'(x)\mid PDO+}-\overline{P'(x)\mid PDO-}.
 $$
 
-A positive D means wetter conditions in the positive PDO phase relative to the negative phase; it does not mean an increase in future mean rainfall. Rainfall anomalies are not linearly detrended, so differences in the timing of positive and negative phases within the future period may include a contribution from the forced rainfall trend. ACCESS rainfall uses the GPCC land mask. MIROC6 rainfall figures also use the GPCC valid-coverage mask, with ocean shading hidden along the Natural Earth 1:50 million coastline.
+A positive D means wetter conditions in the positive PDO phase relative to the negative phase; it does not mean an increase in future mean rainfall. ACCESS rainfall uses the GPCC land mask. MIROC6 rainfall figures also use the GPCC valid-coverage mask, with ocean shading hidden along the Natural Earth 1:50 million coastline.
 
-White dots in rainfall composites indicate grid-cell p<0.1 as a local comparison. They do not establish significance across an entire region because full spatial and temporal dependence has not been accounted for.
+White dots in rainfall composites indicate grid-cell p<0.1 as a local comparison.
 
 ### 3.3 Member differences and future changes
 
@@ -84,15 +84,13 @@ where s denotes scenario and m denotes member. ACCESS-CM2 changes are calculated
 
 Following the spectral-analysis approach of Veiga et al. (2020), we calculate power spectra of standardised monthly PC1 without the nine-year running mean, using five-point Daniell smoothing. An AR(1) red-noise background is used following Gilman et al. (1963). We search for dominant peaks between two years and one-third of the record length and report the peak period and the variance fraction in its neighbouring band.
 
-“Cycle energy” in the figures means peak-band variance or its fraction, rather than physical energy. Because each series is standardised and the selected bands differ, these quantities describe temporal structure and are not used to infer absolute PDO amplitude.
-
 ### 3.5 WPSH contours at 500 hPa
 
-JJA 500 hPa geopotential height is composited for the same PDO-phase years used in the rainfall analysis. Following the contour diagnostic of Dong (2016), we first examine the fixed 5870 gpm contour. Our analysis retains all ENSO states, unlike that study's non-ENSO-year selection. CMIP6 zg is already a height in metres and is not divided again by gravitational acceleration.
+JJA 500 hPa geopotential height is composited for the same PDO-phase years used in the rainfall analysis. Following the contour diagnostic of Dong (2016), we first examine the fixed 5870 gpm contour. Our analysis retains all ENSO states, unlike that study's non-ENSO-year selection.
 
-To compare fields with different mean states, we use an equivalent-area threshold. In the NCEP 1948–2014 climatology, the cosine-latitude-weighted fraction of 10°–40°N, 110°–180°E above 5870 gpm is 0.31766. For each member and experiment, a threshold Tm is selected from its own climatology to match this fraction. Positive and negative phases within each dataset share Tm. This procedure matches climatological area; it does not add a uniform height correction to the model.
+To compare fields with different mean states, we use an equivalent-area threshold. In the NCEP 1948–2014 climatology, the cosine-latitude-weighted fraction of 10°–40°N, 110°–180°E above 5870 gpm is 0.31766. For each member and experiment, a threshold Tm is selected from its own climatology to match this fraction. Positive and negative phases within each dataset share Tm. This procedure matches climatological area.
 
-The western boundary is the westernmost grid-cell longitude meeting the threshold within 10°–40°N, 100°–180°E; it is missing if no cell qualifies. This is a discrete grid-cell diagnostic, without identifying the connected main WPSH body or interpolating an exact western ridge point. Area matching helps compare relative shape, but it fixes the climatological enclosed area by definition and therefore cannot demonstrate an increase in mean WPSH area.
+The western boundary is the westernmost grid-cell longitude meeting the threshold within 10°–40°N, 100°–180°E; it is missing if no cell qualifies. This is a discrete grid-cell diagnostic. Area matching helps compare relative shape, but it fixes the climatological enclosed area by definition and therefore cannot demonstrate an increase in mean WPSH area.
 
 ### 3.6 A streamfunction-based WPSH index at 850 hPa
 
@@ -118,41 +116,41 @@ Historical EOF1 explains 24.6%–29.0% of the variance across the ten members, c
 
 ![Figure 1 MIROC6 historical PDO patterns](figure01)
 
-**Figure 1. Historical PDO SST patterns in ten MIROC6 members and observations, with ensemble variance.** Period: 1900–2014; r1–r10 and ERSSTv4. Shading shows the SST regression/covariance pattern against standardised PC1 (°C), with a common scale for members and observations. Spread is the sample variance of the ten model members (ddof=1; °C²), shown on a separate scale; observations are excluded from this calculation. Panel titles give EOF1 explained variance.
+**Figure 1. Historical PDO SST patterns in ten MIROC6 members and observations, with ensemble variance.** Period: 1900–2014; r1–r10 and ERSSTv4. Shading shows the SST regression/covariance pattern against standardised PC1 (°C). Spread is the sample variance of the ten model members (ddof=1; °C²); observations are excluded from this calculation. Panel titles give EOF1 explained variance.
 
-Figure 2 shows monthly PC1 and its nine-year running mean. Phase duration and transition years vary across members, so the same classification rule selects different rainfall samples. Freely evolving historical simulations need not reproduce observed PDO peaks in the same years; year-by-year synchronisation is not a measure of prediction skill here. Because each series is separately standardised, plotted PC1 amplitudes do not measure absolute SST anomaly strength across datasets.
+Figure 2 shows monthly PC1 and its nine-year running mean. Phase duration and transition years vary across members, so the same classification rule selects different rainfall samples.
 
 ![Figure 2 MIROC6 historical PDO time series](figure02)
 
-**Figure 2. Historical PDO time series in ten MIROC6 members and observations.** Period: 1900–2014. The first ten panels show r1–r10 and the bottom-left panel shows ERSSTv4. Red and blue shading denotes positive and negative standardised monthly PC1; black lines show the centred 108-month running mean. The observational and member panels have the same dimensions, title format, axis limits, units and legends.
+**Figure 2. Historical PDO time series in ten MIROC6 members and observations.** Period: 1900–2014. The first ten panels show r1–r10 and the bottom-left panel shows ERSSTv4. Red and blue shading denotes positive and negative standardised monthly PC1; black lines show the centred 108-month running mean.
 
 Rainfall composites differ more strongly across members than the visual differences in SST patterns, and the same region can have anomalies of opposite signs (Figure 3). The observational rainfall pattern has regional contrasts and cannot be reduced to uniform wetting across southern China. The spread panel shows sensitivity to member selection, while the observational panel provides a reference for the geographical pattern.
 
 ![Figure 3 MIROC6 historical rainfall composites](figure03)
 
-**Figure 3. Historical rainfall composite differences in ten MIROC6 members and observations, with ensemble variance.** Period: 1900–2014; r1–r10 and the ERSSTv4-phase/GPCC reference. Shading is positive-minus-negative PDO-phase JJA rainfall anomaly (mm/day). Spread is the ten-member sample variance in (mm/day)², excluding observations. Only valid GPCC land areas are shown; ocean shading is hidden using the Natural Earth 1:50 million coastline.
+**Figure 3. Historical rainfall composite differences in ten MIROC6 members and observations, with ensemble variance.** Period: 1900–2014; r1–r10 and the ERSSTv4-phase/GPCC reference. Shading is positive-minus-negative PDO-phase JJA rainfall anomaly (mm/day). Spread is the ten-member sample variance in (mm/day)², excluding observations.
 
 For example, r1 has 44/63 positive/negative summers, r5 has 68/39 and r10 has 62/45. These sample differences and member-specific backgrounds jointly influence the composites, reinforcing the need for an ensemble comparison.
 
 ### 4.3 Three members under four future scenarios
 
-Historical rainfall comparisons with observations led to the selection of r1, r5 and r9, with attention to the dry–wet–dry configuration and relative anomaly locations. SST and rainfall were then recalculated under SSP126, SSP245, SSP370 and SSP585. These members track future changes in the selected historical patterns but do not represent the full ten-member future distribution. EOF1 explains approximately 21.2%–32.0% of variance in Figure 4. Since EOFs are calculated separately, scenario comparisons must distinguish changes in spatial mode from changes in the strength of a common mode.
+Historical rainfall comparisons with observations led to the selection of r1, r5 and r9, with attention to the dry–wet–dry configuration and relative anomaly locations. SST and rainfall were then recalculated under SSP126, SSP245, SSP370 and SSP585. These members track future changes in the selected historical patterns. EOF1 explains approximately 21.2%–32.0% of variance in Figure 4.
 
 ![Figure 4 MIROC6 future PDO patterns](figure04)
 
 **Figure 4. Future PDO SST patterns in three MIROC6 members under four scenarios.** Period: 2015–2100. Rows show SSP126, SSP245, SSP370 and SSP585; columns show r1, r5 and r9. Shading is the SST regression/covariance pattern against each combination's standardised PC1 (°C). Titles give EOF1 explained variance.
 
-The PC1 series in Figure 5 correspond to Figure 4, and their black running-mean curves determine PDO-phase years. Differences in phase evolution should be considered alongside the rainfall patterns in Figure 6. Separately standardised PC1 series cannot alone establish a future increase in absolute PDO amplitude.
+The PC1 series in Figure 5 correspond to Figure 4, and their black running-mean curves determine PDO-phase years.
 
 ![Figure 5 MIROC6 future PDO time series](figure05)
 
 **Figure 5. Future PDO time series in three MIROC6 members under four scenarios.** Period: 2015–2100; panel arrangement follows Figure 4. Red and blue shading shows standardised monthly PC1; black lines show the centred 108-month running mean. Years affected by the running-mean boundaries are excluded from phase classification.
 
-Figure 6 shows each combination's positive-minus-negative rainfall composite, based on its own phase years and 2015–2100 rainfall climatology. It compares future dry and wet patterns; it is not a future-minus-historical difference.
+Figure 6 shows each combination's positive-minus-negative rainfall composite, based on its own phase years and 2015–2100 rainfall climatology. It compares future dry and wet patterns.
 
 ![Figure 6 MIROC6 future rainfall composites](figure06)
 
-**Figure 6. Positive-minus-negative PDO-phase rainfall composites in three MIROC6 members under four scenarios.** Period: 2015–2100; arrangement follows Figure 4; units are mm/day. Only land is shown, using GPCC valid coverage and the Natural Earth 1:50 million coastline. D>0 means wetter conditions in the positive than in the negative PDO phase, not an increase in future mean rainfall relative to the historical period.
+**Figure 6. Positive-minus-negative PDO-phase rainfall composites in three MIROC6 members under four scenarios.** Period: 2015–2100; arrangement follows Figure 4; units are mm/day. D>0 means wetter conditions in the positive than in the negative PDO phase.
 
 ### 4.4 Findings and transition to ACCESS-CM2
 
@@ -164,13 +162,13 @@ The ACCESS-CM2 analysis follows the same North Pacific EOF1, nine-year-smoothed 
 
 ### 5.1 PDO patterns, time evolution and rainfall
 
-Historical PDO-pattern similarity to observations varies considerably across ACCESS members. Area-weighted spatial correlations are 0.760–0.844 for r1, r2, r3 and r5, but only 0.205 for r4 (Figure 7). The r4 leading mode is more localised near the Kuroshio Extension, suggesting that a fixed EOF1 rule may select dominant variability that differs from the typical PDO in some members. We retain the predefined EOF1 rule rather than switching modes after inspecting observational correlations.
+Historical PDO-pattern similarity to observations varies considerably across ACCESS members. Area-weighted spatial correlations are 0.760–0.844 for r1, r2, r3 and r5, but only 0.205 for r4 (Figure 7). The r4 leading mode is more localised near the Kuroshio Extension.
 
 ![Figure 7 ACCESS historical PDO patterns](figure07)
 
 **Figure 7. Historical PDO SST patterns in five ACCESS-CM2 members and observations.** Period: 1900–2014; r1–r5 and ERSSTv4. Panels show SST regression patterns, EOF1 explained variance and spatial correlations with observations, using the five-member SST dataset and the EOF1/linear-detrending procedure.
 
-Figure 8 shows the corresponding PDO time series and the nine-year-smoothed signal used for rainfall classification. Phase years differ among members; their timing need not match observations and is not a direct measure of SST-pattern skill.
+Figure 8 shows the corresponding PDO time series and the nine-year-smoothed signal used for rainfall classification.
 
 ![Figure 8 ACCESS historical PDO time series](figure08)
 
@@ -188,19 +186,19 @@ Observed EOF1 explains 20.5% of the variance, with 53/54 positive/negative summe
 
 ![Figure 9 ACCESS historical rainfall composites](figure09)
 
-**Figure 9. Historical rainfall composite differences in five ACCESS-CM2 members and observations.** Period: 1900–2014; r1–r5 and the ERSSTv4/GPCC reference. Shading shows positive-minus-negative PDO-phase JJA rainfall anomalies (mm/day), over land only. Where present, white dots indicate grid-cell Welch p<0.1, without adjustment for autocorrelation or multiple comparisons.
+**Figure 9. Historical rainfall composite differences in five ACCESS-CM2 members and observations.** Period: 1900–2014; r1–r5 and the ERSSTv4/GPCC reference. Shading shows positive-minus-negative PDO-phase JJA rainfall anomalies (mm/day). White dots indicate grid-cell Welch p<0.1.
 
 Visual comparison of the dry and wet patterns in Figure 9 led to the selection of r1, r2 and r5 for WPSH and moisture diagnostics, using the dry–wet–dry configuration as a regional reference. Wet centres remain displaced in some members, including southward shifts, and the domain-wide correlations do not identify this subset as statistically optimal. We retain all five members for the future SST and rainfall comparison before focusing on circulation in the three selected members.
 
 ### 5.2 Future mode comparability and rainfall changes
 
-Future EOF1 changes substantially in some members. In SSP585, r3 and r4 have unweighted pattern correlations with observations of −0.402 and −0.303, respectively (Figure 10). The core-region sign convention is fixed, so these changes are not simply the arbitrary sign of an EOF. However, they cannot directly be called a PDO reversal: it is first necessary to establish whether future EOF1 still represents historical PDO variability or whether another mode has become dominant.
+Future EOF1 changes substantially in some members. In SSP585, r3 and r4 have unweighted pattern correlations with observations of −0.402 and −0.303, respectively (Figure 10).
 
 ![Figure 10 ACCESS future PDO patterns](figure10)
 
-**Figure 10. Future PDO SST patterns in five ACCESS-CM2 members under two scenarios.** Period: 2015–2100; SSP245 and SSP585, r1–r5. Each scenario is separately detrended and has its own climatology and EOF1. Pattern correlations are unweighted Pearson correlations over common valid cells, unlike the area-weighted historical metric.
+**Figure 10. Future PDO SST patterns in five ACCESS-CM2 members under two scenarios.** Period: 2015–2100; SSP245 and SSP585, r1–r5. Each scenario is separately detrended and has its own climatology and EOF1. Pattern correlations are unweighted Pearson correlations over common valid cells.
 
-Figure 11 shows the associated temporal evolution and low-frequency phases. The future classification window contains 78 summers in 2019–2096, with phase counts varying by member and scenario. Standardised PC1 and its running mean describe phase and time scale, rather than directly establishing changes in physical amplitude.
+Figure 11 shows the associated temporal evolution and low-frequency phases. The future classification window contains 78 summers in 2019–2096, with phase counts varying by member and scenario.
 
 ![Figure 11 ACCESS future PDO time series](figure11)
 
@@ -219,17 +217,17 @@ Figure 11 shows the associated temporal evolution and low-frequency phases. The 
 |SSP585|r4|18.96|−0.303|45/33|−0.124|
 |SSP585|r5|19.33|0.453|30/48|0.191|
 
-The final column compares future and historical rainfall composites for the same member over common valid land cells. Correlations range from −0.126 to 0.234 for SSP245 and from −0.346 to 0.333 for SSP585, indicating that historical rainfall configurations cannot be directly extrapolated into the future.
+The final column compares future and historical rainfall composites for the same member. Correlations range from −0.126 to 0.234 for SSP245 and from −0.346 to 0.333 for SSP585, indicating that historical rainfall configurations cannot be directly extrapolated into the future.
 
 ![Figure 12 ACCESS future rainfall composites](figure12)
 
-**Figure 12. Future rainfall composite differences in five ACCESS-CM2 members under two scenarios.** Period: 2015–2100; SSP245 and SSP585, r1–r5. Shading is positive-minus-negative PDO-phase JJA rainfall anomaly (mm/day), over land only. Where present, white dots indicate grid-cell p<0.1 without adjustment for autocorrelation or multiple comparisons.
+**Figure 12. Future rainfall composite differences in five ACCESS-CM2 members under two scenarios.** Period: 2015–2100; SSP245 and SSP585, r1–r5. Shading is positive-minus-negative PDO-phase JJA rainfall anomaly (mm/day).
 
 Figure 12 has no common anomaly configuration across all members. After subtracting each member's historical composite in Figure 13, changes still vary by region and member. These results do not support a uniform strengthening or weakening of PDO-related rainfall under global warming.
 
 ![Figure 13 ACCESS future minus historical rainfall composites](figure13)
 
-**Figure 13. Future-minus-historical changes in ACCESS-CM2 rainfall composite differences.** The upper and lower rows show SSP245 and SSP585; columns show r1–r5. Shading is each member's future (2015–2100) positive-minus-negative composite minus its historical (1900–2014) composite, in mm/day. All ten panels share a colour scale. Each scenario is paired with the historical composite of the same member.
+**Figure 13. Future-minus-historical changes in ACCESS-CM2 rainfall composite differences.** The ten panels show r1–r5 under SSP245 and SSP585. Shading is each member's future (2015–2100) positive-minus-negative composite minus its historical (1900–2014) composite, in mm/day. All ten panels share a colour scale. Each scenario is paired with the historical composite of the same member.
 
 ## 6 PDO time scales in ACCESS-CM2
 
@@ -266,13 +264,13 @@ Veiga et al. (2020) analysed spatial patterns, temporal coefficients and spectra
 
 “Background only” means that the peak exceeds the background but not the 90% threshold. The 38.33-year peaks in historical r2–r4 are exactly one-third of the 115-year record, and the 28.67-year peaks in several future series are one-third of the 86-year record. They lie at the upper search bound and may reflect record length, frequency resolution and the search rule; they should not be read as precise intrinsic oscillation periods.
 
-For the common r1/r2/r5 subset, mean selected peak-band variance fractions are 28.77% historically, 11.04% in SSP245 and 19.88% in SSP585. The future r1 peaks are 17.20 and 14.33 years in the two scenarios, compared with 28.67 years for r2 and 2.21 years for SSP245 r5. Thus, future members retain different temporal structures. Because the selected bands differ, these fractions cannot directly establish a decline in absolute decadal PDO amplitude. Spectra are used to compare temporal structure rather than quantitatively attribute rainfall changes.
+For the common r1/r2/r5 subset, mean selected peak-band variance fractions are 28.77% historically, 11.04% in SSP245 and 19.88% in SSP585. The future r1 peaks are 17.20 and 14.33 years in the two scenarios, compared with 28.67 years for r2 and 2.21 years for SSP245 r5. Thus, future members retain different temporal structures. Because the selected bands differ, these fractions cannot directly establish a decline in absolute decadal PDO amplitude.
 
 ## 7 WPSH position under different PDO phases
 
 ### 7.1 From a fixed contour to an equivalent-area contour
 
-The NCEP 5870 gpm western boundary is 125°E in the positive PDO phase and 135°E in the negative phase, a descriptive westward difference of approximately 10° in the phase composites.
+The NCEP 5870 gpm western boundary is 125°E in the positive PDO phase and 135°E in the negative phase, a westward difference of approximately 10°.
 
 Historical ACCESS-CM2 regional mean height biases are approximately −20.9, −20.2 and −16.7 gpm for r1, r2 and r5. At the fixed 5870 gpm threshold, some historical members have no contour, whereas future contours approach the western edge of the diagnostic domain. We therefore match each dataset's climatological enclosed area to the observational fraction before comparing relative position and shape.
 
@@ -280,7 +278,7 @@ Historical ACCESS-CM2 regional mean height biases are approximately −20.9, −
 
 ![Figure 16 Equivalent-area WPSH contours](figure16)
 
-**Figure 16. WPSH contours by PDO phase using equivalent-area thresholds.** NCEP: 1948–2014; ACCESS historical: 1900–2014; future: 2015–2100; r1, r2 and r5. Each model dataset uses its own climatological equivalent-area threshold Tm, while the observational threshold remains 5870 gpm. This is not a uniform additive height-bias correction.
+**Figure 16. WPSH contours by PDO phase using equivalent-area thresholds.** NCEP: 1948–2014; ACCESS historical: 1900–2014; future: 2015–2100; r1, r2 and r5. Each model dataset uses its own climatological equivalent-area threshold Tm, while the observational threshold remains 5870 gpm.
 
 |Period|Member|Tm (gpm)|Positive-phase western boundary (°E)|Negative-phase western boundary (°E)|Positive relative to negative phase|
 |---|---|---:|---:|---:|---|
@@ -294,7 +292,7 @@ Historical ACCESS-CM2 regional mean height biases are approximately −20.9, −
 |SSP585|r2|5933.1|143.4|113.4|Eastward|
 |SSP585|r5|5938.9|132.2|143.4|Westward|
 
-Equivalent-area contours improve comparability across mean states, but the phase-related western-boundary difference remains member-dependent. Historical r1 and r2 shift eastward, whereas r5 shifts westward, and future results also lack a common direction. The approximately 30° difference in SSP585 r2 may involve contour-shape changes and a change in which region supplies the westernmost grid cell. Without selecting a connected WPSH body, it is not interpreted as a displacement of the entire high. These results motivated the following analysis of interannual WPSH circulation variability.
+Equivalent-area contours improve comparability across mean states, but the phase-related western-boundary difference remains member-dependent. Historical r1 and r2 shift eastward, whereas r5 shifts westward, and future results also lack a common direction. The approximately 30° difference in SSP585 r2 may involve contour-shape changes and a change in which region supplies the westernmost grid cell. These results motivated the following analysis of interannual WPSH circulation variability.
 
 ## 8 WPSH variability, moisture and rainfall
 
@@ -323,15 +321,17 @@ Yang et al. (2022) investigated WPSH variability under warming. Following this l
 |SSP585|r2|73.55|+15.83%|9/10|7.83%/11.63%|
 |SSP585|r5|74.82|+27.34%|9/12|7.83%/13.95%|
 
-Annual indices for all six combinations are shown in Appendix Figure 23. Future standard deviations and event frequencies are higher in every combination. SSP245 r2 has eight events in each period, but its future frequency is greater because the future window is shorter. Compared with the rainfall phase composites, this index shows a more consistent direction of change within the analysed samples. However, r1 has a larger standard-deviation increase in SSP245 than SSP585, so the magnitude does not increase monotonically with forcing in every member.
+Future standard deviations and event frequencies are higher in every combination. SSP245 r2 has eight events in each period, but its future frequency is greater because the future window is shorter. Compared with the rainfall phase composites, this index shows a more consistent direction of change within the analysed samples. However, r1 has a larger standard-deviation increase in SSP245 than SSP585, so the magnitude does not increase monotonically with forcing in every member.
 
 The two methods used to fill missing winds produce almost identical indices and identical strong-event years for all six combinations, indicating little sensitivity to this preprocessing choice in the present results.
 
-These combinations come from three members of one model and partly share historical data. They describe overall interannual WPSH fluctuations and cannot be directly converted into an increase in PDO influence on rainfall.
-
 ### 8.3 Interpreting the future increases
 
-All six standard-deviation point estimates increase, but the clearer increase is concentrated in SSP585 r5. Event-frequency increases are clearer in r1 under both scenarios. Other combinations retain substantial uncertainty. We therefore treat the common direction as a clue to future circulation change; detailed intervals are shown in Appendix Figure 25.
+All six standard-deviation point estimates increase, but the clearer increase is concentrated in SSP585 r5. Event-frequency increases are clearer in r1 under both scenarios. Other combinations retain substantial uncertainty. We therefore treat the common direction as a clue to future circulation change; detailed intervals are shown in Figure 19.
+
+![Figure 19 WPSH change intervals](figure19)
+
+**Figure 19. Block-resampling intervals for future WPSH variability and event-frequency changes.** Historical 1900–2014 and future 2015–2100 are compared using the same historical baseline and strong-event threshold of 1.5. The no-change reference is 1 for standard-deviation ratios in the upper panel and 0 for event-frequency differences in the lower panel; the latter are in percentage points. Lines indicate 95% uncertainty intervals.
 
 ### 8.4 Matched data and mechanism-analysis methods
 
@@ -341,15 +341,15 @@ ACCESS-CM2 uses historical, SSP245 and SSP585 data for r1, r2 and r5, matching S
 
 Unsmoothed JJA PDO is paired with contemporaneous WPSH and rainfall. Series are detrended and standardised over their common years. To account for ENSO, regressions include preceding-winter and contemporaneous-summer Niño3.4 indices calculated from the corresponding equatorial Pacific SST dataset.
 
-The fixed land-rainfall regions are the Yangtze region (27°–33°N, 110°–122°E), South China (20°–27°N, 105°–120°E) and North China (33°–40°N, 110°–120°E). These are geographical diagnostic boxes, not exact drainage basins. We use the GPCC 0.5° land mask and latitude-area weights, interpolate model rainfall to the same grid, and retain all 2,591 land grid cells in the analysis domain. Ocean cells are excluded from rainfall statistics and shading.
+The fixed land-rainfall regions are the Yangtze region (27°–33°N, 110°–122°E), South China (20°–27°N, 105°–120°E) and North China (33°–40°N, 110°–120°E). We use the GPCC 0.5° land mask and latitude-area weights, interpolate model rainfall to the same grid, and retain all 2,591 land grid cells in the analysis domain.
 
 Statistical treatment accounts for continuity between adjacent years and adjusts for multiple comparisons, following Newey and West (1987) and Benjamini and Hochberg (1995). The plotted 95% intervals are estimated by resampling blocks of consecutive years and describe uncertainty in the estimates.
 
 ### 8.5 The direct PDO–WPSH relationship
 
-![Figure 19 Direct PDO WPSH association](figure19)
+![Figure 20 Direct PDO WPSH association](figure20)
 
-**Figure 19. Direct PDO–WPSH associations.** Left and right panels show results before and after controlling for ENSO. Horizontal lines indicate 95% intervals; filled points denote q<0.05 after multiple-comparison adjustment.
+**Figure 20. Direct PDO–WPSH associations.** Left and right panels show results before and after controlling for ENSO. Horizontal lines indicate 95% intervals; filled points denote q<0.05 after multiple-comparison adjustment.
 
 |Dataset and period|Partial correlation after controlling for ENSO|
 |---|---:|
@@ -366,41 +366,37 @@ The ERA5 WPSH has conditional correlations of 0.592 with preceding-winter Niño3
 
 ### 8.6 Downstream evidence: WPSH, moisture and land rainfall
 
-![Figure 20 Circulation moisture and rainfall regression](figure20)
+![Figure 21 Circulation moisture and rainfall regression](figure21)
 
-**Figure 20. Circulation, moisture transport and land rainfall.** Conditional regressions for 1979–2014, with PDO on the left and the ERA5 WPSH index on the right; controls follow the methods above. The upper row shows 850 hPa streamfunction and moisture transport; the lower row shows land rainfall. Black dots indicate q<0.05. Brown boxes mark the western-flank transport and Yangtze regions.
+**Figure 21. Circulation, moisture transport and land rainfall.** Conditional regressions for 1979–2014, with PDO on the left and the ERA5 WPSH index on the right; controls follow the methods above. The upper row shows 850 hPa streamfunction and moisture transport; the lower row shows land rainfall. Black dots indicate q<0.05. Brown boxes mark the western-flank transport and Yangtze regions.
 
-After controlling for PDO and preceding-winter and summer ENSO, the ERA5 WPSH–Yangtze rainfall partial correlation is **0.397**. The corresponding NCEP values are 0.303 for the same period and 0.165 for the longer record. The positive Yangtze association is clearer in recent ERA5; South China, North China and earlier-period results are weaker. Regional comparisons are shown in Appendix Figure 24.
+After controlling for PDO and preceding-winter and summer ENSO, the ERA5 WPSH–Yangtze rainfall partial correlation is **0.397**. The corresponding NCEP values are 0.303 for the same period and 0.165 for the longer record. The positive Yangtze association is clearer in recent ERA5; South China, North China and earlier-period results are weaker. Regional comparisons are shown in Figure 23.
 
 Across three historical members and six future combinations of ACCESS-CM2, WPSH–Yangtze rainfall partial correlations are **all positive, ranging from 0.275 to 0.552**, and all meet the common significance criterion. This is one of the more consistent model results: PDO–WPSH associations vary across members, but WPSH–Yangtze rainfall associations retain the same direction. These nine combinations represent three members of one model.
 
-A stronger WPSH is also associated with stronger northward 850 hPa moisture transport on its western flank, over 15°–25°N, 110°–125°E. Controlling for PDO and ENSO gives partial correlations of **0.550, 0.530 and 0.558** for ERA5, contemporaneous NCEP and long-period NCEP, respectively. This supports a role for western-flank transport, but whether moisture accumulates over the Yangtze region also requires a convergence diagnostic.
+A stronger WPSH is also associated with stronger northward 850 hPa moisture transport on its western flank, over 15°–25°N, 110°–125°E. Controlling for PDO and ENSO gives partial correlations of **0.550, 0.530 and 0.558** for ERA5, contemporaneous NCEP and long-period NCEP, respectively. This supports a role for western-flank transport.
 
-We therefore use NCEP winds, specific humidity and surface pressure across eight pressure levels from the surface to 300 hPa to calculate moisture transport and convergence, excluding below-ground layers. This monthly-mean diagnostic represents the main circulation transport but excludes submonthly weather disturbances, evaporation and storage, and is not a complete moisture budget.
+We therefore use NCEP winds, specific humidity and surface pressure across eight pressure levels from the surface to 300 hPa to calculate moisture transport and convergence, excluding below-ground layers. This monthly-mean diagnostic represents the main circulation transport.
 
-![Figure 21 Column moisture transport and convergence](figure21)
+![Figure 22 Column moisture transport and convergence](figure22)
 
-**Figure 21. Vertically integrated moisture transport and convergence.** Upper panels show convergence regressions in shading and integrated transport as vectors. Lower panels show regional conditional correlations and 95% intervals. Filled points follow the adjusted criterion in Figure 19, which is distinct from the uncertainty-interval criterion.
+**Figure 22. Vertically integrated moisture transport and convergence.** Upper panels show convergence regressions in shading and integrated transport as vectors. Lower panels show regional conditional correlations and 95% intervals. Filled points follow the adjusted criterion in Figure 20, which is distinct from the uncertainty-interval criterion.
 
 The ERA5 WPSH–Yangtze convergence partial correlation is 0.306, but its interval spans zero. The corresponding contemporaneous and long-period NCEP values are 0.221 and −0.087, showing dataset and period sensitivity in this link. Convergence–rainfall relationships are more consistent: after additionally controlling for the WPSH, PDO and ENSO, partial correlations are **0.539, 0.565 and 0.564**. The first two combinations share the same contemporaneous moisture and rainfall data and differ only in the WPSH control index.
 
-### 8.7 Time scale and relationship stability
+![Figure 23 WPSH regional rainfall associations](figure23)
 
-After applying nine-year means to both series, the long-period NCEP PDO–WPSH partial correlation is −0.767, while recent ERA5 and NCEP values are 0.373 and 0.309. Their differing signs and large recent-period uncertainty show that low-frequency associations cannot simply replace interannual relationships.
+**Figure 23. Conditional WPSH associations with rainfall in three land regions.** Partial correlations control for PDO and preceding-winter and contemporaneous ENSO. Lines show 95% intervals and filled points denote q<0.05 after common adjustment.
 
-PDO lead signals are unstable in the recent records, and including PDO did not improve recent out-of-sample fits; longer-period results differ. The present analysis therefore does not establish a reliable lead-prediction method.
-
-For the connected PDO–WPSH–rainfall pathway, the ERA5 indirect-association estimate is −0.072 with an interval spanning zero, and signs differ across other datasets and members. The evidence is thus concentrated on the WPSH–rainfall link rather than a complete PDO–WPSH–rainfall causal chain.
-
-### 8.8 From the proposal framework to the project findings
+### 8.7 From the proposal framework to the project findings
 
 The proposal linked PDO phases, summer monsoon circulation and eastern China's dry–wet pattern in a single diagram. Our calculations separate that framework into individual links. Members with similar SST patterns can still have different rainfall patterns, whereas all nine historical or future ACCESS-CM2 combinations show positive WPSH–Yangtze rainfall partial correlations of 0.275–0.552. This shifts the explanation from differences across whole rainfall maps to a specific region and circulation relationship.
 
-Moisture diagnostics add physical context: partial correlations are 0.530–0.558 between the WPSH and western-flank northward low-level transport, and 0.539–0.565 between Yangtze moisture convergence and rainfall. Together with six future WPSH standard-deviation point estimates increasing by 2.4%–27.3%, these findings suggest that future rainfall differences need to be understood through PDO phases, WPSH fluctuations and the location of moisture convergence. Figure 22 places these results alongside the proposal framework.
+Moisture diagnostics add physical context: partial correlations are 0.530–0.558 between the WPSH and western-flank northward low-level transport, and 0.539–0.565 between Yangtze moisture convergence and rainfall. Together with six future WPSH standard-deviation point estimates increasing by 2.4%–27.3%, these findings suggest that future rainfall differences need to be understood through PDO phases, WPSH fluctuations and the location of moisture convergence. Figure 24 places these results alongside the proposal framework.
 
-The contribution of this project is to connect model comparison, member spread and moisture diagnostics within one analysis, and identify the comparatively consistent WPSH–Yangtze rainfall relationship. PDO–WPSH associations remain sensitive to member, dataset and time scale, and WPSH–convergence associations are also less stable. The full diagram should therefore not be treated as a set of established one-way effects. The 500 hPa contour describes position, while the 850 hPa streamfunction index describes interannual circulation variation. Summer rainfall represents the monsoon-related hydrological response; no separate monsoon-intensity index was calculated.
+The contribution of this project is to connect model comparison, member spread and moisture diagnostics within one analysis, and identify the comparatively consistent WPSH–Yangtze rainfall relationship. PDO–WPSH associations remain sensitive to member, dataset and time scale, and WPSH–convergence associations are also less stable. The full diagram should therefore not be treated as a set of established one-way effects. The 500 hPa contour describes position, while the 850 hPa streamfunction index describes interannual circulation variation.
 
-The analyses compare SST, circulation and rainfall in matched annual records. Dataset and processing information is consolidated in Appendix B.
+The analyses compare SST, circulation and rainfall in matched annual records. Dataset and processing information is consolidated in the Appendix.
 
 ## 9 Discussion
 
@@ -426,16 +422,16 @@ The next priorities are how PDO influences the WPSH and how WPSH variability tra
 
 Starting with historical and future MIROC6 rainfall maps, this project checked member differences in ACCESS-CM2 and then focused on the WPSH, moisture and Yangtze rainfall. The four questions posed at the outset lead to the following conclusions.
 
-1. **0.205–0.844 in SST-pattern correlations contrasts with only −0.228–0.204 in rainfall-pattern correlations.** These historical ACCESS-CM2 results echo the initial MIROC6 finding: reproducing a similar PDO SST pattern is insufficient to reproduce eastern China's dry and wet distribution. MIROC6 EOF1 explained variance lies within 24.6%–29.0% across ten members, yet rainfall anomaly centres differ considerably. We therefore selected MIROC6 r1, r5 and r9, and ACCESS-CM2 r1, r2 and r5, using historical rainfall configurations relative to observations rather than SST patterns alone.
+1. **Historical ACCESS-CM2 members have PDO-pattern correlations with observations of 0.205–0.844, whereas the corresponding rainfall-composite correlations are only −0.228–0.204; agreement in the two fields does not correspond.**
 
-2. **2.4%–27.3% increases in WPSH standard deviation provide a common direction across all six future comparisons.** Neither model's rainfall composites show a consistent increase or decrease, but WPSH fluctuations and strong-event frequencies increase in all three ACCESS-CM2 members under both scenarios. Thus, disagreement among rainfall maps can coexist with a shared circulation change, making WPSH variability a useful focus for further interpretation. The increase is clearer in SSP585 r5, while other combinations remain more uncertain. These maps alone do not determine whether member differences conceal a particular forced rainfall trend.
+2. **2.4%–27.3% increases in WPSH standard deviation provide a common direction across all six future comparisons.** Neither model's rainfall composites show a consistent increase or decrease, but WPSH fluctuations and strong-event frequencies increase in all three ACCESS-CM2 members under both scenarios. The increase is clearer in SSP585 r5, while other combinations remain more uncertain. These maps alone do not determine whether member differences conceal a particular forced rainfall trend.
 
-3. **10.45–38.33 years is the range of historical dominant spectral peaks, showing different temporal structures across members.** The observational peak is approximately 28.75 years. Future r1 peaks at 17.20 years under SSP245 and 14.33 years under SSP585; r2 peaks at 28.67 years in both scenarios, while r5 peaks at 2.21 and 28.67 years, respectively. A common nine-year smoothing window therefore retains different fractions of low-frequency variability and yields different phase durations and rainfall-composite samples. Spectra help explain the temporal aspect of member differences, but the peaks do not define a single fixed PDO period.
+3. **Low-frequency variance is distributed across different frequency bands among members, so their time scales differ.**
 
-4. **9/9 historical or future ACCESS-CM2 combinations show positive WPSH–Yangtze rainfall associations, with partial correlations of 0.275–0.552.** ERA5 gives the same direction, with a partial correlation of 0.397. WPSH–western-flank northward moisture-transport correlations of 0.530–0.558 and moisture-convergence–rainfall correlations of 0.539–0.565 further support including circulation and moisture processes in rainfall interpretation. The project identifies the WPSH–Yangtze link as more consistent than the full PDO–rainfall relationship. The complete causal chain from PDO through the WPSH to rainfall remains unconfirmed.
+4. **Nine historical or future ACCESS-CM2 combinations show positive WPSH–Yangtze rainfall associations, with partial correlations of 0.275–0.552.** ERA5 gives the same direction, with a partial correlation of 0.397. WPSH–western-flank northward moisture-transport correlations of 0.530–0.558 and moisture-convergence–rainfall correlations of 0.539–0.565 further support including circulation and moisture processes in rainfall interpretation. The project identifies the WPSH–Yangtze link as more consistent than the full PDO–rainfall relationship. The complete causal chain from PDO through the WPSH to rainfall remains unconfirmed.
 
-![Figure 22 Research framework and main findings](figure22)
+![Figure 24 Research framework and main findings](figure24)
 
-**Figure 22. PDO–East Asian summer monsoon framework and main findings.** The upper panels redraw the proposal's contrasting PDO-phase framework, including SST, circulation and the dry–wet tripole. Monsoon strength there is a proposal hypothesis, not a newly calculated index. Lower panels show project results: ERA5 for 1979–2014, NCEP for the same years and for 1948–2014, and nine ACCESS combinations from r1/r2/r5 historically and under two scenarios. PDO–WPSH associations control for preceding-winter and summer ENSO; WPSH–rainfall and WPSH–transport associations additionally control for PDO; convergence–rainfall associations also control for WPSH. Solid green links mark more consistent conditional relationships; dashed links mark proposal hypotheses or sensitive relationships. Arrows do not establish causality. The bottom row summarises the progression from MIROC6 findings through ACCESS comparison to the circulation–moisture interpretation.
+**Figure 24. PDO–East Asian summer monsoon framework and main findings.** The upper panels redraw the proposal's contrasting PDO-phase framework, including SST, circulation and the dry–wet tripole. Lower panels show project results: ERA5 for 1979–2014, NCEP for the same years and for 1948–2014, and nine ACCESS combinations from r1/r2/r5 historically and under two scenarios. PDO–WPSH associations control for preceding-winter and summer ENSO; WPSH–rainfall and WPSH–transport associations additionally control for PDO; convergence–rainfall associations also control for WPSH. Solid green links mark more consistent conditional relationships; dashed links mark proposal hypotheses or sensitive relationships. Arrows do not establish causality.
 
 **The main outcome is a progression from difficult-to-reconcile MIROC6 rainfall differences, through ACCESS-CM2 comparison, to a more focused explanation involving WPSH fluctuations, moisture transport and Yangtze rainfall.** We do not find a simple rule in which PDO phase determines future dry and wet conditions across all members. Instead, we identify a more consistent and specific circulation link within that broader relationship. The proposal framework now has quantitative support for some of its components, while the remaining PDO–WPSH uncertainty provides a clear target for further research.

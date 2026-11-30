@@ -126,8 +126,8 @@ def body_to_tex(md, lang, appendix=False):
             caption='\\textbf{'+prose(title)+'}'+('。' if lang=='zh' else '. ')+prose(cm[2].strip())
             suffix=ASSETS[number]['extension']
             # All source images keep their aspect ratio, including the obs. PC1 panel.
-            max_height=0.70 if number==22 else 0.77
-            landscape=number in {7,10,11,12,13,18,24,25}
+            max_height=0.70 if number==24 else 0.77
+            landscape=False
             prefix='\\FloatBarrier\n\\begin{landscape}\n' if landscape else ''
             postfix='\\end{landscape}\n' if landscape else ''
             height='0.70\\textwidth' if landscape else f'{max_height}\\textheight'
@@ -164,6 +164,11 @@ def body_to_tex(md, lang, appendix=False):
                 flush_figures()
                 out.append('\\FloatBarrier\n')
                 if re.match(r'^10[　 .]',heading[2]):out.append('\\clearpage\n')
+            elif re.match(r'^8\.',heading[2]):
+                flush_figures()
+            if appendix and level==2:
+                out.append('\\section*{'+prose(title)+'}\\addcontentsline{toc}{section}{'+prose(title)+'}\n')
+                i+=1;continue
             out.append('\\'+cmd+'{'+prose(title)+'}\n');i+=1;continue
         if re.match(r'^\d+\. ',line):
             out.append('\\begin{enumerate}[leftmargin=*,itemsep=0.7em]\n')
@@ -180,22 +185,27 @@ def body_to_tex(md, lang, appendix=False):
 
 def prepare_assets():
     assets={}; (OUT/'figures').mkdir(parents=True,exist_ok=True)
-    for name in ['Report_2026-11-23.md','Report_figure_appendix_2026-11-23.md']:
+    for name in ['Report_2026-11-23.md']:
         txt=(DOCS/name).read_text(encoding='utf-8')
         for n,p in re.findall(r'!\[图\s+(\d+)[^\]]*\]\(([^)]+)\)',txt):
             source=(DOCS/p).resolve(); number=int(n)
-            if number==22:
+            if number==24:
                 print_layout=ROOT/'figures/pdo_wpsh_mechanism/PDO_EASM_summary_A4.pdf'
                 if print_layout.exists():source=print_layout
             # Mechanism figures have native vector counterparts from the same plotting run.
             vector=source.with_suffix('.pdf')
             if vector.exists() and 'pdo_wpsh_mechanism' in source.parts: source=vector
+            portrait=ROOT/'figures/report_portrait'/source.with_suffix('.pdf').name
+            if portrait.exists():source=portrait
             target=OUT/'figures'/f'figure{number:02d}{source.suffix}'
             shutil.copy2(source,target)
             assets[number]={'source':str(source.relative_to(ROOT)).replace('\\','/'),
                             'extension':source.suffix,
                             'sha256':hashlib.sha256(source.read_bytes()).hexdigest()}
-    assert sorted(assets)==list(range(1,26))
+    assert sorted(assets)==list(range(1,25))
+    expected={f'figure{n:02d}{m["extension"]}' for n,m in assets.items()}
+    for p in (OUT/'figures').glob('figure*'):
+        if p.is_file() and p.name not in expected:p.unlink()
     (OUT/'figure_manifest.json').write_text(json.dumps(assets,ensure_ascii=False,indent=2),encoding='utf-8')
     return assets
 

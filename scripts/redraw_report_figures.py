@@ -130,7 +130,7 @@ def main():
         entry['source_sha256']=sha(path)
         with Image.open(path) as im:entry['image_size']=list(im.size)
     # Titles in the curated index follow the report, rather than internal filenames.
-    for doc in ['Report_2026-11-23.md','Report_figure_appendix_2026-11-23.md']:
+    for doc in ['Report_2026-11-23.md']:
         from urllib.parse import unquote
         for alt,target in re.findall(r'!\[([^\]]+)\]\(([^)]+)\)',(ROOT/'docs'/doc).read_text(encoding='utf-8')):
             path=(ROOT/'docs'/unquote(target)).resolve()

@@ -30,9 +30,9 @@
     "sha256": "233063d4dc8507f9e4c3594e02b82c3d15fe192adaffab7543d5192d72221d91"
   },
   "7": {
-    "source": "figures/task1-4/report_access/task1_pdo_members.png",
-    "extension": ".png",
-    "sha256": "49822161f6e095b3320f9ed47aad3b43ae9e49c173ac76cfe4c822443556c4a5"
+    "source": "figures/report_portrait/task1_pdo_members.pdf",
+    "extension": ".pdf",
+    "sha256": "72e7374341c7b24f1bc34057f5de67d8f4c0e318176f0a3ce59c9b1c559f8369"
   },
   "8": {
     "source": "figures/task1-4/report_access/task2_pdo_timeseries.png",
@@ -45,24 +45,24 @@
     "sha256": "3f84fb6f23e8a96f5363bddcbb7a3382e22e278a7352f38465b4d3f2f0e1d88b"
   },
   "10": {
-    "source": "figures/task1-4/report_access/Task4_T4-1_Future_PDO_EOF1_by_member.png",
-    "extension": ".png",
-    "sha256": "8883d99bd20744c60272f92f483274cbc1ee8832461ccfa4cb7b6de970406ce7"
+    "source": "figures/report_portrait/Task4_T4-1_Future_PDO_EOF1_by_member.pdf",
+    "extension": ".pdf",
+    "sha256": "ff5ca3a0756c41980c6613dfa8f2227aa4f9d229a157ac69613b65e33bfed979"
   },
   "11": {
-    "source": "figures/task1-4/report_access/Task4_T4-2_Future_PC1_by_member.png",
-    "extension": ".png",
-    "sha256": "4db8ad64af9f5037045b0c5e4c79eaa6a9edc6a21727ab033200e8a6193b3bab"
+    "source": "figures/report_portrait/Task4_T4-2_Future_PC1_by_member.pdf",
+    "extension": ".pdf",
+    "sha256": "0783e1d01d841d792c030868f9287194993d526a2c4b7bb16d89ffea4abd4618"
   },
   "12": {
-    "source": "figures/task1-4/report_access/Task4_T4-6_Composite_Difference_by_member.png",
-    "extension": ".png",
-    "sha256": "b5bb6469cb64e2df6bb3b964830dcc6400b091eab3cd81572f67ab5773edc6da"
+    "source": "figures/report_portrait/Task4_T4-6_Composite_Difference_by_member.pdf",
+    "extension": ".pdf",
+    "sha256": "5bab8a706d15ddfa44cd0368476f07ad66fa16bcbc710182e7e12b611e9b8a99"
   },
   "13": {
-    "source": "figures/task1-4/report_access/Task4_T4-7-8_Composite_Difference_SSP_minus_Historical.png",
-    "extension": ".png",
-    "sha256": "02ba657c4011e6356069dde0da02f658d3d2474b2babe967d6183d11b7cae4c1"
+    "source": "figures/report_portrait/Task4_T4-7-8_Composite_Difference_SSP_minus_Historical.pdf",
+    "extension": ".pdf",
+    "sha256": "23e177b19ece09456298e0f14fc9b2238b02e22a71fc1fd882cf76e04e133fb4"
   },
   "14": {
     "source": "figures/Task5_Figure1_Historical_PC1_Spectrum.png",
@@ -85,43 +85,38 @@
     "sha256": "294d5c0ae6a05f0961174337802a4a4eb812a459aa72f3e25502c433d8dfda52"
   },
   "18": {
-    "source": "figures/task7_wpsh_eof/access_period_comparison.png",
-    "extension": ".png",
-    "sha256": "cdd6d5bac5f88abd95bcf1dd1ddebfb4881d0dfbff9ff3e28324073a1b8b39b3"
+    "source": "figures/report_portrait/access_period_comparison.pdf",
+    "extension": ".pdf",
+    "sha256": "9876f6c2fb79bf107258cb8e2b3af66b83ffd51a6407cfa55c19179c8fedcd14"
   },
   "19": {
+    "source": "figures/report_portrait/M6_Task7_change_uncertainty.pdf",
+    "extension": ".pdf",
+    "sha256": "20986d0c8dc5d61aff3b853a09a978e28dca97d707a6cc93cb7a548d014f6b94"
+  },
+  "20": {
     "source": "figures/pdo_wpsh_mechanism/M1_PDO_WPSH_direct_association.pdf",
     "extension": ".pdf",
     "sha256": "5b58d3f9abeaaba52e4f0274607f8d51e831dc2fed11c22ef91e0d01b88b9201"
   },
-  "20": {
+  "21": {
     "source": "figures/pdo_wpsh_mechanism/M2_Observed_circulation_moisture_rainfall.pdf",
     "extension": ".pdf",
     "sha256": "afd29446bfb2c346e68fe64380fde538d8bc4e0423073ef6b9c75285d044bd1c"
   },
-  "21": {
+  "22": {
     "source": "figures/pdo_wpsh_mechanism/M7_Column_moisture_convergence.pdf",
     "extension": ".pdf",
     "sha256": "c668a1acc4d73b42e05cbc14a8d1b55ccabb68c684da28d23461b0bbad62a570"
   },
-  "22": {
+  "23": {
+    "source": "figures/report_portrait/M3_WPSH_regional_rainfall.pdf",
+    "extension": ".pdf",
+    "sha256": "7659b02bd1ffe9782a7f088b500bd418e31563d8ceee1e85b07304a91fcd3b89"
+  },
+  "24": {
     "source": "figures/pdo_wpsh_mechanism/PDO_EASM_summary_A4.pdf",
     "extension": ".pdf",
     "sha256": "a6535ea8e85f492e5d52096992b80266faca18a04ee8facb1c97e0f04132dfab"
-  },
-  "23": {
-    "source": "figures/task7_wpsh_eof/access_overview.png",
-    "extension": ".png",
-    "sha256": "1625c3113896e7564a79c471d8a9dec2f7171aed3b448e2e8ee1d9765682e6da"
-  },
-  "24": {
-    "source": "figures/pdo_wpsh_mechanism/M3_WPSH_regional_rainfall.pdf",
-    "extension": ".pdf",
-    "sha256": "e0f962b604117b50477da777a2dca636b8a11ea7bb29b58fdbe9c7700e19fbd9"
-  },
-  "25": {
-    "source": "figures/pdo_wpsh_mechanism/M6_Task7_change_uncertainty.pdf",
-    "extension": ".pdf",
-    "sha256": "efa52e8b9870aecd5da45b4aa86e9151a5ef1c818a20c0907b029e4665fbdd2e"
   }
 }

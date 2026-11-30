@@ -4,7 +4,6 @@
 \setsansfont{texgyreheros-regular.otf}[BoldFont=texgyreheros-bold.otf,ItalicFont=texgyreheros-italic.otf,BoldItalicFont=texgyreheros-bolditalic.otf]
 \usepackage{amsmath,amssymb,graphicx,booktabs,tabularx,array}
 \usepackage{caption,float,placeins,enumitem,setspace,fancyhdr}
-\usepackage{pdflscape}
 \usepackage[authoryear,round]{natbib}
 \usepackage{xurl}
 \usepackage[hidelinks,bookmarks=false]{hyperref}
@@ -26,5 +25,5 @@
 \raggedbottom
 \clubpenalty=10000
 \widowpenalty=10000
-\newcommand{\appendixnav}[2]{\begin{center}\small
-\hyperlink{appendixfigures}{#1}\quad|\quad\hyperlink{appendixdata}{#2}\end{center}}
+\newcommand{\appendixnav}[1]{\begin{center}\small
+\hyperlink{appendixdata}{#1}\end{center}}

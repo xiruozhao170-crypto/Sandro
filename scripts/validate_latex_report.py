@@ -50,20 +50,21 @@ def main():
         for row in spectra['_matched_member_means'].values():
             assert f"{100*row['cycle_energy_frac_of_variance']:.2f}%" in md
     manifest=json.loads((OUT/'figure_manifest.json').read_text(encoding='utf-8'))
-    assert sorted(map(int,manifest))==list(range(1,26))
+    assert sorted(map(int,manifest))==list(range(1,25))
     for n,meta in manifest.items():
         image=OUT/'figures'/f'figure{int(n):02d}{meta["extension"]}'
         assert hashlib.sha256(image.read_bytes()).hexdigest()==meta['sha256']
         assert hashlib.sha256((ROOT/meta['source']).read_bytes()).hexdigest()==meta['sha256']
     report={'numerical_tables_identical':True,'spectral_table_matches_recalculation':True,
-            'future_spectral_members':['r1','r2','r5'],'tables':7,'figures':25,'references':25,
+            'future_spectral_members':['r1','r2','r5'],'tables':7,'figures':24,'references':25,
             'figure_assets_match_sources':True,'pdfs':{}}
     for lang in ['zh','en']:
         content=(OUT/f'content_{lang}.tex').read_text(encoding='utf-8')
         appendix=(OUT/f'appendix_{lang}.tex').read_text(encoding='utf-8')
-        assert re.findall(r'\\label\{fig:(\d+)\}',content+appendix)==[str(i) for i in range(1,26)]
+        assert re.findall(r'\\label\{fig:(\d+)\}',content+appendix)==[str(i) for i in range(1,25)]
+        assert '\\includegraphics' not in appendix
         cites={key for group in re.findall(r'\\cite[a-z]*\{([^}]+)\}',content) for key in group.split(',')}
-        assert len(cites)==25,(lang,len(cites),cites)
+        assert len(cites)==21,(lang,len(cites),cites)
         assert not re.search(r'\bTask\s*[1-8]\b|\bM[1-7]\b',content+appendix,re.I)
         assert '\ufffd' not in content+appendix
         pdf=fitz.open(OUT/f'report_{lang}.pdf')
@@ -87,7 +88,8 @@ def main():
         assert texts[0].index('231170006')<texts[0].index('231170059')
         assert not empty,empty
         assert not issues,issues[:5]
-        assert len(links)==2 and all(x['kind'] in (fitz.LINK_GOTO,fitz.LINK_NAMED)
+        assert not landscape,landscape
+        assert len(links)==1 and all(x['kind'] in (fitz.LINK_GOTO,fitz.LINK_NAMED)
                                     and isinstance(x['target'],int) and x['target']>=0 for x in links),links
         for value in ['0.275','0.552','0.397','0.530','0.558','0.539','0.565','27.3']:
             assert value in whole,(lang,value)

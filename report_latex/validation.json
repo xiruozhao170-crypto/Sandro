@@ -7,66 +7,38 @@
     "r5"
   ],
   "tables": 7,
-  "figures": 25,
+  "figures": 24,
   "references": 25,
   "figure_assets_match_sources": true,
   "pdfs": {
     "zh": {
       "pages": 45,
-      "landscape_pages": [
-        18,
-        21,
-        22,
-        23,
-        24,
-        33,
-        43,
-        44
-      ],
+      "landscape_pages": [],
       "appendix_links": [
-        {
-          "page": 2,
-          "kind": 4,
-          "target": 41
-        },
         {
           "page": 2,
           "kind": 4,
           "target": 44
         }
       ],
-      "file_bytes": 18044931,
-      "sha256": "96dcab2b51be85fe1851a1afb8b12ffba34f4df84f8a95d55c3459d04897ced2",
+      "file_bytes": 33597358,
+      "sha256": "65ef5a1cb27c294d63370f8b8c38e94ded015d9c8102e982fafd8f158a3b9b21",
       "blank_pages": [],
       "out_of_page_text": [],
       "latex_errors_or_overflow": []
     },
     "en": {
-      "pages": 51,
-      "landscape_pages": [
-        20,
-        23,
-        24,
-        25,
-        26,
-        37,
-        49,
-        50
-      ],
+      "pages": 48,
+      "landscape_pages": [],
       "appendix_links": [
         {
           "page": 2,
           "kind": 4,
-          "target": 46
-        },
-        {
-          "page": 2,
-          "kind": 4,
-          "target": 50
+          "target": 47
         }
       ],
-      "file_bytes": 17712365,
-      "sha256": "2ab9bd44388c84976854e9bb3247bf8419dc13013747aa44404cacf0967cc072",
+      "file_bytes": 33276932,
+      "sha256": "e54f745ea8131085cc91eefe9ef8244cae43ea4a1170a8e2bdc0dadca3fd6948",
       "blank_pages": [],
       "out_of_page_text": [],
       "latex_errors_or_overflow": []

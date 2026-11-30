@@ -24,7 +24,7 @@ def main():
     with ZipFile(archive) as z:
         assert z.testzip() is None
         assert {'report_zh.tex','report_en.tex','preamble.tex','references.tex'}<=set(z.namelist())
-        assert len([n for n in z.namelist() if n.startswith('figures/')])==25
+        assert len([n for n in z.namelist() if n.startswith('figures/')])==24
     summary={'delivery_folder':str(DEST),'source_zip':archive.name,'source_file_count':len(sources),
              'pages':{lang:validation['pdfs'][lang]['pages'] for lang in ['zh','en']},
              'files':{p.name:{'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()}
