@@ -1,0 +1,58 @@
+\FloatBarrier
+\section{补充图}
+本附录仅补充年度副高指数、区域降水联系及未来变化区间，共三幅图。正文中的 MIROC6 六幅和 ACCESS-CM2 七幅海温、降水图不再重复收录。全部研究图连续编号为 1--25。
+
+图 23 补充正文图 18 的汇总统计，展示年际起伏、强事件分布及历史与未来的衔接。六组未来标准差和强事件发生率的点估计均高于历史，但年度序列并不表示逐年单调增强，需结合图 25 的区间解读。六组共享部分历史实现，不能当作六个独立模式。两种填补方法的比较表明指数对这一缺测处理选择不敏感。
+
+ACCESS 九个历史或未来组合的长江区域相关均为正（0.275--0.552），均通过统一的显著性判断；ERA5 长江区域有同方向联系，同期 NCEP 较弱。这为正文的副高、水汽与长江降水解释补充了区域统计。图中保留全部资料与三个区域；九个组合并非九个独立模式，结果不能概括为所有地区、所有资料均一致，也不直接证明 PDO 的因果作用。
+
+六组标准差比值点估计均大于 1，只有 SSP585 r5 的区间完全高于 1（1.068--1.492）。强事件发生率差值中，SSP245 r1 与 SSP585 r1 的区间高于零，其余覆盖零。因此图 25 支持部分组合的增加信号，同时说明``六组同方向''并不意味着所有组合均有明确的增幅。
+
+\FloatBarrier
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.77\textheight,keepaspectratio]{figures/figure23.png}
+\caption[ACCESS-CM2 流函数副高指数六组总览]{\textbf{ACCESS-CM2 流函数副高指数六组总览}。r1、r2、r5 \ensuremath{\times} SSP245、SSP585；历史 1900--2014 年，未来 2015--2100 年。850 hPa 风场流函数 EOF 指数采用各自历史段的标准化基准，指数大于 1.5 为强事件。两条曲线分别对应调和延拓和最近邻延拓，其相关均超过 0.99999，强事件年份不变。}\label{fig:23}
+\end{figure}
+\FloatBarrier
+\begin{landscape}
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=0.70\textwidth,keepaspectratio]{figures/figure24.pdf}
+\caption[副高与三个陆地降水区域的条件联系]{\textbf{副高与三个陆地降水区域的条件联系}。控制 PDO、前冬及同期 ENSO 后的偏相关。三个地理框在计算前固定，不等同于严格流域边界；海洋格点不参与。横线为 95\% 区间，实心点表示统一校正后 q<0.05。}\label{fig:24}
+\end{figure}
+\end{landscape}
+\FloatBarrier
+\begin{landscape}
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=0.70\textwidth,keepaspectratio]{figures/figure25.pdf}
+\caption[未来副高变率与事件率的分块区间]{\textbf{未来副高变率与事件率的分块区间}。比较历史 1900--2014 年与未来 2015--2100 年，采用同一历史标准化基准和 1.5 强事件阈值。左图标准差比值的零变化线为 1，右图事件率差值的零变化线为 0；事件率单位为百分点。横线为各组合的 95\% 不确定范围。}\label{fig:25}
+\end{figure}
+\end{landscape}
+\FloatBarrier
+\clearpage
+\FloatBarrier
+\clearpage
+\end{NoHyper}
+\hypertarget{appendixdata}{}
+\begin{NoHyper}
+\setstretch{1.15}
+\FloatBarrier
+\section{资料与处理说明}
+\subsection{观测与模式资料}
+海温参考资料为 ERSSTv4，陆地降水为 GPCC Full Data Monthly v2018、0.5\textdegree{} 网格。历史比较采用 1900--2014 年，未来模式资料为 2015--2100 年。副高位置使用 NCEP/\allowbreak{}NCAR 500 hPa 位势高度，副高年际变化使用 ERA5 与 NCEP/\allowbreak{}NCAR 850 hPa 风场。资料通过 ESGF、ERSST、GPCC、ERA5 和 NOAA PSL 等来源获取；早期 MIROC6 分析同时使用项目提供的本地副本。
+
+MIROC6 历史成员为 r1--r10，未来为 r1、r5、r9 的 SSP126、SSP245、SSP370、SSP585。ACCESS-CM2 海温和降水保留 r1--r5 及 SSP245、SSP585，副高和相关机制分析采用 r1、r2、r5；未来频谱沿用 r2、r3、r5。三个成员的选择依据历史降水图与观测的目视比较，参考``南北偏旱、中部偏涝''的配置，未按全区域相关宣称最优。
+
+MIROC6 初始单成员分析对应 r10i1p1f1；本报告未来成员已从原始 tos/\allowbreak{}pr 重新计算为 r1、r5、r9。观测面板不参与成员方差。ACCESS-CM2 的 SSP245 r3 降水采用 NCI v20200428 的完整替换副本。
+
+\subsection{处理方法与资料衔接}
+PDO 为去趋势北太平洋月海温的 EOF1，标准化 PC1 的九年滑动平均用于位相分类，未经九年平滑的指数用于频谱和年度机制分析。降水在 GPCC 陆地网格上计算，海洋不参加统计或填色。正减负合成差与未来相对历史的合成差变化分别展示，单位均为 mm/\allowbreak{}day。
+
+500 hPa 高度的单层子集与全层文件来自同源资料。等面积阈值用于比较不同平均态下的相对副高轮廓，不是给高度场添加统一常数，也不能用于证明平均包围面积增加。850 hPa 风场为补充的全球 ua/\allowbreak{}va；ACCESS 各情景拼接 1900--2100 年，以 1900--2014 年为标准化基准。两个情景的历史部分有重叠，不作为独立样本。
+
+\subsection{水汽和区域联系}
+观测主窗口为 1979--2014 年，并以 1948--2014 年 NCEP 为长期对照；模式指数与同成员、同情景的海温和降水匹配。各序列去趋势并标准化，控制前冬和同期夏季 ENSO。水汽资料来自 NOAA PSL，包括 NCEP 风场、比湿和地面气压；积分使用 1000、925、850、700、600、500、400、300 hPa 八层，排除地下层。计算不包含月内天气扰动、蒸发和储存项。
+
+区间估计考虑连续年份，统一比较也考虑多次检验。正文保留了跨资料、成员和时段的差异，尤其是 PDO--副高及副高--辐合这两处较敏感的联系。代码、年度数据、图像和完整统计随 Sandro 项目归档，原始大文件单独保存。图 22 依据立项书的 PDO--EASM 结构图重绘，将立项假设与本项目结果分开表示。

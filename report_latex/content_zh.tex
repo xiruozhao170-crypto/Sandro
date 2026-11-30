@@ -1,0 +1,534 @@
+\FloatBarrier
+\section{研究背景与目标}
+东亚夏季降水受到海温异常、大尺度环流及区域水汽输送的共同影响。PDO 是北太平洋海温变化的重要统计表征，其低频变化与东亚夏季风和中国东部降水分布存在联系。\citet{Yu2013}讨论了 PDO 与东亚夏季风年代际变化的对应关系；\citet{Dong2016}进一步在非 ENSO 年条件下分析其季节内差异及副热带高压配置。立项书据此提出了正、负 PDO 位相的对照框架：正位相对应中国东部``南北偏旱、中部偏涝''，负位相则相反。我们以这一三极型格局作为历史降水比较和成员选择的参考，再比较它在未来是否保持。
+
+\citet{Newman2016}指出，PDO 涉及多个过程的共同作用，并没有唯一固定的周期。多海盆信号和东亚--太平洋遥相关也会影响降水，因此需要同时考虑其他海温和环流因素（\citealp{Zhang2018}；\citealp{Li2018}）。\citet{Veiga2022}的未来降水研究提示 ENSO 是重要的背景因素；\citet{Wu2024}则指出，PDO 与中国东部降水的联系可能随暖时段背景改变。
+
+全球变暖使背景海温、大气热力状态及环流条件发生变化，从而可能改变上述统计关系。\citet{Reichle2023}的气候模式章节和 \citet{Liu2024}的气候变化概述提供了模式、情景及不同时间尺度变率的基础；\citet{Lehner2023}强调内部变率的重要性与可预测性限制。因此，需要将不同初始条件成员的差异纳入分析，区分内部变率与外部强迫响应。
+
+研究过程分为两个连续阶段：首先考察 MIROC6 的海温与降水结果；由于其降水合成图未呈现稳健、一致的变化方向，再转向 ACCESS-CM2，检验这一现象是否在另一模式中同样存在，并进一步寻找时间尺度和大气环流方面的解释。
+
+本项目依次回答四个问题：第一，MIROC6 和 ACCESS-CM2 能否再现 PDO 海温空间型及相应降水分布；第二，成员差异是否掩盖了未来情景下的一致变化；第三，功率谱能否帮助理解 PDO 位相的时间尺度；第四，西太平洋副热带高压（WPSH）的位置与年际变率能否提供进一步的环流解释。本文以中国东部及周边区域夏季降水作为东亚夏季风相关水文响应，未另外计算统一的东亚夏季风强度指数。
+
+\FloatBarrier
+\section{资料、研究阶段与数据来源}
+\subsection{观测参考与再分析}
+海温采用 ERSSTv4 月资料，降水采用 GPCC Full Data Monthly v2018、0.5\textdegree{} 月降水总量资料。二者取 1900--2014 年作为历史比较窗口。ERSSTv4 为重建海温产品，GPCC 为雨量站资料构建的陆地格点产品，因此本文的``观测''指这些格点参考资料，而不是每个格点均有直接连续观测。资料说明见 \citet{Huang2015}与 \citet{Schneider2018}。
+
+副高位置分析使用 NCEP/\allowbreak{}NCAR Reanalysis 1 的 500 hPa 月平均位势高度，参考时段为 1948--2014 年。PDO 分类与此时段相交后有 27 个正位相、36 个负位相夏季。副高变率分析使用 ERA5 全球 0.25\textdegree{} 和 NCEP/\allowbreak{}NCAR 全球 2.5\textdegree{} 的 850 hPa 月风，均分析 1979--2020 年的 42 个夏季。资料说明见 \citet{Hersbach2020}与 \citet{Kalnay1996}。
+
+\subsection{模式、成员与情景}
+MIROC6 和 ACCESS-CM2 均为 CMIP6 模式。本研究先完成 MIROC6 的初步探索，再开展 ACCESS-CM2 后续分析；后者用于检验成员差异并扩展环流诊断，不预设其降水模拟一定优于前者。模式说明及情景框架参考 \citet{Tatebe2019}、\citet{Bi2020}、\citet{Eyring2016}和 \citet{ONeill2016}。
+
+\begin{table}[htbp]
+\centering
+\caption{研究资料、成员与情景}
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\linewidth}{>{\hsize=0.8182\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=0.9091\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=1.0000\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=1.2727\hsize\linewidth=\hsize\raggedright\arraybackslash}X}
+\toprule
+\textbf{研究阶段} & \textbf{实际采用的成员} & \textbf{试验与分析时段} & \textbf{主要资料} \\
+\midrule
+MIROC6 初始单成员分析 & r10i1p1f1 & historical，1900--2014 & tos、pr；与 ERSSTv4/\allowbreak{}GPCC 对照 \\
+MIROC6 历史集合 & r1--r10，均为 i1p1f1 & historical，1900--2014 & 海温 EOF、PC1、降水合成及成员方差 \\
+MIROC6 未来比较 & r1、r5、r9 & SSP126、SSP245、SSP370、SSP585，2015--2100 & 每个情景三成员 \\
+ACCESS-CM2 海温与降水 & r1--r5，均为 i1p1f1 & historical 1900--2014；SSP245/\allowbreak{}585 2015--2100 & tos、pr \\
+ACCESS-CM2 频谱 & 历史 r1--r5；未来 r2、r3、r5 & 同上 & 已保存的月度 PDO PC1 \\
+ACCESS-CM2 副高位置 & r1、r2、r5 & 历史与未来窗口同上 & 500 hPa zg \\
+ACCESS-CM2 副高变率 & r1、r2、r5 & 每个情景拼接 1900--2100 年 & 全球 850 hPa ua、va \\
+\bottomrule
+\end{tabularx}
+\end{table}
+成员选择先看历史降水，再做未来比较。我们将各成员的历史降水合成图与观测面板逐一对照，以中国东部``南北偏旱、中部偏涝''的空间配置为目视筛选参考，选定 MIROC6 的 r1、r5、r9，以及 ACCESS-CM2 的 r1、r2、r5。比较重点是旱涝异常的相对位置和雨带形态，而不是海温 EOF 的相似度。这是基于历史图像的定性选择，所选成员仍存在雨带偏移，不能理解为逐格点拟合最好的前三名。
+
+MIROC6 的三个成员用于四个未来情景；ACCESS-CM2 的三个成员用于后续未来情景的副高和水汽机制分析。ACCESS-CM2 已完成的五成员海温、降水图继续保留，提供更完整的成员差异背景。频谱分析沿用原先的未来 r2、r3、r5 子集合，与降水筛选得到的环流分析子集合分别说明。
+
+MIROC6 未来分析使用 SSP126、SSP245、SSP370、SSP585，成员为 r1、r5、r9；ACCESS-CM2 使用 SSP245、SSP585。这些是外部强迫情景，本文未按全球平均温升跨越 1.5\textdegree{}C 或 2\textdegree{}C 的年份取样，因此不把情景名称等同于固定温升水平。
+
+\subsection{研究顺序与资料衔接}
+第一阶段使用 MIROC6 建立从 PDO 海温模态到夏季降水合成的分析流程，并扩展至历史十成员和未来四情景。第二阶段在 ACCESS-CM2 中分别重复海温、位相和降水分析，再加入频谱、500 hPa 位势高度和 850 hPa 风场，以解释降水结果的成员差异。两阶段均使用 ERSSTv4 与 GPCC 作为海温、降水参考，分别呈现结果。
+
+副高机制分析采用同一 ACCESS-CM2 成员、同一情景的海温、降水和风场配对。观测部分则采用 ERSSTv4、GPCC 与 ERA5/\allowbreak{}NCEP 的共同年份，保证比较的是同一时期的变化。
+
+\FloatBarrier
+\section{研究方法}
+\subsection{北太平洋 EOF 与 PDO 指数}
+截取 20\textdegree{}--60\textdegree{}N、110\textdegree{}--250\textdegree{}E 北太平洋月海温，逐格点线性去趋势并去除各月气候态，用纬度权重 \ensuremath{\sqrt{\cos\phi}} 进行 EOF 分析。第一主成分按单位方差缩放，第一模态作为本研究的 PDO 定义；统一符号，使 35\textdegree{}--45\textdegree{}N、160\textdegree{}--200\textdegree{}E 核心区在 PDO 正位相时为冷异常。图中的海温空间型采用对标准化 PC1 的回归/\allowbreak{}协方差表示，具有海温单位，不是无量纲 EOF 特征向量。EOF 使用 \citet{Dawson2016}的 eofs 工具计算。
+
+MIROC6 使用事先插值的规则网格资料。ACCESS 的原生海洋网格 tos 通过球面近邻距离加权插值到 2\textdegree{} 规则网格，降水插值到 GPCC 0.5\textdegree{} 网格。历史和每个未来情景分别去趋势、计算气候态和 EOF。此定义未另外减去全球平均海温，也不保证未来 EOF1 与历史 EOF1 始终代表同一个物理模态；若空间型变化很大，指数间的物理可比性需另行检验。
+
+\subsection{位相分类与降水合成}
+先对标准化月度 PC1 作 108 个月居中的滑动平均，再以各年 6--8 月（JJA）平滑指数的均值符号划分 PDO 正、负位相。历史期有 107 个可分类夏季（1904--2010），未来有 78 个（2019--2096）；首尾样本由实际滑动窗口及缺测处理决定。分类使用零阈值，并非开题方案中曾讨论的 \ensuremath{\pm}1 个标准差事件筛选。未平滑的月 PC1 用于后续频谱分析。
+
+观测月降水总量除以当月天数转成 mm/\allowbreak{}day；模式 pr 从 kg m\textsuperscript{-}\textsuperscript{2} s\textsuperscript{-}\textsuperscript{1} 转为相同单位。三个夏季月份等权平均，减去各自分析时段的夏季气候平均得到异常。因而结果是夏季平均降水率异常，并非夏季累计降水量。定义
+
+\begin{equation}
+D(x)=\overline{P'(x)\mid PDO+}-\overline{P'(x)\mid PDO-}.
+\end{equation}
+D 为正表示正 PDO 位相相对负位相更湿，并不表示未来平均降水增加。降水异常本身未做线性去趋势，未来时段中不同位相的年份分布仍可能混入强迫降水趋势。ACCESS 降水分析使用 GPCC 陆地掩膜；MIROC6 降水图使用 GPCC 有效覆盖掩膜，并按 Natural Earth 1:5000万 海岸线隐藏海洋填色。
+
+降水合成图中的白点表示逐格点 p<0.1，作为局地差异的参考；由于没有处理全部时空相关，不能直接代表整片区域的显著变化。
+
+\subsection{成员差异与未来变化}
+历史成员分别计算海温型和降水合成差 D，以成员间样本方差（分母 n\ensuremath{-}1）描述空间离散程度。逐成员场用于展示响应分布，方差场用于描述其不确定性。历史降水合成型与观测比较，未来变化则按同一成员与其自身历史结果比较。
+
+历史 PDO 型的空间相关采用面积加权；历史降水及未来场的空间相关为共同有效格点上的未加权 Pearson 相关。本文在表中分别注明，避免混用指标。未来变化按同一成员计算
+
+\begin{equation}
+\Delta D_{s,m}(x)=D_{s,m}(x)-D_{hist,m}(x),
+\end{equation}
+其中 s 表示情景、m 表示成员。ACCESS-CM2 分别计算 SSP245 相对历史和 SSP585 相对历史的合成差变化，使用同一成员作配对。
+
+\subsection{PDO 功率谱}
+借鉴 \citet{Veiga2020}的谱分析思路，对未作九年平滑的标准化月度 PC1 计算功率谱，并用五点 Daniell 平滑减少谱线起伏。以 AR(1) 红噪声为背景，参考 \citet{Gilman1963}的方法，在 2 年至记录长度三分之一的周期范围内寻找主要谱峰，报告其周期和邻近频带的方差占比。
+
+图中的``cycle energy''指峰带方差或其占比，不是物理能量。由于各序列已标准化、所选峰带也不同，本文用它比较时间结构，不据此判断 PDO 的绝对振幅。
+
+\subsection{500 hPa 副高轮廓}
+沿用历史和未来降水合成所用的 PDO 年份，分别合成 JJA 500 hPa 位势高度。参考 \citet{Dong2016}的轮廓诊断，先画固定 5870 gpm 等值线；本项目保留全部 ENSO 状态，与该论文的非 ENSO 年筛选不同。CMIP6 zg 已是高度、单位 m，不能再除以重力加速度。
+
+为比较平均态明显不同的场，现行分析还使用等面积阈值：先计算 NCEP 1948--2014 年气候态在 10\textdegree{}--40\textdegree{}N、110\textdegree{}--180\textdegree{}E 内高于 5870 gpm 的余弦纬度加权面积比例（0.31766），再在各成员、各试验自身气候态中选择达到相同比例的阈值 Tm。每个数据集的正负位相共用其 Tm。该方法是气候态面积匹配，不是把模式高度统一加上一个常数。
+
+西界定义为 10\textdegree{}--40\textdegree{}N、100\textdegree{}--180\textdegree{}E 内高度达到阈值的最西格点经度；没有符合格点则记为空。它是离散格点指标，未筛选连通的副高主体，也不是等值线上精确插值的西脊点。等面积方法可帮助比较相对形态，但按定义已固定气候态包围面积，不能再用它证明副高平均面积增加。
+
+\subsection{850 hPa 流函数副高指数}
+参考 \citet{Yang2022}，由全球 850 hPa 风场计算旋转分量和流函数，再在 10\textdegree{}--40\textdegree{}N、110\textdegree{}--180\textdegree{}E 区域对夏季流函数进行 \ensuremath{\sqrt{\cos\phi}} 加权 EOF。用 15\textdegree{}--25\textdegree{}N、120\textdegree{}--150\textdegree{}E 区域的流函数约束指数方向，使较大值对应较强的副高环流。
+
+ERA5/\allowbreak{}NCEP 在 1979--2020 年的 JJA 序列上去除线性趋势。ACCESS 对各情景拼接的 1900--2100 年资料逐月作二次去趋势，之后计算 JJA 和全时段 EOF，并以 1900--2014 年均值、标准差固定标准化：
+
+\begin{equation}
+I(t)=\frac{PC1(t)-\overline{PC1}_{1900-2014}}{s_{1900-2014}},\qquad I>1.5\ \text{为强事件}.
+\end{equation}
+历史为 115 年、未来为 86 年，因此同时比较标准差、强事件次数及其占比。缺测风场先作空间延拓以完成全球计算；各情景分别拟合 EOF，并采用各自历史段统一标准化，两个情景共享的历史部分不作为独立样本。
+
+\FloatBarrier
+\section{MIROC6 初步研究：历史集合与未来情景}
+\subsection{从单成员流程到多成员比较}
+研究首先以 MIROC6 r10i1p1f1 建立海温 EOF、PDO 位相分类及降水合成流程，再扩展到历史十成员。以下按历史和未来两部分，依次展示空间型、时间序列及降水合成差；ERSSTv4/\allowbreak{}GPCC 观测面板用于历史参考。
+
+\subsection{十成员历史结果与观测对照}
+历史十成员的 EOF1 方差贡献为 24.6\%--29.0\%，ERSSTv4 为约 20.5\%。多数成员保留北太平洋中部冷异常与东部、北侧暖异常相对配置的大尺度结构，但冷中心位置和幅度存在差异（图 1）。方差贡献描述本数据集内第一模态的重要程度，数值较高本身不等于观测模拟技巧较好。
+
+图 2 同时展示月度 PC1 和九年滑动平均。成员间位相持续时间及转换年份不同，意味着相同的位相分类规则会选出不同的降水样本。自由运行历史试验不要求模拟的 PDO 峰值与观测逐年同步，不能把峰值是否同年出现当作预测技巧。各序列分别标准化，图中 PC1 幅度也不能直接比较海温异常的绝对强弱。
+
+降水合成差的成员分歧明显大于海温空间型的视觉差异，相同区域可在不同成员中出现相反异常（图 3）。观测呈现具有区域差异的雨带配置，不能简化为整个南方同号增湿。十成员的方差面板揭示了合成差对成员选择的敏感性，观测面板则用于比较实际空间分布，两者承担不同的诊断作用。
+
+例如，r1 有 44/\allowbreak{}63 个正/\allowbreak{}负位相夏季，r5 为 68/\allowbreak{}39，r10 为 62/\allowbreak{}45。不同的位相样本和成员背景共同影响降水合成，因此需要把多个成员放在一起比较。
+
+\subsection{四情景的三成员结果}
+根据历史降水合成图与观测的比较，我们选取 r1、r5、r9，重点参考``南北偏旱、中部偏涝''的旱涝配置及其相对位置。随后对 SSP126、SSP245、SSP370、SSP585 四个情景重新计算海温和降水。这三个成员用于跟踪所选历史格局在未来的变化，仍不能代表完整十成员的未来分布。图 4 中 EOF1 方差贡献约为 21.2\%--32.0\%；由于各情景分别计算 EOF1，跨情景比较时还需区分空间模态变化和同一模态的强弱变化。
+
+图 5 给出与图 4 一一对应的 PC1，黑线决定后续正、负位相年份的分类。不同情景和成员的位相演变差异应与图 6 的降水分布共同解读；逐序列标准化后的 PC1 不能单独用于判断未来 PDO 的绝对振幅是否增强。
+
+图 6 展示各组合自身的正减负位相降水合成差，依据各自 PDO 位相年份和 2015--2100 年降水气候态计算，用于比较未来旱涝配置，不是未来减历史的变化量。
+
+\subsection{阶段结果与研究转向}
+MIROC6 的海温型具有相近的大尺度结构，但降水合成差在成员之间差异较大，未来四情景也未呈现统一方向。因此，我们转向 ACCESS-CM2，继续比较历史降水、未来成员差异及相关环流，看看这一问题是否在另一模式中同样存在。
+
+\FloatBarrier
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.77\textheight,keepaspectratio]{figures/figure01.png}
+\caption[MIROC6 十成员与观测历史 PDO 空间型及成员方差]{\textbf{MIROC6 十成员与观测历史 PDO 空间型及成员方差}。1900--2014 年；r1--r10 与 ERSSTv4。填色为 SST 对标准化 PC1 的回归/\allowbreak{}协方差型，单位 \textdegree{}C；观测与成员共用色标。Spread 为十个模式成员的样本方差（ddof=1），单位 \textdegree{}C\textsuperscript{2}，使用单独色标；观测不参与方差计算。标题标出各数据集的 EOF1 方差贡献。}\label{fig:1}
+\end{figure}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.77\textheight,keepaspectratio]{figures/figure02.png}
+\caption[MIROC6 十成员与观测历史 PDO 时间序列]{\textbf{MIROC6 十成员与观测历史 PDO 时间序列}。1900--2014 年；前十个面板为 r1--r10，末行左侧为 ERSSTv4 观测。红、蓝填色为标准化月度 PC1 的正、负值，黑线为 108 个月居中滑动平均。观测与成员采用相同的子图宽高、标题样式、坐标范围、单位及图例。}\label{fig:2}
+\end{figure}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.77\textheight,keepaspectratio]{figures/figure03.png}
+\caption[MIROC6 十成员与观测历史降水合成差及成员方差]{\textbf{MIROC6 十成员与观测历史降水合成差及成员方差}。1900--2014 年；r1--r10，观测采用 ERSSTv4 的 PDO 位相及 GPCC 降水。填色为 JJA 降水异常的正 PDO 位相减负位相，单位 mm/\allowbreak{}day；Spread 为十成员样本方差，单位 (mm/\allowbreak{}day)\textsuperscript{2}，观测不参与计算。仅显示 GPCC 有效陆地区域，海洋填色按 Natural Earth 1:5000万 海岸线遮去。}\label{fig:3}
+\end{figure}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.77\textheight,keepaspectratio]{figures/figure04.png}
+\caption[MIROC6 四情景三成员未来 PDO 空间型]{\textbf{MIROC6 四情景三成员未来 PDO 空间型}。2015--2100 年；四行分别为 SSP126、SSP245、SSP370、SSP585，三列为 r1、r5、r9。填色为 SST 对各组合标准化 PC1 的回归/\allowbreak{}协方差型，单位 \textdegree{}C；标题标出 EOF1 方差贡献。}\label{fig:4}
+\end{figure}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.77\textheight,keepaspectratio]{figures/figure05.png}
+\caption[MIROC6 四情景三成员未来 PDO 时间序列]{\textbf{MIROC6 四情景三成员未来 PDO 时间序列}。2015--2100 年；情景与成员排列同图 4。红、蓝填色为月度标准化 PC1，黑线为 108 个月居中滑动平均；平滑边界处不参与位相分类。}\label{fig:5}
+\end{figure}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.77\textheight,keepaspectratio]{figures/figure06.png}
+\caption[MIROC6 四情景三成员正减负位相降水合成差]{\textbf{MIROC6 四情景三成员正减负位相降水合成差}。2015--2100 年；情景与成员排列同图 4，单位 mm/\allowbreak{}day。仅显示陆地，使用 GPCC 有效覆盖掩膜并沿 Natural Earth 1:5000万 海岸线隐藏海洋填色。D>0 表示正 PDO 位相相对负位相更湿，不表示未来平均降水相对历史增加。}\label{fig:6}
+\end{figure}
+\FloatBarrier
+\clearpage
+\FloatBarrier
+\section{ACCESS-CM2 后续研究：历史表现与未来变化}
+在 MIROC6 初步研究的基础上，ACCESS-CM2 分析沿用北太平洋 EOF1、九年平滑 PDO 位相和 JJA 降水合成框架。以下先呈现五成员海温与降水结果，再在后续章节讨论时间尺度及副高环流，以检验降水分歧是否伴随可识别的环流联系。
+
+\subsection{PDO 型、时间演变与降水型}
+ACCESS 历史五成员 PDO 型与观测的相似程度差异很大。r1、r2、r3、r5 的面积加权空间相关为 0.760--0.844，r4 仅为 0.205（图 7）。r4 的首模态在黑潮延伸附近表现出更强的局地结构，提示固定选取 EOF1 可能在个别成员中纳入与典型 PDO 不同的主导变化。本文保留既定 EOF1 规则，没有根据观测相关高低事后切换模态。
+
+图 8 给出同一海温分析得到的 PDO 时间序列，并展示用于降水分类的九年平滑信号。各成员具有不同的位相年份，不能要求其与观测同步，也不能把成员之间的年份差异视为海温空间型技巧的直接度量。
+
+\begin{table}[htbp]
+\centering
+\caption{ACCESS-CM2 历史海温及降水表现}
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\linewidth}{>{\hsize=0.6019\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=0.8796\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=1.2963\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=0.8333\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=1.3889\hsize\linewidth=\hsize\raggedright\arraybackslash}X}
+\toprule
+\textbf{历史成员} & \textbf{EOF1 方差贡献（\%）} & \textbf{PDO 型与观测相关，面积加权} & \textbf{正/\allowbreak{}负位相夏季数} & \textbf{降水 D 与观测相关，未加权} \\
+\midrule
+r1 & 17.0 & 0.844 & 62/\allowbreak{}45 & \ensuremath{-}0.170 \\
+r2 & 16.1 & 0.764 & 57/\allowbreak{}50 & \ensuremath{-}0.055 \\
+r3 & 21.2 & 0.760 & 54/\allowbreak{}53 & 0.204 \\
+r4 & 17.3 & 0.205 & 55/\allowbreak{}52 & \ensuremath{-}0.228 \\
+r5 & 19.1 & 0.842 & 50/\allowbreak{}57 & 0.120 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+观测 EOF1 贡献为 20.5\%，正/\allowbreak{}负位相为 53/\allowbreak{}54 个夏季。r1 和 r5 的海温型相关均超过 0.84，降水相关却分别只有 \ensuremath{-}0.170 和 0.120，说明海温型较接近观测，并不保证降水分布也接近。表中降水相关在模式和观测共同有效的陆地格点上计算。
+
+结合图 9 中各成员与观测的旱涝分布，我们以``南北偏旱、中部偏涝''的配置为参考，选定 r1、r2、r5 作为后续副高及水汽分析的成员。这一目视选择关注区域格局；图中的湿异常中心仍有偏南等差异，表中全区域相关也不支持将它们称为统计意义上的最优成员。以下先保留五成员未来结果作整体比较，再围绕所选三个成员分析环流联系。
+
+\subsection{未来模态可比性与降水变化}
+未来 EOF1 型在部分成员中发生较大变化。SSP585 的 r3、r4 与观测的未加权空间相关分别为 \ensuremath{-}0.402、\ensuremath{-}0.303（图 10）。由于已固定核心区域符号，不能仅归因于 EOF 的任意正负号，但也不能直接命名为 PDO 反转：首先需要检验未来 EOF1 是否仍对应历史 PDO，而非其他模态成为第一模态。
+
+图 11 给出对应的时间演变及低频位相。未来有效分类窗口为 2019--2096 年，共 78 个夏季；正、负样本数随成员和情景变化。标准化 PC1 及其平滑序列描述位相与时间尺度，不能单独证明物理振幅增减。
+
+\begin{table}[htbp]
+\centering
+\caption{ACCESS-CM2 未来海温与降水合成差}
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\linewidth}{>{\hsize=0.6500\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=0.6000\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=0.9000\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=1.3000\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=0.9000\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=1.6500\hsize\linewidth=\hsize\raggedright\arraybackslash}X}
+\toprule
+\textbf{情景} & \textbf{成员} & \textbf{EOF1 方差贡献（\%）} & \textbf{PDO 型与观测相关，未加权} & \textbf{正/\allowbreak{}负夏季数} & \textbf{未来 D 与自身历史 D 的空间相关} \\
+\midrule
+SSP245 & r1 & 15.79 & 0.696 & 38/\allowbreak{}40 & \ensuremath{-}0.089 \\
+SSP245 & r2 & 15.05 & 0.418 & 41/\allowbreak{}37 & \ensuremath{-}0.086 \\
+SSP245 & r3 & 18.53 & 0.611 & 36/\allowbreak{}42 & 0.234 \\
+SSP245 & r4 & 16.47 & 0.511 & 39/\allowbreak{}39 & \ensuremath{-}0.126 \\
+SSP245 & r5 & 15.46 & 0.557 & 40/\allowbreak{}38 & 0.131 \\
+SSP585 & r1 & 16.35 & 0.423 & 30/\allowbreak{}48 & 0.333 \\
+SSP585 & r2 & 17.99 & 0.734 & 45/\allowbreak{}33 & \ensuremath{-}0.346 \\
+SSP585 & r3 & 18.06 & \ensuremath{-}0.402 & 50/\allowbreak{}28 & 0.153 \\
+SSP585 & r4 & 18.96 & \ensuremath{-}0.303 & 45/\allowbreak{}33 & \ensuremath{-}0.124 \\
+SSP585 & r5 & 19.33 & 0.453 & 30/\allowbreak{}48 & 0.191 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+表末列比较同一成员未来与历史降水合成差，在共同有效陆地格点上计算空间相关。SSP245 为 \ensuremath{-}0.126--0.234，SSP585 为 \ensuremath{-}0.346--0.333，表明历史的降水配置难以直接外推到未来。
+
+图 12 中各成员没有统一的降水异常配置；图 13 扣除各自历史合成差后，变化仍因地区和成员而异。就这些结果而言，全球变暖下的 PDO 相关降水还不能概括为一致增强或减弱。
+
+\FloatBarrier
+\FloatBarrier
+\begin{landscape}
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=0.70\textwidth,keepaspectratio]{figures/figure07.png}
+\caption[ACCESS-CM2 五成员与观测 PDO 空间型]{\textbf{ACCESS-CM2 五成员与观测 PDO 空间型}。1900--2014 年；r1--r5 与 ERSSTv4。展示海温回归型、EOF1 方差贡献及与观测的空间相关。数据来自 ACCESS 海温/\allowbreak{}降水五成员资料，采用现行 EOF1 和线性去趋势流程。}\label{fig:7}
+\end{figure}
+\end{landscape}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.77\textheight,keepaspectratio]{figures/figure08.png}
+\caption[ACCESS-CM2 与观测历史 PDO 时间序列]{\textbf{ACCESS-CM2 与观测历史 PDO 时间序列}。1900--2014 年；r1--r5 与 ERSSTv4。展示标准化月度 PC1 及 108 个月居中滑动平均。依据平滑指数的 JJA 均值正负，将 1904--2010 年的 107 个有效夏季分类。}\label{fig:8}
+\end{figure}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.77\textheight,keepaspectratio]{figures/figure09.png}
+\caption[ACCESS-CM2 五成员与观测历史降水合成差]{\textbf{ACCESS-CM2 五成员与观测历史降水合成差}。1900--2014 年；历史 r1--r5 及 ERSSTv4/\allowbreak{}GPCC 观测对照。正 PDO 位相减负位相的 JJA 降水异常，单位 mm/\allowbreak{}day；仅陆地。白点若存在，为逐格点 Welch p<0.1，未校正自相关与多重比较。}\label{fig:9}
+\end{figure}
+\FloatBarrier
+\begin{landscape}
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=0.70\textwidth,keepaspectratio]{figures/figure10.png}
+\caption[ACCESS-CM2 两情景五成员未来 PDO 空间型]{\textbf{ACCESS-CM2 两情景五成员未来 PDO 空间型}。2015--2100 年；SSP245、SSP585，r1--r5。各情景分别去趋势、计算气候态和 EOF1；空间相关使用共同有效格点的未加权 Pearson 相关，与历史表中的面积加权指标不同。}\label{fig:10}
+\end{figure}
+\end{landscape}
+\FloatBarrier
+\begin{landscape}
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=0.70\textwidth,keepaspectratio]{figures/figure11.png}
+\caption[ACCESS-CM2 两情景五成员未来 PDO 时间序列]{\textbf{ACCESS-CM2 两情景五成员未来 PDO 时间序列}。2015--2100 年；SSP245、SSP585，r1--r5。月度标准化 PC1 及九年居中滑动平均；每个面板使用该情景、该成员自身的 EOF1。}\label{fig:11}
+\end{figure}
+\end{landscape}
+\FloatBarrier
+\begin{landscape}
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=0.70\textwidth,keepaspectratio]{figures/figure12.png}
+\caption[ACCESS-CM2 两情景五成员未来降水合成差]{\textbf{ACCESS-CM2 两情景五成员未来降水合成差}。2015--2100 年；SSP245、SSP585，r1--r5。填色为各组合正减负位相 JJA 降水异常，单位 mm/\allowbreak{}day；仅陆地。白点若存在，为未校正自相关和多重比较的逐格点 p<0.1。}\label{fig:12}
+\end{figure}
+\end{landscape}
+\FloatBarrier
+\begin{landscape}
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=0.70\textwidth,keepaspectratio]{figures/figure13.png}
+\caption[ACCESS-CM2 未来相对历史的降水合成差变化]{\textbf{ACCESS-CM2 未来相对历史的降水合成差变化}。上排 SSP245，下排 SSP585；每排从左至右为 r1--r5。填色为各成员未来（2015--2100）正减负合成差减去自身历史（1900--2014）正减负合成差，单位 mm/\allowbreak{}day，十个面板共用色标。两个未来情景均与各自成员的历史合成差配对比较。}\label{fig:13}
+\end{figure}
+\end{landscape}
+\FloatBarrier
+\clearpage
+\FloatBarrier
+\section{ACCESS-CM2 延伸分析：PDO 的时间尺度}
+\subsection{时间尺度与位相持续性}
+为理解 ACCESS-CM2 降水合成的成员差异，本节进一步考察 PDO 的时间尺度。九年平滑后的位相分类取决于低频持续性；若不同成员的方差分布在不同频带，相同平滑窗口可能产生不同长度的正、负位相段。功率谱因此有助于解释合成样本的时间结构。
+
+\citet{Veiga2020}把空间结构、时间系数和功率谱放在一起分析。本项目借鉴这一思路，用 PDO 的 PC1 频谱补充说明不同成员的时间变化。
+
+\subsection{实际结果}
+\begin{table}[htbp]
+\centering
+\caption{PDO 主谱峰与峰带方差}
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\linewidth}{>{\hsize=0.6019\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=0.8796\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=1.2963\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=0.8333\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=1.3889\hsize\linewidth=\hsize\raggedright\arraybackslash}X}
+\toprule
+\textbf{序列} & \textbf{主谱峰周期（年）} & \textbf{所用逐频点阈值} & \textbf{积分频带对应周期（年）} & \textbf{峰带方差占比（\%）} \\
+\midrule
+ERSSTv4 & 28.75 & 95\% & 14.38--57.50 & 22.85 \\
+历史 r1 & 10.45 & 90\% & 9.58--14.38 & 17.54 \\
+历史 r2 & 38.33 & 95\% & 28.75--57.50 & 28.14 \\
+历史 r3 & 38.33 & 95\% & 28.75--57.50 & 37.91 \\
+历史 r4 & 38.33 & 95\% & 28.75--57.50 & 35.66 \\
+历史 r5 & 28.75 & 95\% & 16.43--57.50 & 40.61 \\
+SSP245 r2 & 28.67 & 仅超过背景 & 28.67--43.00 & 7.32 \\
+SSP245 r3 & 28.67 & 90\% & 21.50--43.00 & 18.93 \\
+SSP245 r5 & 2.21 & 95\% & 2.05--2.46 & 10.18 \\
+SSP585 r2 & 28.67 & 95\% & 28.67--43.00 & 16.67 \\
+SSP585 r3 & 28.67 & 仅超过背景 & 28.67--43.00 & 7.65 \\
+SSP585 r5 & 28.67 & 仅超过背景 & 17.20--43.00 & 14.00 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+``仅超过背景''不表示通过 90\% 显著性阈值。历史 r2--r4 的 38.33 年恰为 115 年记录的三分之一，未来多个序列的 28.67 年也恰为 86 年记录的三分之一，均落在搜索周期上界。它们可能受到记录长度、频率分辨率和搜索规则影响，不宜作为精确的固有振荡周期。
+
+共同成员 r2/\allowbreak{}r3/\allowbreak{}r5 的所选峰带方差占比均值在历史期为 35.55\%，SSP245 为 12.14\%，SSP585 为 12.77\%。这表明所选峰带在标准化总方差中的占比发生变化；由于各序列的峰带不同，且 SSP245 r5 主峰约为 2.21 年，不能直接解释为 PDO 年代际绝对振幅下降。频谱在本文中用于比较时间结构，而非定量归因降水变化。
+
+\FloatBarrier
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.77\textheight,keepaspectratio]{figures/figure14.png}
+\caption[观测与 ACCESS-CM2 历史 PDO 功率谱]{\textbf{观测与 ACCESS-CM2 历史 PDO 功率谱}。1900--2014 年；ERSSTv4 及历史 r1--r5。使用未经九年平滑的标准化月度 PC1。红噪声阈值是近似逐频点阈值，峰带随序列改变。模式资料来自现行 ACCESS EOF1/\allowbreak{}线性去趋势流程。}\label{fig:14}
+\end{figure}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.77\textheight,keepaspectratio]{figures/figure15.png}
+\caption[ACCESS-CM2 未来 PDO 功率谱]{\textbf{ACCESS-CM2 未来 PDO 功率谱}。2015--2100 年；SSP245、SSP585 的指定成员 r2、r3、r5。使用未经九年平滑的标准化月度 PC1；红噪声阈值是近似逐频点阈值，峰带随序列改变。资料来自现行 ACCESS EOF1/\allowbreak{}线性去趋势流程。}\label{fig:15}
+\end{figure}
+\FloatBarrier
+\clearpage
+\FloatBarrier
+\section{ACCESS-CM2 环流分析：PDO 位相下的副高位置}
+\subsection{从固定等高线到等面积轮廓}
+NCEP 正、负 PDO 位相的 5870 gpm 西界分别为 125\textdegree{}E 和 135\textdegree{}E，图上表现为正位相时轮廓偏西约 10\textdegree{}。这是位相合成的描述性结果。
+
+ACCESS-CM2 历史高度场的区域平均偏差约为 \ensuremath{-}20.9、\ensuremath{-}20.2、\ensuremath{-}16.7 gpm（r1/\allowbreak{}r2/\allowbreak{}r5）。固定 5870 gpm 时，部分历史成员没有轮廓，未来轮廓又接近诊断区西边界。因此改用等面积阈值，让各数据集气候态中包围的面积比例与观测一致，再比较相对位置和形态。
+
+\subsection{等面积阈值结果}
+\begin{table}[htbp]
+\centering
+\caption{等面积阈值及 PDO 位相对应的副高西界}
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\linewidth}{>{\hsize=0.6500\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=0.6000\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=0.9000\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=1.3000\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=0.9000\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=1.6500\hsize\linewidth=\hsize\raggedright\arraybackslash}X}
+\toprule
+\textbf{试验} & \textbf{成员} & \textbf{Tm（gpm）} & \textbf{正位相西界（\textdegree{}E）} & \textbf{负位相西界（\textdegree{}E）} & \textbf{正位相相对负位相} \\
+\midrule
+历史 & r1 & 5856.6 & 137.8 & 134.1 & 偏东 \\
+历史 & r2 & 5855.9 & 139.7 & 134.1 & 偏东 \\
+历史 & r5 & 5860.1 & 134.1 & 137.8 & 偏西 \\
+SSP245 & r1 & 5912.2 & 135.9 & 134.1 & 偏东 \\
+SSP245 & r2 & 5912.4 & 128.4 & 137.8 & 偏西 \\
+SSP245 & r5 & 5918.2 & 132.2 & 137.8 & 偏西 \\
+SSP585 & r1 & 5932.1 & 141.6 & 135.9 & 偏东 \\
+SSP585 & r2 & 5933.1 & 143.4 & 113.4 & 偏东 \\
+SSP585 & r5 & 5938.9 & 132.2 & 143.4 & 偏西 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+等面积轮廓提高了不同平均态之间的可比性，但 PDO 位相对应的西界变化仍有成员差异：历史 r1、r2 偏东，r5 偏西，未来也没有统一方向。SSP585 r2 约 30\textdegree{} 的差值可能涉及轮廓形状及最西格点所属区域变化；由于未筛选连通副高主体，不将其解释为整座副高的整体平移。这一结果促使研究进一步考察副高的年际环流变率。
+
+\FloatBarrier
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.77\textheight,keepaspectratio]{figures/figure16.png}
+\caption[等面积阈值副高位相轮廓总览]{\textbf{等面积阈值副高位相轮廓总览}。NCEP 1948--2014 年；ACCESS 历史 1900--2014 年，未来 2015--2100 年；r1、r2、r5。 模式使用各数据集自身气候态的等面积阈值 Tm；观测仍为 5870 gpm。此方法不是加一个常数的高度偏差订正。}\label{fig:16}
+\end{figure}
+\FloatBarrier
+\clearpage
+\FloatBarrier
+\section{ACCESS-CM2 环流与机制分析：副高变率、水汽及降水}
+\subsection{再分析中的副高指数}
+ERA5 流函数 EOF1 解释约 77.86\% 的区域夏季方差，EOF2 约为 9.12\%，PC1 与区域流函数平均的相关为 0.953。强事件出现在 1995、1998、2010、2020 年（图 17）。NCEP/\allowbreak{}NCAR 对照中 EOF1 约为 75.85\%，强事件为 1988、1998、2010、2020 年。两套资料的大尺度模态具有一致性，但阈值事件清单并不完全相同，说明临界事件识别对资料和处理方式有敏感性。
+
+\citet{Yang2022}讨论了增暖下副高变率的变化。本项目沿着这一思路，比较 ACCESS-CM2 三个成员在两种情景中的表现。
+
+\subsection{ACCESS-CM2 三成员、两情景结果}
+\begin{table}[htbp]
+\centering
+\caption{未来副高变率与强事件发生率}
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\linewidth}{>{\hsize=0.6500\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=0.6000\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=0.9000\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=1.3000\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=0.9000\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=1.6500\hsize\linewidth=\hsize\raggedright\arraybackslash}X}
+\toprule
+\textbf{情景} & \textbf{成员} & \textbf{EOF1 贡献（\%）} & \textbf{未来标准差变化} & \textbf{历史/\allowbreak{}未来强事件次数} & \textbf{历史/\allowbreak{}未来强事件发生率} \\
+\midrule
+SSP245 & r1 & 76.02 & +19.98\% & 5/\allowbreak{}12 & 4.35\%/\allowbreak{}13.95\% \\
+SSP245 & r2 & 73.15 & +2.41\% & 8/\allowbreak{}8 & 6.96\%/\allowbreak{}9.30\% \\
+SSP245 & r5 & 72.50 & +4.39\% & 9/\allowbreak{}10 & 7.83\%/\allowbreak{}11.63\% \\
+SSP585 & r1 & 74.30 & +16.65\% & 5/\allowbreak{}11 & 4.35\%/\allowbreak{}12.79\% \\
+SSP585 & r2 & 73.55 & +15.83\% & 9/\allowbreak{}10 & 7.83\%/\allowbreak{}11.63\% \\
+SSP585 & r5 & 74.82 & +27.34\% & 9/\allowbreak{}12 & 7.83\%/\allowbreak{}13.95\% \\
+\bottomrule
+\end{tabularx}
+\end{table}
+六组年度指数见附录图 23。六组结果的未来标准差及强事件发生率均高于历史值。其中 SSP245 r2 的事件次数同为 8 次，但未来窗口较短，因此发生率仍增加。与降水位相合成相比，副高流函数指数呈现更一致的样本内变化方向。不过，r1 在 SSP245 下的标准差增幅大于 SSP585，说明幅度并不对所有成员都随情景强迫单调增加。
+
+两种缺测风场填补方法得到的指数几乎一致，六组强事件年份也相同，说明这一预处理选择对当前结果影响较小。
+
+六组结果来自一个模式的三个成员，部分历史资料相同；它们描述副高整体的年际波动，不能直接换算为 PDO 对降水影响的增幅。
+
+\subsection{如何理解未来增幅}
+六组副高标准差的估计值都上升，但较明确的增加集中在 SSP585 r5；强事件发生率的增加则在两个情景的 r1 中更清楚。其余组合仍有较大不确定性，因此这里将同向增加作为未来环流变化的线索，详细范围见附录图 25。
+
+\subsection{资料配对与分析方法}
+机制分析沿用上述副高指数。观测主窗口为 ERSSTv4、GPCC 与 ERA5 共同覆盖的 1979--2014 年，共 36 个夏季；另用同期 NCEP 和 1948--2014 年 NCEP 作对照，比较结果是否依赖资料和时段。
+
+模式部分采用 ACCESS-CM2 r1、r2、r5 的历史及 SSP245、SSP585，各成员的海温、降水和副高一一配对。历史副高采用与 SSP245 拼接计算的历史段；未来 PDO 则沿用各情景的 EOF1。
+
+使用未作九年平滑的 JJA PDO，与当年副高和降水配对；各序列在共同年份内去趋势并标准化。为减少 ENSO 的影响，回归中加入前冬和同期夏季 Niño3.4，均由对应资料的赤道太平洋海温计算。
+
+固定陆地降水框为长江区域 27\textdegree{}--33\textdegree{}N、110\textdegree{}--122\textdegree{}E，华南 20\textdegree{}--27\textdegree{}N、105\textdegree{}--120\textdegree{}E，华北 33\textdegree{}--40\textdegree{}N、110\textdegree{}--120\textdegree{}E；这些是地理诊断框而非严格水文流域边界。采用 GPCC 0.5\textdegree{} 陆地掩膜及纬度面积权重，模型降水插值到同一网格，保留全部 2,591 个陆地格点，海洋不参与降水统计和绘图。
+
+统计处理中考虑相邻年份的连续性，并对多次比较作统一校正，方法参考 \citet{Newey1987}及 \citet{Benjamini1995}。图中的 95\% 区间由连续年份分块抽样估计，用来表示结果的不确定范围。
+
+\subsection{PDO 与副高的直接联系}
+\begin{table}[htbp]
+\centering
+\caption{控制 ENSO 后的 PDO--副高偏相关}
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\linewidth}{>{\hsize=1.0000\hsize\linewidth=\hsize\raggedright\arraybackslash}X>{\hsize=1.0000\hsize\linewidth=\hsize\raggedright\arraybackslash}X}
+\toprule
+\textbf{资料与时段} & \textbf{控制 ENSO 后偏相关} \\
+\midrule
+ERA5，1979--2014 & \ensuremath{-}0.161 \\
+NCEP，1979--2014 & \ensuremath{-}0.096 \\
+NCEP，1948--2014 & \ensuremath{-}0.314 \\
+ACCESS 历史 r1 & 0.114 \\
+ACCESS 历史 r2 & 0.218 \\
+ACCESS 历史 r5 & \ensuremath{-}0.062 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+近期观测的 PDO--副高联系较弱，长 NCEP 为负；ACCESS 历史 r2 为弱正联系，r1、r5 则不一致。六组未来偏相关为 \ensuremath{-}0.225--0.212，也没有共同方向，因此不能把 PDO 对副高的作用写成所有时期和成员都适用的固定关系。
+
+ERA5 副高与前冬 Niño3.4 的条件相关为 0.592，与同期 Niño3.4 为 \ensuremath{-}0.703，说明 ENSO 背景对理解副高变化很重要。这与 \citet{Yang2022}、\citet{Xie2016}讨论的前冬 ENSO 遗留影响及海盆间联系相呼应；控制 ENSO 后得到的 PDO 系数，只反映排除这部分共同变化后的联系。
+
+\subsection{副高、水汽和陆地降水的下游证据}
+控制 PDO 和前冬、同期 ENSO 后，ERA5 副高--长江降水偏相关为 \textbf{0.397}；同期 NCEP 为 0.303，长 NCEP 为 0.165。长江区域的正联系在近期 ERA5 中更清楚，华南、华北及较早时段的结果较弱，区域对比见附录图 24。
+
+ACCESS 三个历史成员及六个未来组合中，副高--长江降水偏相关\textbf{全部为正，范围 0.275--0.552}，均通过统一的显著性判断。这是本项目中更一致的模式结果：PDO--副高联系随成员改变，而副高与长江降水的联系保留了共同方向。九个组合来自同一模式的三个成员。
+
+副高较强时，西侧 15\textdegree{}--25\textdegree{}N、110\textdegree{}--125\textdegree{}E 的北向 850 hPa 水汽输送也较强。控制 PDO 与 ENSO 后，ERA5、同期 NCEP 和长 NCEP 的偏相关分别为 \textbf{0.550、0.530、0.558}。这一结果提示副高西侧的输送作用，但水汽是否在长江区域汇聚，还需看辐合。
+
+我们进一步用 NCEP 从地面至 300 hPa 的八层风场、比湿及地面气压计算水汽输送与辐合，排除地下层的影响。这一月平均诊断能表示主要环流输送，但不包含月内天气扰动、蒸发和储存项，因而不是完整的水分收支。
+
+ERA5 副高--长江辐合偏相关为 0.306，但不确定范围仍跨过零；同期和长期 NCEP 分别为 0.221、\ensuremath{-}0.087，这一环随资料和时段变化较大。辐合--长江降水则更一致：进一步控制副高、PDO 和 ENSO 后，三个组合的偏相关为 \textbf{0.539、0.565、0.564}。前两个组合使用相同的同期水汽和降水资料，只是副高控制量不同。
+
+\subsection{时间尺度与关系的稳定性}
+同时作九年平均后，长 NCEP 的 PDO--副高偏相关为 \ensuremath{-}0.767，近期 ERA5 和 NCEP 则为 0.373、0.309。长短时段的方向不同，且近期结果不确定性较大，说明低频关系不能简单代替年际关系。
+
+近期资料中的 PDO 提前信号还不稳定，加入 PDO 也未改善近期样本外拟合；长期结果有所不同。因此，本项目尚不能据此提出可靠的提前预测方法。
+
+把 PDO、副高和降水连接起来后，ERA5 的间接联系估计为 \ensuremath{-}0.072，不确定范围跨过零，其他资料和成员的方向也不统一。这与前面的结果一致：目前证据更集中在副高与降水这一环，而不是完整的 PDO--副高--降水因果链。
+
+\subsection{从立项设想到本项目的发现}
+立项书把 PDO、夏季风环流和中国东部旱涝格局连成了一张正负位相对照图。我们的计算把这张图进一步拆开：海温型相似的成员，降水型仍可能不同；而在 ACCESS-CM2 的 9 个历史或未来组合中，副高与长江降水的偏相关都为正，范围为 0.275--0.552。这个结果把研究重点从整幅降水图的差异，推进到了一个可以继续解释的区域和环流环节。
+
+水汽分析为这一联系补充了物理线索：副高与西侧北向低层输送的偏相关为 0.530--0.558，长江水汽辐合与降水的偏相关为 0.539--0.565。结合未来副高标准差增加 2.4\%--27.3\% 的六组点估计，我们得到的项目认识是：理解未来降水差异，需要同时看 PDO 位相、副高波动和水汽在何处汇聚。图 22 将这些结果与立项框架放在一起。
+
+这项工作的增量在于用同一套资料把模式比较、成员差异和水汽诊断接了起来，并找出了其中较一致的``副高--长江降水''联系。PDO 到副高的联系仍随成员、资料和时间尺度变化，副高到辐合的一环也较敏感，所以不能把整张结构图都画成已经证实的单向作用。500 hPa 轮廓反映位置，850 hPa 流函数指数反映年际环流变化；本项目用夏季降水表示东亚夏季风的水文响应，没有单独计算夏季风强度指数。
+
+以上分析在同一套年度资料上比较海温、环流与降水，具体资料来源集中列在资料附录。
+
+\FloatBarrier
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.77\textheight,keepaspectratio]{figures/figure17.png}
+\caption[ERA5 副高流函数 EOF 与强事件]{\textbf{ERA5 副高流函数 EOF 与强事件}。ERA5 0.25\textdegree{} 全球 850 hPa 月风，1979--2020 年，共 42 个夏季。 此指数衡量副高环流年际变率，与 500 hPa 轮廓位相合成诊断互为补充。强事件为历史基准标准化指数超过 1.5。}\label{fig:17}
+\end{figure}
+\FloatBarrier
+\begin{landscape}
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=0.70\textwidth,keepaspectratio]{figures/figure18.png}
+\caption[ACCESS-CM2 副高指数历史与未来的变率和强事件比较]{\textbf{ACCESS-CM2 副高指数历史与未来的变率和强事件比较}。ACCESS r1、r2、r5，SSP245/\allowbreak{}SSP585；1900--2100 年，历史标准化基准 1900--2014 年。 此指数衡量副高环流年际变率，与 500 hPa 轮廓位相合成诊断互为补充。强事件为历史基准标准化指数超过 1.5。}\label{fig:18}
+\end{figure}
+\end{landscape}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.77\textheight,keepaspectratio]{figures/figure19.pdf}
+\caption[PDO 与副高的直接联系]{\textbf{PDO 与副高的直接联系}。左、右分别为控制 ENSO 前后的结果；横线为 95\% 区间，实心点表示经多重比较校正后 q<0.05。}\label{fig:19}
+\end{figure}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.77\textheight,keepaspectratio]{figures/figure20.pdf}
+\caption[环流、水汽与陆地降水]{\textbf{环流、水汽与陆地降水}。1979--2014 年条件回归；左列为 PDO，右列为 ERA5 副高，控制量同本节方法。上排为 850 hPa 流函数和水汽输送，下排为陆地降水，黑点表示 q<0.05；棕框标出西侧输送区与长江区域。}\label{fig:20}
+\end{figure}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.77\textheight,keepaspectratio]{figures/figure21.pdf}
+\caption[分层水汽输送与辐合]{\textbf{分层水汽输送与辐合}。上排填色为辐合回归、箭头为积分输送，下排为区域条件相关及 95\% 区间。实心点沿用图 19 的校正标准，与横线表达的区间不是同一种判据。}\label{fig:21}
+\end{figure}
+\FloatBarrier
+\clearpage
+\FloatBarrier
+\section{综合讨论}
+\subsection{从 MIROC6 初步研究到 ACCESS-CM2 后续比较}
+MIROC6 首先显示，相近的 PDO 海温结构没有对应稳定一致的降水分布。这促成了 ACCESS-CM2 的后续比较，并再次发现海温型的相似度不能替代降水表现，单个成员也不足以代表整个模式。
+
+两种模式都需要结合成员差异理解未来降水。由于成员数、未来子集合及部分处理方式不同，当前比较还不能说明 ACCESS-CM2 整体优于 MIROC6，也没有定量分离内部变率和外部强迫各自的贡献。
+
+\subsection{时间尺度与环流诊断提供的解释}
+ACCESS-CM2 频谱分析说明，各成员的低频持续性和峰带方差不同，可能影响九年平滑后用于合成的位相年份。副高轮廓分析则揭示位置指标对背景平均态的敏感性，推动研究采用流函数 EOF1 进一步描述年际环流变率。
+
+未来副高变率点估计的同向增加，与 PDO 条件降水分布的成员分歧可以同时存在：前者描述整体环流波动，后者描述特定低频海温条件下的平均差。副高--长江降水的正联系及水汽诊断为下游过程提供了支持，但尚未量化未来降水方差中由副高变化贡献的比例，不能直接换算为降水风险增幅。
+
+\subsection{结论的适用范围}
+本项目的结果来自有限模式和成员，未来 EOF 又是分别计算的，后续可用统一空间型、更多成员和等长时段继续比较。副高的同向增幅也仍有不确定性，不能直接换算为未来降水风险。
+
+进一步的重点是 PDO 如何影响副高，以及副高变化如何转化为长江区域的水汽汇聚。这两处比``副高--长江降水''联系更不稳定，需要更多资料和针对性的模式试验来解释。
+
+\FloatBarrier
+\clearpage
+\section{结论}
+本项目从 MIROC6 的历史和未来降水图出发，在 ACCESS-CM2 中复核成员差异，最后把解释重点落到副高、水汽与长江降水。围绕开头的四个问题，我们得到以下结论。
+
+\begin{enumerate}[leftmargin=*,itemsep=0.7em]
+\item \textbf{0.205--0.844 的海温空间相关，对应的降水空间相关只有 \ensuremath{-}0.228--0.204。}这是 ACCESS-CM2 五个历史成员与观测比较的结果，也回应了最初在 MIROC6 中看到的现象：模拟出相似的 PDO 海温型，还不足以模拟好中国东部的旱涝分布。MIROC6 十成员的 EOF1 方差贡献集中在 24.6\%--29.0\%，降水异常中心却有较大差别。因此，我们按历史降水图与观测的旱涝配置选择 MIROC6 的 r1、r5、r9，以及 ACCESS-CM2 的 r1、r2、r5，而不只凭海温图选成员。
+\item \textbf{2.4\%--27.3\% 的副高标准差增幅，是六组未来比较中共同出现的变化方向。}MIROC6 和 ACCESS-CM2 的降水合成图都没有给出一致的增减趋势，但 ACCESS-CM2 三成员、两情景的副高波动均有所增大，强事件发生率也都上升。这表明，降水图上的分歧并不意味着环流没有共同变化，副高变率值得作为后续解释的重点。其中 SSP585 r5 的增加更明确，其余组合仍有较大不确定性；成员差异是否掩盖了某个确定的降水趋势，还不能从这些图中直接判断。
+\item \textbf{10.45--38.33 年的历史主谱峰范围，说明不同成员的 PDO 时间节奏并不相同。}观测主峰约为 28.75 年；未来多数所选主峰约为 28.67 年，SSP245 r5 则约为 2.21 年。用同一个九年平滑窗口划分位相，实际上会保留不同比例的低频变化，得到不同的正负位相持续时间和降水合成样本。频谱分析因此补充了``成员为什么会不同''的时间尺度线索，但这些谱峰不代表一个固定不变的 PDO 周期。
+\item \textbf{9/\allowbreak{}9 个 ACCESS-CM2 历史或未来组合中，副高与长江降水均呈正联系，偏相关为 0.275--0.552。}ERA5 也得到同方向结果，对应偏相关为 0.397。副高与西侧北向低层水汽输送的偏相关为 0.530--0.558，水汽辐合与长江降水为 0.539--0.565，进一步说明了为什么需要把环流和水汽过程纳入降水解释。相比只判断 PDO 与降水有没有关系，本项目把较一致的联系定位到了副高和长江降水这一环节。不过，PDO 经副高影响降水的完整因果链仍没有得到确认。
+\end{enumerate}
+\textbf{这项大创的主要收获，是从 MIROC6 中难以统一解释的降水差异出发，经 ACCESS-CM2 复核，把问题逐步缩小到副高波动、水汽输送与长江降水之间的联系。}我们没有得到一条适用于所有成员的``PDO 位相决定未来旱涝''的简单规律，但找到了比这条整体关系更一致、也更具体的环流解释环节。立项时的结构图由此有了数值依据，后续研究也可以更有针对性地检验 PDO 到副高这一仍不稳定的联系。
+
+\FloatBarrier
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.7\textheight,keepaspectratio]{figures/figure22.pdf}
+\caption[PDO 与东亚夏季风研究框架及主要发现]{\textbf{PDO 与东亚夏季风研究框架及主要发现}。上半部分依据立项书的 PDO--EASM 结构图重绘，展示正、负位相下的海温、环流和三极型旱涝设想；这里的夏季风强弱是立项假设，不是本项目新计算出的指标。下半部分标出本项目的数值结果：ERA5 窗口为 1979--2014 年，另外两组再分析分别为同期 NCEP 与 1948--2014 年 NCEP；ACCESS 的九个组合为 r1、r2、r5 的历史及两个未来情景。PDO--副高控制前冬与同期 ENSO，副高--降水和副高--输送控制 PDO 与两项 ENSO，辐合--降水另控制副高。绿色实线表示较一致的条件联系，虚线表示立项设想或仍较敏感的环节，箭头不代表因果关系已经证实。下方概括``MIROC6 发现\ensuremath{\rightarrow}ACCESS 复核\ensuremath{\rightarrow}机制定位''的研究过程。}\label{fig:22}
+\end{figure}
+\FloatBarrier
+\clearpage

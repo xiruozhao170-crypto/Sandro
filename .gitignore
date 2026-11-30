@@ -5,3 +5,11 @@ __pycache__/
 *.pyc
 pip_install.log
 ref_old/
+report_latex/*.aux
+report_latex/*.log
+report_latex/*.out
+report_latex/*.toc
+report_latex/*.xdv
+report_latex/*.synctex.gz
+report_latex/qa/
+report_latex/build_*_console.txt

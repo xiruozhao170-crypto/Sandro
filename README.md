@@ -1,5 +1,11 @@
 # Sandro: PDO–EASM 分析（ACCESS-CM2，按旧 MIROC6 流程重做）
 
+## 中英文 LaTeX 结项报告（2026-11-30）
+
+[中文 PDF](report_latex/report_zh.pdf) · [英文 PDF](report_latex/report_en.pdf) · [LaTeX 源码及编译说明](report_latex/README.md)
+
+两版采用 A4 单栏论文格式，含封面、摘要、目录、十节正文、25 幅图、7 张表、25 条参考文献及两个附录。作者按最新确认采用赵溪若、朱颜。正文保留 MIROC6 → ACCESS-CM2 → 副高与水汽解释的顺序；密集横向图使用整页横向 A4，结论结构图另制印刷版，原图保留。
+
 ## 完整研究报告（2026-11-23）
 
 [报告正文](docs/Report_2026-11-23.md) · [图像附录](docs/Report_figure_appendix_2026-11-23.md) · [数据批次及图像来源](docs/Report_data_provenance_2026-11-23.md)

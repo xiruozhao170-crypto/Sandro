@@ -1,0 +1,48 @@
+% Compile with XeLaTeX twice or: tectonic report_zh.tex
+\documentclass[UTF8,a4paper,12pt,fontset=fandol]{ctexart}
+\input{preamble}
+\hypersetup{pdftitle={全球变暖背景下 PDO 与东亚夏季降水关系的模拟及未来变化}}
+\begin{document}
+\begin{titlepage}
+\centering
+\vspace*{12mm}
+{\Large 南京大学\par}
+\vspace{6mm}
+{\large 大学生创新训练项目结项研究报告\par}
+\vspace{24mm}
+{\LARGE\bfseries 全球变暖背景下 PDO 与东亚夏季降水关系的模拟及未来变化\par}
+\vspace{8mm}
+{\large 从 MIROC6 多成员分析到 ACCESS-CM2\par 与西太平洋副热带高压诊断\par}
+\vspace{22mm}
+{\large 赵溪若\quad 231170006\par 朱颜\quad 231170059\par}
+\vspace{10mm}
+{指导教师：Sandro Miguel Ferreira Veiga\par}
+\vfill
+{南京大学\par 南京赫尔辛基大气与地球系统科学学院\par}
+\vspace{10mm}
+{2026 年 11 月\par}
+\end{titlepage}
+\pagenumbering{Roman}
+\begin{NoHyper}
+\section*{摘要}
+\input{abstract_zh}
+\end{NoHyper}
+\appendixnav{附录 A：补充图}{附录 B：资料与处理说明}
+\clearpage
+\begin{NoHyper}
+\tableofcontents
+\clearpage
+\pagenumbering{arabic}
+\input{content_zh}
+\FloatBarrier
+\clearpage
+\addcontentsline{toc}{section}{参考文献}
+{\small\setstretch{1.1}\input{references}}
+\end{NoHyper}
+\clearpage
+\appendix
+\hypertarget{appendixfigures}{}
+\begin{NoHyper}
+\input{appendix_zh}
+\end{NoHyper}
+\end{document}

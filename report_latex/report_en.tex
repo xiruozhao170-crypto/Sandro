@@ -1,0 +1,48 @@
+% Compile with XeLaTeX twice or: tectonic report_en.tex
+\documentclass[a4paper,12pt]{article}
+\input{preamble}
+\hypersetup{pdftitle={Simulated PDO–East Asian Summer Rainfall Relationships and Their Future Changes under Global Warming}}
+\begin{document}
+\begin{titlepage}
+\centering
+\vspace*{12mm}
+{\Large Nanjing University\par}
+\vspace{6mm}
+{\large Undergraduate Innovation Training Project\par Final Research Report\par}
+\vspace{20mm}
+{\LARGE\bfseries Simulated PDO–East Asian Summer Rainfall Relationships and Their Future Changes under Global Warming\par}
+\vspace{8mm}
+{\large From MIROC6 Ensembles to ACCESS-CM2\par and Western Pacific Subtropical High Diagnostics\par}
+\vspace{18mm}
+{\large Xiruo Zhao\quad 231170006\par Yan Zhu\quad 231170059\par}
+\vspace{10mm}
+{Supervisor: Sandro Miguel Ferreira Veiga\par}
+\vfill
+{Nanjing-Helsinki Institute in Atmospheric\par and Earth System Sciences\par Nanjing University\par}
+\vspace{10mm}
+{November 2026\par}
+\end{titlepage}
+\pagenumbering{Roman}
+\begin{NoHyper}
+\section*{Abstract}
+\input{abstract_en}
+\end{NoHyper}
+\appendixnav{Appendix A: Supplementary figures}{Appendix B: Data and processing}
+\clearpage
+\begin{NoHyper}
+\tableofcontents
+\clearpage
+\pagenumbering{arabic}
+\input{content_en}
+\FloatBarrier
+\clearpage
+\addcontentsline{toc}{section}{References}
+{\small\setstretch{1.1}\input{references}}
+\end{NoHyper}
+\clearpage
+\appendix
+\hypertarget{appendixfigures}{}
+\begin{NoHyper}
+\input{appendix_en}
+\end{NoHyper}
+\end{document}
