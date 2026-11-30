@@ -16,15 +16,16 @@ the total variance of PC1, = 1 for the normalized index).
 
 Series analysed
   historical (1900-2014): observed ERSSTv4 PC1 + ACCESS-CM2 r1-r5
-  future (2015-2100):     ssp245 and ssp585, the best-3 members of Task 3
+  future (2015-2100):     ssp245 and ssp585, rainfall-selected r1/r2/r5
 
 Figures:
   Task5_Figure1_Historical_PC1_Spectrum.png   2x3: obs + r1-r5
-  Task5_Figure2_Future_PC1_Spectrum.png       2x3: ssp245/ssp585 x best3
+  Task5_Figure2_Future_PC1_Spectrum.png       2x3: ssp245/ssp585 x r1/r2/r5
   Task5_Figure3_Cycle_Energy_Summary.png      dominant period + energy bars
 Outputs: results/task5_summary.json
 """
 import json
+import hashlib
 from pathlib import Path
 
 import numpy as np
@@ -175,6 +176,7 @@ def summary_figure(order, specs, groups, path):
                 color=[colors[groups[k]] for k in order])
         for yi, v in zip(y, vals):
             ax.text(v, yi, f" {v:.2f}", va="center", fontsize=9)
+        ax.set_xlim(0, max(vals) * 1.14)
         ax.set_xlabel(xlabel)
         ax.grid(axis="x", lw=0.3, ls="--", alpha=0.6)
     axes[0].set_yticks(y)
@@ -190,26 +192,36 @@ def summary_figure(order, specs, groups, path):
 
 
 def main():
-    best3 = json.loads((RES / "task3_summary.json").read_text())["best3"]
+    selected = json.loads((RES / "task3_summary.json").read_text())["best3"]
+    assert selected == ["r1", "r2", "r5"], "Future spectra must match the rainfall-selected WPSH/moisture members"
 
-    specs, groups = {}, {}
+    specs, groups, inputs = {}, {}, {}
+
+    def load_pc(path, start, end):
+        with xr.open_dataset(path) as ds:
+            pc = ds["pdo_pc"].load()
+            assert np.isfinite(pc.values).all()
+            assert pc.size == (end - start + 1) * 12
+            assert int(pc.time.dt.year[0]) == start and int(pc.time.dt.year[-1]) == end
+            months = pc.time.dt.year.values * 12 + pc.time.dt.month.values
+            assert np.all(np.diff(months) == 1), "Monthly PC1 must be continuous"
+        inputs[path.relative_to(REPO).as_posix()] = hashlib.sha256(path.read_bytes()).hexdigest()
+        return pc.values
 
     # historical: observations + all five members
     for tag, label in [("obs", "obs (ERSSTv4)")] + [(m, m) for m in MEMBERS]:
-        ds = xr.open_dataset(RES / f"task2_{tag}.nc")
-        specs[label] = analyze_pc(ds["pdo_pc"].values)
+        specs[label] = analyze_pc(load_pc(RES / f"task2_{tag}.nc", 1900, 2014))
         groups[label] = "obs" if tag == "obs" else "historical"
 
-    # future: the best-3 members per scenario (Task 4 outputs)
+    # Future members match the historical rainfall selection and WPSH analysis.
     for scen in SCENARIOS:
-        for m in best3:
-            ds = xr.open_dataset(RES / f"task4_{scen}_{m}.nc")
+        for m in selected:
             label = f"{scen} {m}"
-            specs[label] = analyze_pc(ds["pdo_pc"].values)
+            specs[label] = analyze_pc(load_pc(RES / f"task4_{scen}_{m}.nc", 2015, 2100))
             groups[label] = scen
 
     hist_labels = ["obs (ERSSTv4)"] + MEMBERS
-    fut_labels = [f"{scen} {m}" for scen in SCENARIOS for m in best3]
+    fut_labels = [f"{scen} {m}" for scen in SCENARIOS for m in selected]
 
     spectrum_figure(
         [(f"{l}   (r1={specs[l]['r1']:.2f})", specs[l]) for l in hist_labels],
@@ -222,7 +234,7 @@ def main():
         [(f"{l}   (r1={specs[l]['r1']:.2f})", specs[l]) for l in fut_labels],
         FIG / "Task5_Figure2_Future_PC1_Spectrum.png",
         "Power spectrum of the future PDO PC1 "
-        "(2015–2100, monthly, selected r2/r3/r5)\nblack: periodogram | red: AR1 "
+        f"(2015–2100, monthly, selected {'/'.join(selected)})\nblack: periodogram | red: AR1 "
         "red noise | gray: 90% (dashed) and 95% (solid) confidence levels")
 
     order = hist_labels + fut_labels
@@ -255,7 +267,23 @@ def main():
                 [specs[l]["energy_frac"] for l in keys])), 4),
         }
 
-    (RES / "task5_summary.json").write_text(json.dumps(summary, indent=2))
+    summary["_matched_member_means"] = {
+        group: {
+            "members": selected,
+            "cycle_energy_frac_of_variance": float(np.mean([
+                specs[m if group == "historical" else f"{group} {m}"]["energy_frac"]
+                for m in selected])),
+        } for group in ["historical"] + SCENARIOS
+    }
+    summary["_analysis"] = {
+        "historical_members": MEMBERS, "future_members": selected,
+        "scenarios": SCENARIOS, "historical_period": [1900, 2014],
+        "future_period": [2015, 2100],
+        "selection_basis": "Historical rainfall-pattern comparison with observations; shared with WPSH/moisture analysis",
+        "input_sha256": inputs,
+        "method": "Unsmoothed monthly PDO PC1; periodogram; five-point Daniell smoothing; AR1 red-noise background",
+    }
+    (RES / "task5_summary.json").write_text(json.dumps(summary, indent=2)+'\n')
     print("saved results/task5_summary.json")
 
 

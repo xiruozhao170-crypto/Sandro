@@ -99,7 +99,7 @@ python scripts/validate_task7_wpsh.py
   减全时段季节平均得异常（与旧 notebook 完全相同的定义）；正位相平均 − 负位相平均 = 合成差；
   模式降水统一插值到 **GPCC 0.5° 网格**（旧版 npy 的 "ec" 网格）。
 - Task 4 对**全部 5 个成员 r1–r5** 跑未来情景（不再选 best members）；
-  Task 5 的未来谱使用指定成员 r2/r3/r5。各成员降水合成差与观测的空间相关作为诊断输出，
+  Task 5 的未来谱统一使用历史降水比较选出的 r1/r2/r5。各成员降水合成差与观测的空间相关作为诊断输出，
   不再计算降水成员平均及与其相关的统计。
 - **降水只保留陆地**：模式降水插值到 GPCC 网格后套用 GPCC 陆地掩膜（GPCC 为站点资料，
   海洋格点恒为 NaN），所有降水图和空间相关都只含陆地格点，海洋在图上涂浅灰。
@@ -124,7 +124,7 @@ venv/bin/python scripts/regrid_tos.py            # tos 原生网格 -> 2°（15 
 venv/bin/python scripts/task1_pdo.py ersst       # Task 1 观测 PDO（access_r1..r5 同理）
 venv/bin/python scripts/task1_compare.py         # 成员 vs 观测：方差比例、空间型相关
 venv/bin/python scripts/task2_composite.py       # Task 2 观测 + 5 成员位相合成
-venv/bin/python scripts/task3_spread.py          # Task 3 spread（r2/r3/r5 供 Task 5 未来谱）
+venv/bin/python scripts/task3_spread.py          # Task 3 spread（r1/r2/r5 供 Task 5 未来谱）
 venv/bin/python scripts/task4_future.py          # Task 4 未来情景（ssp245/ssp585 × r1–r5）
 venv/bin/python scripts/task5_spectrum.py        # Task 5 PC1 傅立叶功率谱 / cycle+energy
 venv/bin/python scripts/extract_zg500.py <raw_zg.nc>  # zg 原始文件 -> 500 hPa 子集（逐个）
@@ -178,7 +178,7 @@ GPCC 网格插值、合成 + Welch t 检验）、`easm_plots.py`（三联图/时
   **r1 = −0.17、r2 = −0.06、r3 = 0.20、r4 = −0.23、r5 = 0.12**
   （这是按各自 PDO 位相合成后的空间型相关，不能仅用自由耦合模式与观测时间不同步解释其偏低）。
 - `Task3_Figure4_Positive_Negative_Rainfall_Spread.png`：正/负位相降水异常的跨成员方差。
-- **Task 4 使用全部成员 r1–r5；Task 5 未来谱成员 = r2, r3, r5（指定）**。
+- **Task 4 使用全部成员 r1–r5；Task 5 未来谱成员 = r1, r2, r5（与历史降水筛选和副高分析一致）**。
 
 ## Task 4（未来情景 ssp245 / ssp585，全部成员 r1–r5，2015–2100，方法与历史完全相同）
 
@@ -229,11 +229,11 @@ python scripts/validate_miroc6_report.py
 
 借鉴 [Veiga 等（2020）](https://doi.org/10.3390/atmos11010003) Figure 1 的谱诊断思路，对未经九年平滑的标准化月度 PC1 计算周期图、五点 Daniell 平滑、AR(1) 红噪声和近似逐频点 90%/95% 阈值。原论文研究 AMM，本项目未复现其海温—风场 MCA。
 
-历史使用 r1–r5，未来使用指定 r2/r3/r5。主峰搜索范围为 2 年至记录长度的三分之一；没有超过阈值的峰会回退到超过背景的峰，因此并非所有报告的周期都“显著”。所谓 energy 为所选峰带的统计方差，不是物理能量。
+历史使用 r1–r5，未来统一使用 r1/r2/r5。主峰搜索范围为 2 年至记录长度的三分之一；没有超过阈值的峰会回退到超过背景的峰，因此并非所有报告的周期都“显著”。所谓 energy 为所选峰带的统计方差，不是物理能量。
 
 [历史谱](figures/Task5_Figure1_Historical_PC1_Spectrum.png) · [未来谱](figures/Task5_Figure2_Future_PC1_Spectrum.png) · [汇总](figures/Task5_Figure3_Cycle_Energy_Summary.png) · [数值](results/task5_summary.json)
 
-观测主峰为 28.75 年。共同成员 r2/r3/r5 的所选峰带占比平均为历史 35.55%、SSP245 12.14%、SSP585 12.77%，但频带和记录长度不同，且 SSP245 r5 主峰为 2.21 年。这些数值不能作为 PDO 年代际变率“显著减弱”的检验；接近一年周期的尖峰成因也尚未单独验证。完整解释见报告第 6 节。
+观测主峰为 28.75 年。共同成员 r1/r2/r5 的所选峰带占比平均为历史 28.77%、SSP245 11.04%、SSP585 19.88%；未来 r1 在两个情景下的主峰分别为 17.20 年、14.33 年，SSP245 r5 为 2.21 年。由于频带和记录长度不同，这些数值不能作为 PDO 年代际变率“显著减弱”的检验；接近一年周期的尖峰成因也尚未单独验证。完整解释见报告第 6 节。
 
 ## Task 6（PDO 位相下的 500 hPa 副高轮廓）
 
@@ -271,7 +271,7 @@ python scripts/validate_miroc6_report.py
   因原 Task 5（SSP−观测气候态差）已整体删除（脚本、图、结果均已移除）。
 - 早期改动记录（后续已改为 SSP245−hist / SSP585−hist）：T4-7 曾改为逐成员 SSP585−SSP245（1×5）；新增 **T4-8** 逐成员 SSP585−obs
   合成差之差（1×5）；Task 4 改为**全部 5 个成员 r1–r5**（2×5 图版式），不再选 best members；
-  功率谱任务的未来谱暂仍用 r2/r3/r5。
+  当时功率谱任务的未来谱使用 r2/r3/r5，2026-11-30 已统一为 r1/r2/r5 并重新计算、出图。
 - 前轮改动：①同一幅图内的 colorbar 统一（`task1_pdo_members` 六面板共用一套色标、
   task2 三联图 (a)(b)(c) 共用一套色标）；②Task 4 与功率谱任务的成员曾改为指定 r2/r3/r5
   （此前按"vs 全体成员平均合成差相关"排名取 r5/r2/r4）。
@@ -284,7 +284,7 @@ python scripts/validate_miroc6_report.py
   重新核对后修正的三处出入：
   1. **Task 3 best3 选择标准**：改回旧标准"各成员合成差 vs 全体成员平均合成差的空间相关"
      （此前误用了与观测合成差的相关）→ best3 由 r3/r5/r2 改为 r5/r2/r4，Task 4 全部重算
-     （本轮已再次改为指定 r2/r3/r5，见"本轮改动"）；
+     （随后曾改为 r2/r3/r5；现已统一为历史降水比较选出的 r1/r2/r5）；
   2. **JJA 降水季节值**：改回旧定义"逐月总量÷当月天数→三个月平均"（此前是三个月总量÷92 天，
      数值差异极小但定义不同）；
   3. **位相零值**：负位相判据由 ≤0 改回旧代码的严格 <0（对结果无实际影响）。

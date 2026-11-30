@@ -102,11 +102,21 @@ def main():
     assert '![图 22 ' in conclusions
     assert main_text.index('## 4　MIROC6 初步研究') < main_text.index('## 5　ACCESS-CM2 后续研究')
     rendering = json.loads((ROOT/'results/report_presentation_validation_2026-11-29.json').read_text())
+    # The later member-selection revision recalculated spectra; the dated
+    # presentation-only audit remains an unchanged record of its own run.
+    spectra = json.loads((ROOT/'results/task5_recalculation_2026-11-30.json').read_text())
+    assert spectra['future_members'] == ['r1','r2','r5']
+    assert spectra['unchanged_common_results'] and spectra['method_unchanged']
+    assert hashlib.sha256((ROOT/'results/task5_summary.json').read_bytes()).hexdigest() == spectra['summary_sha256']
+    for path,digest in spectra['input_sha256'].items():
+        assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest() == digest
+    updated_figures = {item['path']: item for item in spectra['redrawn_figures']}
     assert rendering['numerical_inputs_unchanged'] and rendering['numerical_summaries_unchanged']
     for path,digest in rendering['numerical_inputs'].items():
         assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest() == digest
     assert len(rendering['redrawn_figures']) == 21
     for item in rendering['redrawn_figures']:
+        item = updated_figures.get(item['path'], item)
         assert item['no_internal_workflow_label']
         assert hashlib.sha256((ROOT/item['path']).read_bytes()).hexdigest() == item['sha256']
     assert list(map(int,re.findall(r'^!\[图 (\d+) ',main_text,re.M))) == list(range(1,23))

@@ -655,7 +655,7 @@
       ],
       "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
       "scope": "历史 1900—2014 年；未来 2015—2100 年。",
-      "note": "使用未经九年平滑的标准化月度 PC1。历史包含 r1–r5，未来只包含指定的 r2、r3、r5。红噪声阈值是近似逐频点阈值，峰带随序列改变。",
+      "note": "使用未经九年平滑的标准化月度 PC1。历史包含 r1–r5，未来只包含指定的 r1、r2、r5。红噪声阈值是近似逐频点阈值，峰带随序列改变。",
       "figure_label": "图 14",
       "location": "正文"
     },
@@ -664,14 +664,14 @@
       "title": "ACCESS-CM2 未来 PDO 功率谱",
       "repo_path": "figures/Task5_Figure2_Future_PC1_Spectrum.png",
       "source_file": "C:\\Users\\86133\\Sandro\\figures\\Task5_Figure2_Future_PC1_Spectrum.png",
-      "source_sha256": "87d6d35d1931e5af406bce979dcc2f0ca3d768691eff5ea01cb77f78e3ad9adc",
+      "source_sha256": "5793132b6baa279d880babffe0f6c23704c117fb90645f820a10eeafadaecd83",
       "image_size": [
         3179,
         1675
       ],
       "batch": "A：ACCESS 海温/降水五成员资料，现行 EOF1/线性去趋势流程",
       "scope": "历史 1900—2014 年；未来 2015—2100 年。",
-      "note": "使用未经九年平滑的标准化月度 PC1。历史包含 r1–r5，未来只包含指定的 r2、r3、r5。红噪声阈值是近似逐频点阈值，峰带随序列改变。",
+      "note": "使用未经九年平滑的标准化月度 PC1。历史包含 r1–r5，未来只包含指定的 r1、r2、r5。红噪声阈值是近似逐频点阈值，峰带随序列改变。",
       "figure_label": "图 15",
       "location": "正文"
     },

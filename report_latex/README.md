@@ -1,6 +1,6 @@
 # 中英文 LaTeX 结项报告
 
-以 2026-11-29 修订的报告为基础整理为论文格式，作者顺序按最新确认采用赵溪若、朱颜。封面包含学号，导师为 Sandro Miguel Ferreira Veiga；未填写项目编号。
+以修订后的报告为基础整理为论文格式，2026-11-30 按最新要求精简背景与资料章节，并将未来功率谱重算为 r1、r2、r5。作者顺序采用赵溪若、朱颜。封面包含学号，导师为 Sandro Miguel Ferreira Veiga；未填写项目编号。
 
 - `report_zh.tex`：中文入口文件；编译结果为 `report_zh.pdf`。
 - `report_en.tex`：英文入口文件；编译结果为 `report_en.pdf`。

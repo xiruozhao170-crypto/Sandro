@@ -6,8 +6,9 @@ Reads the per-member results of Task 2 (results/task2_<m>.nc) and computes
 the mean and variance of the PDO EOF1 pattern and the across-member
 variance of rainfall composites (diff and each phase). Rainfall maps stay
 member-specific; no across-member rainfall mean is computed or saved.
-The members used in the Task 5 future spectra are prescribed (r2, r3, r5;
-Task 4 runs all five members). The pattern correlations of each member's
+The members used in the Task 5 future spectra are r1, r2 and r5, selected
+by historical rainfall-pattern comparison with observations, matching
+the WPSH/moisture analysis (Task 4 retains all five members). The correlations of each member's
 composite difference with the observed composite are diagnostics only.
 
 Figures (mirroring the old MIROC6 outputs):
@@ -177,8 +178,8 @@ def figure4_phase_spread(rain, coords, path):
 def main():
     pdo_eofs, pcs, rain, counts, coords = stack_members()
 
-    # members for the Task 5 future spectra are prescribed, not ranked
-    best3 = ["r2", "r3", "r5"]
+    # Historical rainfall-pattern selection, shared with WPSH/moisture analysis.
+    best3 = ["r1", "r2", "r5"]
 
     # diagnostic only: correlation with the observed composite (same grid)
     obs = xr.open_dataset(RES / "task2_obs.nc")
@@ -209,7 +210,8 @@ def main():
                          FIG / "Task3_Figure4_Positive_Negative_Rainfall_Spread.png")
 
     summary = {"pattern_corr_vs_obs_composite": corrs_obs,
-               "best3": best3}
+               "best3": best3,
+               "selection_basis": "Historical rainfall-pattern comparison with observations; north/south dry and central wet configuration, shared with WPSH/moisture analysis"}
     (RES / "task3_summary.json").write_text(json.dumps(summary, indent=2))
     print("pattern corr vs obs composite (diagnostic):", corrs_obs)
     print("prescribed members for Task 5 future spectra:", best3)

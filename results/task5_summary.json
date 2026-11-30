@@ -71,6 +71,18 @@
     "cycle_energy_sigma2": 0.4198,
     "cycle_energy_frac_of_variance": 0.4061
   },
+  "ssp245 r1": {
+    "group": "ssp245",
+    "lag1_autocorr": 0.845,
+    "dominant_period_years": 17.2,
+    "significance": "90%",
+    "band_period_years": [
+      14.33,
+      43.0
+    ],
+    "cycle_energy_sigma2": 0.1551,
+    "cycle_energy_frac_of_variance": 0.1563
+  },
   "ssp245 r2": {
     "group": "ssp245",
     "lag1_autocorr": 0.854,
@@ -82,18 +94,6 @@
     ],
     "cycle_energy_sigma2": 0.0716,
     "cycle_energy_frac_of_variance": 0.0732
-  },
-  "ssp245 r3": {
-    "group": "ssp245",
-    "lag1_autocorr": 0.899,
-    "dominant_period_years": 28.67,
-    "significance": "90%",
-    "band_period_years": [
-      21.5,
-      43.0
-    ],
-    "cycle_energy_sigma2": 0.1896,
-    "cycle_energy_frac_of_variance": 0.1893
   },
   "ssp245 r5": {
     "group": "ssp245",
@@ -107,6 +107,18 @@
     "cycle_energy_sigma2": 0.1016,
     "cycle_energy_frac_of_variance": 0.1018
   },
+  "ssp585 r1": {
+    "group": "ssp585",
+    "lag1_autocorr": 0.865,
+    "dominant_period_years": 14.33,
+    "significance": "red noise",
+    "band_period_years": [
+      7.17,
+      21.5
+    ],
+    "cycle_energy_sigma2": 0.2929,
+    "cycle_energy_frac_of_variance": 0.2897
+  },
   "ssp585 r2": {
     "group": "ssp585",
     "lag1_autocorr": 0.899,
@@ -118,18 +130,6 @@
     ],
     "cycle_energy_sigma2": 0.151,
     "cycle_energy_frac_of_variance": 0.1667
-  },
-  "ssp585 r3": {
-    "group": "ssp585",
-    "lag1_autocorr": 0.864,
-    "dominant_period_years": 28.67,
-    "significance": "red noise",
-    "band_period_years": [
-      28.67,
-      43.0
-    ],
-    "cycle_energy_sigma2": 0.0723,
-    "cycle_energy_frac_of_variance": 0.0765
   },
   "ssp585 r5": {
     "group": "ssp585",
@@ -148,11 +148,79 @@
     "cycle_energy_frac_of_variance": 0.3197
   },
   "_mean_ssp245": {
-    "dominant_period_years": 19.85,
-    "cycle_energy_frac_of_variance": 0.1214
+    "dominant_period_years": 16.02,
+    "cycle_energy_frac_of_variance": 0.1104
   },
   "_mean_ssp585": {
-    "dominant_period_years": 28.67,
-    "cycle_energy_frac_of_variance": 0.1277
+    "dominant_period_years": 23.89,
+    "cycle_energy_frac_of_variance": 0.1988
+  },
+  "_matched_member_means": {
+    "historical": {
+      "members": [
+        "r1",
+        "r2",
+        "r5"
+      ],
+      "cycle_energy_frac_of_variance": 0.2876558383099079
+    },
+    "ssp245": {
+      "members": [
+        "r1",
+        "r2",
+        "r5"
+      ],
+      "cycle_energy_frac_of_variance": 0.11041985889905241
+    },
+    "ssp585": {
+      "members": [
+        "r1",
+        "r2",
+        "r5"
+      ],
+      "cycle_energy_frac_of_variance": 0.19878485400046397
+    }
+  },
+  "_analysis": {
+    "historical_members": [
+      "r1",
+      "r2",
+      "r3",
+      "r4",
+      "r5"
+    ],
+    "future_members": [
+      "r1",
+      "r2",
+      "r5"
+    ],
+    "scenarios": [
+      "ssp245",
+      "ssp585"
+    ],
+    "historical_period": [
+      1900,
+      2014
+    ],
+    "future_period": [
+      2015,
+      2100
+    ],
+    "selection_basis": "Historical rainfall-pattern comparison with observations; shared with WPSH/moisture analysis",
+    "input_sha256": {
+      "results/task2_obs.nc": "2e2f88e3d54e89a3b95f4d2498da4448cd6285d339699205a157fd56649fd053",
+      "results/task2_r1.nc": "1f5fd25ba2767a660bdcb001387edd460f78e1a5fa1b188d572d991a06c499b5",
+      "results/task2_r2.nc": "90b3d32ed3f5bdb0fc8e3666e1bb862ab5e3a232a95344f75a52cb7d4690a4ef",
+      "results/task2_r3.nc": "5e78dbc5d75a25087c2ac2e718c97c6aa97e3e692a500dad01cc0386939ade18",
+      "results/task2_r4.nc": "03aa3a7088d2bf54bcfbd6b4f6134507516e65b30f098ba6dc5312b66db5f763",
+      "results/task2_r5.nc": "ae612916eb543678877e185b5ee6aba9e80d8a0724baeb3d66ef618d0713b4c6",
+      "results/task4_ssp245_r1.nc": "6336d90f3a285ad32774a98339e1a2b22613406dbd23819b8bc12c301846a487",
+      "results/task4_ssp245_r2.nc": "335825a935d089ce3486f7f5cfffdb31f70ae31f6803dd54b2c46224d93acf64",
+      "results/task4_ssp245_r5.nc": "566e1b53395eabb02c06eaad563b8ccebd64ee897beab346aa3855132f968076",
+      "results/task4_ssp585_r1.nc": "f0487cf4fbd64a5566fa960c2523f964dddb045fc7ba260a9c662cb5e0e8d258",
+      "results/task4_ssp585_r2.nc": "319c6333700d23e740a067ad3cf578b3a04660cdab59b102b65ee83355ded2b9",
+      "results/task4_ssp585_r5.nc": "ae45f8a56a1348903d197f49091790d883ad24ec95eae0afbc85a27fd7c46439"
+    },
+    "method": "Unsmoothed monthly PDO PC1; periodogram; five-point Daniell smoothing; AR1 red-noise background"
   }
 }

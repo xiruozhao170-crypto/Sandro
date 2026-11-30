@@ -55,9 +55,10 @@ def main():
             assert np.isnan(spread[f'rain_{phase}_var'].values[~land]).all()
     report['rainfall_output_policy'] = 'Per-member composites and comparisons; member variance retained; rainfall member means and their diagnostics removed.'
     s5=json.loads((RES/'task5_summary.json').read_text())
-    report['task5_matched_members_peak_band_fraction']={g: float(np.mean([
-        s5[m if g=='historical' else f'{g} {m}']['cycle_energy_frac_of_variance']
-        for m in ['r2','r3','r5']])) for g in ['historical','ssp245','ssp585']}
+    report['task5_matched_members']=s5['_analysis']['future_members']
+    report['task5_matched_members_peak_band_fraction']={
+        g: s5['_matched_member_means'][g]['cycle_energy_frac_of_variance']
+        for g in ['historical','ssp245','ssp585']}
     report['task5_note']='Different peak bands and record lengths: descriptive fractions, not a fixed-band significance test.'
     # Independently reconstruct current equivalent thresholds from the earlier
     # committed annual height fields, whose raw inputs have a local manifest.

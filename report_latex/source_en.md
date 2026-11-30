@@ -18,7 +18,7 @@ Global warming changes background SST, atmospheric thermodynamic conditions and 
 
 The study proceeded in two stages. We first examined MIROC6 SST and rainfall. Because its rainfall composites did not show a robust, common direction of change, we then analysed ACCESS-CM2 to assess whether another model showed similar member differences and to investigate their temporal and circulation-related context.
 
-We address four questions. First, can MIROC6 and ACCESS-CM2 reproduce the PDO SST pattern and associated rainfall distribution? Second, do member differences obscure a common future response? Third, can power spectra help explain the time scales of PDO phases? Fourth, can the position and interannual variability of the WPSH provide a circulation-based explanation? Summer rainfall over eastern China and neighbouring areas represents the hydrological response associated with the East Asian summer monsoon; we do not calculate a separate, unified monsoon-intensity index.
+We address four questions. First, can MIROC6 and ACCESS-CM2 reproduce the PDO SST pattern and associated rainfall distribution? Second, do member differences obscure a common future response? Third, can power spectra help explain the time scales of PDO phases? Fourth, can the position and interannual variability of the WPSH provide a circulation-based explanation?
 
 ## 2 Data and study design
 
@@ -30,7 +30,7 @@ The WPSH-position analysis uses monthly 500 hPa geopotential height from NCEP/NC
 
 ### 2.2 Models, members and scenarios
 
-MIROC6 and ACCESS-CM2 are CMIP6 models. The initial MIROC6 analysis was followed by ACCESS-CM2 to examine member differences and extend the circulation diagnostics; we do not assume that ACCESS-CM2 necessarily simulates rainfall better. Model and scenario descriptions follow Tatebe et al. (2019), Bi et al. (2020), Eyring et al. (2016) and O'Neill et al. (2016).
+MIROC6 and ACCESS-CM2 are CMIP6 models. The initial MIROC6 analysis was followed by ACCESS-CM2 to examine member differences and extend the circulation diagnostics. Model and scenario descriptions follow Tatebe et al. (2019), Bi et al. (2020), Eyring et al. (2016) and O'Neill et al. (2016).
 
 |Analysis stage|Members|Experiments and periods|Main data and diagnostics|
 |---|---|---|---|
@@ -38,21 +38,13 @@ MIROC6 and ACCESS-CM2 are CMIP6 models. The initial MIROC6 analysis was followed
 |MIROC6 historical ensemble|r1–r10, all i1p1f1|Historical, 1900–2014|SST EOF, PC1, rainfall composites and ensemble variance|
 |MIROC6 future comparison|r1, r5, r9|SSP126, SSP245, SSP370, SSP585; 2015–2100|Three members per scenario|
 |ACCESS-CM2 SST and rainfall|r1–r5, all i1p1f1|Historical 1900–2014; SSP245/585 2015–2100|tos and pr|
-|ACCESS-CM2 spectra|Historical r1–r5; future r2, r3, r5|As above|Saved monthly PDO PC1|
+|ACCESS-CM2 spectra|Historical r1–r5; future r1, r2, r5|As above|Saved monthly PDO PC1|
 |ACCESS-CM2 WPSH position|r1, r2, r5|Historical and future periods as above|500 hPa zg|
 |ACCESS-CM2 WPSH variability|r1, r2, r5|Concatenated 1900–2100 record for each scenario|Global 850 hPa ua and va|
 
-Member selection was based on historical rainfall before examining future scenarios. We visually compared each historical rainfall composite with the observational panel, using the dry–wet–dry configuration across northern, central and southern eastern China as the reference. This led to the selection of MIROC6 r1, r5 and r9, and ACCESS-CM2 r1, r2 and r5. The comparison focused on the relative positions of dry and wet anomalies and the rain-band structure, rather than SST EOF similarity. It was a qualitative regional-pattern selection: the selected members still show rain-band displacement and are not the three best fits according to a grid-by-grid statistical ranking.
+Member selection was based on historical rainfall before examining future scenarios. We visually compared each historical rainfall composite with the observational panel, using the dry–wet–dry configuration across northern, central and southern eastern China as the reference. This led to the selection of MIROC6 r1, r5 and r9, and ACCESS-CM2 r1, r2 and r5. The comparison focused on the relative positions of dry and wet anomalies and the rain-band structure, rather than SST EOF similarity.
 
-The three MIROC6 members are used in all four future scenarios. The three ACCESS-CM2 members are used for the subsequent WPSH and moisture-related mechanism analysis. The completed five-member ACCESS-CM2 SST and rainfall results are retained to show the broader member spread. Future spectral analysis uses the previously analysed r2, r3 and r5 subset, which is distinct from the rainfall-selected circulation subset.
-
-MIROC6 future analysis covers SSP126, SSP245, SSP370 and SSP585, whereas ACCESS-CM2 covers SSP245 and SSP585. These are external-forcing scenarios. We do not select years by the crossing of global mean warming levels of 1.5°C or 2°C, and therefore do not equate a scenario with a fixed warming level.
-
-### 2.3 Analysis sequence and data matching
-
-The first stage established the SST EOF–PDO phase–summer rainfall workflow in MIROC6 and extended it to ten historical members and four future scenarios. The second stage repeated the SST, phase and rainfall analyses in ACCESS-CM2, then added spectra, 500 hPa height and 850 hPa winds to investigate the context of the rainfall differences. Both stages use ERSSTv4 and GPCC as references and are presented separately.
-
-For the mechanism analysis, SST, rainfall and winds are matched to the same ACCESS-CM2 member and scenario. The observational analysis uses common years across ERSSTv4, GPCC and ERA5/NCEP so that the variables represent the same period.
+MIROC6 future analysis covers SSP126, SSP245, SSP370 and SSP585, whereas ACCESS-CM2 covers SSP245 and SSP585. These are external-forcing scenarios.
 
 ## 3 Methods
 
@@ -255,7 +247,7 @@ Veiga et al. (2020) analysed spatial patterns, temporal coefficients and spectra
 
 ![Figure 15 Future PDO spectra](figure15)
 
-**Figure 15. Future PDO power spectra in ACCESS-CM2.** Period: 2015–2100; SSP245 and SSP585, with the spectral subset r2, r3 and r5. Spectra use standardised monthly PC1 without nine-year smoothing. Red-noise thresholds are approximate pointwise thresholds and peak bands differ across series. Data follow the EOF1/linear-detrending procedure.
+**Figure 15. Future PDO power spectra in ACCESS-CM2.** Period: 2015–2100; SSP245 and SSP585, using r1, r2 and r5, consistent with the historical rainfall-based member selection. Spectra use standardised monthly PC1 without nine-year smoothing. Red-noise thresholds are approximate pointwise thresholds and peak bands differ across series. Data follow the EOF1/linear-detrending procedure.
 
 |Series|Dominant peak (years)|Pointwise threshold reached|Periods spanned by the integration band (years)|Peak-band variance (%)|
 |---|---:|---|---|---:|
@@ -265,16 +257,16 @@ Veiga et al. (2020) analysed spatial patterns, temporal coefficients and spectra
 |Historical r3|38.33|95%|28.75–57.50|37.91|
 |Historical r4|38.33|95%|28.75–57.50|35.66|
 |Historical r5|28.75|95%|16.43–57.50|40.61|
+|SSP245 r1|17.20|90%|14.33–43.00|15.63|
 |SSP245 r2|28.67|Background only|28.67–43.00|7.32|
-|SSP245 r3|28.67|90%|21.50–43.00|18.93|
 |SSP245 r5|2.21|95%|2.05–2.46|10.18|
+|SSP585 r1|14.33|Background only|7.17–21.50|28.97|
 |SSP585 r2|28.67|95%|28.67–43.00|16.67|
-|SSP585 r3|28.67|Background only|28.67–43.00|7.65|
 |SSP585 r5|28.67|Background only|17.20–43.00|14.00|
 
 “Background only” means that the peak exceeds the background but not the 90% threshold. The 38.33-year peaks in historical r2–r4 are exactly one-third of the 115-year record, and the 28.67-year peaks in several future series are one-third of the 86-year record. They lie at the upper search bound and may reflect record length, frequency resolution and the search rule; they should not be read as precise intrinsic oscillation periods.
 
-For the common r2/r3/r5 subset, mean selected peak-band variance fractions are 35.55% historically, 12.14% in SSP245 and 12.77% in SSP585. This describes a change in the selected bands' fractions of standardised total variance. The bands differ, and SSP245 r5 has a peak near 2.21 years, so these averages cannot directly establish a decline in absolute decadal PDO amplitude. Spectra are used to compare temporal structure rather than quantitatively attribute rainfall changes.
+For the common r1/r2/r5 subset, mean selected peak-band variance fractions are 28.77% historically, 11.04% in SSP245 and 19.88% in SSP585. The future r1 peaks are 17.20 and 14.33 years in the two scenarios, compared with 28.67 years for r2 and 2.21 years for SSP245 r5. Thus, future members retain different temporal structures. Because the selected bands differ, these fractions cannot directly establish a decline in absolute decadal PDO amplitude. Spectra are used to compare temporal structure rather than quantitatively attribute rainfall changes.
 
 ## 7 WPSH position under different PDO phases
 
@@ -438,7 +430,7 @@ Starting with historical and future MIROC6 rainfall maps, this project checked m
 
 2. **2.4%–27.3% increases in WPSH standard deviation provide a common direction across all six future comparisons.** Neither model's rainfall composites show a consistent increase or decrease, but WPSH fluctuations and strong-event frequencies increase in all three ACCESS-CM2 members under both scenarios. Thus, disagreement among rainfall maps can coexist with a shared circulation change, making WPSH variability a useful focus for further interpretation. The increase is clearer in SSP585 r5, while other combinations remain more uncertain. These maps alone do not determine whether member differences conceal a particular forced rainfall trend.
 
-3. **10.45–38.33 years is the range of historical dominant spectral peaks, showing different temporal structures across members.** The observational peak is approximately 28.75 years; most selected future peaks are near 28.67 years, whereas SSP245 r5 peaks near 2.21 years. A common nine-year smoothing window therefore retains different fractions of low-frequency variability and yields different phase durations and rainfall-composite samples. Spectra help explain the temporal aspect of member differences, but the peaks do not define a single fixed PDO period.
+3. **10.45–38.33 years is the range of historical dominant spectral peaks, showing different temporal structures across members.** The observational peak is approximately 28.75 years. Future r1 peaks at 17.20 years under SSP245 and 14.33 years under SSP585; r2 peaks at 28.67 years in both scenarios, while r5 peaks at 2.21 and 28.67 years, respectively. A common nine-year smoothing window therefore retains different fractions of low-frequency variability and yields different phase durations and rainfall-composite samples. Spectra help explain the temporal aspect of member differences, but the peaks do not define a single fixed PDO period.
 
 4. **9/9 historical or future ACCESS-CM2 combinations show positive WPSH–Yangtze rainfall associations, with partial correlations of 0.275–0.552.** ERA5 gives the same direction, with a partial correlation of 0.397. WPSH–western-flank northward moisture-transport correlations of 0.530–0.558 and moisture-convergence–rainfall correlations of 0.539–0.565 further support including circulation and moisture processes in rainfall interpretation. The project identifies the WPSH–Yangtze link as more consistent than the full PDO–rainfall relationship. The complete causal chain from PDO through the WPSH to rainfall remains unconfirmed.
 

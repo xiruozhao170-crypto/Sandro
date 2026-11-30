@@ -30,13 +30,33 @@ def main():
     tt={k:tables(v) for k,v in source.items()}
     assert len(tt['zh'])==len(tt['en'])==7
     assert tt['zh']==tt['en'], 'Bilingual numerical table mismatch'
+    spectra=json.loads((ROOT/'results/task5_summary.json').read_text())
+    assert spectra['_analysis']['future_members']==['r1','r2','r5']
+    assert sorted(k for k in spectra if k.startswith('ssp'))==[
+        f'{s} {m}' for s in ['ssp245','ssp585'] for m in ['r1','r2','r5']]
+    for lang,md in source.items():
+        assert not re.search(r'^### 2\.3\b',md,re.M)
+        for key,row in spectra.items():
+            if key.startswith('_'):continue
+            label=('ERSSTv4' if key=='obs (ERSSTv4)' else
+                   ('历史 ' if lang=='zh' else 'Historical ')+key if key.startswith('r') else key.upper().replace(' R',' r'))
+            match=re.search(r'^\|'+re.escape(label)+r'\|([^\n]+)$',md,re.M)
+            assert match,(lang,label)
+            cells=match[1].strip('|').split('|')
+            assert cells[0]==f"{row['dominant_period_years']:.2f}",(lang,label)
+            assert cells[-1]==f"{100*row['cycle_energy_frac_of_variance']:.2f}",(lang,label)
+            band=[float(x) for x in re.split('[—–]',cells[2])]
+            assert band==row['band_period_years'],(lang,label)
+        for row in spectra['_matched_member_means'].values():
+            assert f"{100*row['cycle_energy_frac_of_variance']:.2f}%" in md
     manifest=json.loads((OUT/'figure_manifest.json').read_text(encoding='utf-8'))
     assert sorted(map(int,manifest))==list(range(1,26))
     for n,meta in manifest.items():
         image=OUT/'figures'/f'figure{int(n):02d}{meta["extension"]}'
         assert hashlib.sha256(image.read_bytes()).hexdigest()==meta['sha256']
         assert hashlib.sha256((ROOT/meta['source']).read_bytes()).hexdigest()==meta['sha256']
-    report={'numerical_tables_identical':True,'tables':7,'figures':25,'references':25,
+    report={'numerical_tables_identical':True,'spectral_table_matches_recalculation':True,
+            'future_spectral_members':['r1','r2','r5'],'tables':7,'figures':25,'references':25,
             'figure_assets_match_sources':True,'pdfs':{}}
     for lang in ['zh','en']:
         content=(OUT/f'content_{lang}.tex').read_text(encoding='utf-8')

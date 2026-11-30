@@ -90,10 +90,15 @@
     }
   },
   "rainfall_output_policy": "Per-member composites and comparisons; member variance retained; rainfall member means and their diagnostics removed.",
+  "task5_matched_members": [
+    "r1",
+    "r2",
+    "r5"
+  ],
   "task5_matched_members_peak_band_fraction": {
-    "historical": 0.3555333333333333,
-    "ssp245": 0.12143333333333334,
-    "ssp585": 0.12773333333333334
+    "historical": 0.2876558383099079,
+    "ssp245": 0.11041985889905241,
+    "ssp585": 0.19878485400046397
   },
   "task5_note": "Different peak bands and record lengths: descriptive fractions, not a fixed-band significance test.",
   "task6_equivalent_threshold_reconstruction": {

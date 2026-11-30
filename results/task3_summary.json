@@ -7,8 +7,9 @@
     "r5": 0.12037984177645193
   },
   "best3": [
+    "r1",
     "r2",
-    "r3",
     "r5"
-  ]
+  ],
+  "selection_basis": "Historical rainfall-pattern comparison with observations; north/south dry and central wet configuration, shared with WPSH/moisture analysis"
 }

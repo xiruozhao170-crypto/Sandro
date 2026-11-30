@@ -28,7 +28,7 @@ All six standard-deviation ratio point estimates exceed 1, but only the SSP585 r
 
 SST is referenced to ERSSTv4 and land rainfall to GPCC Full Data Monthly v2018 at 0.5°. Historical comparisons use 1900–2014 and future simulations use 2015–2100. WPSH position uses NCEP/NCAR 500 hPa geopotential height; interannual WPSH variability uses ERA5 and NCEP/NCAR 850 hPa winds. Sources include ESGF, ERSST, GPCC, ERA5 and NOAA PSL. The initial MIROC6 work also used local copies supplied to the project.
 
-MIROC6 includes historical r1–r10 and future r1, r5 and r9 under SSP126, SSP245, SSP370 and SSP585. ACCESS-CM2 SST and rainfall retain r1–r5 under SSP245 and SSP585; WPSH and related mechanism analysis uses r1, r2 and r5, while future spectra use r2, r3 and r5. The three-member selections follow visual comparison of historical rainfall with observations, using the north–central–south dry–wet–dry configuration, rather than a claim of optimal domain-wide correlations.
+MIROC6 includes historical r1–r10 and future r1, r5 and r9 under SSP126, SSP245, SSP370 and SSP585. ACCESS-CM2 SST and rainfall retain r1–r5 under SSP245 and SSP585; future spectra, WPSH and related mechanism analysis consistently use r1, r2 and r5. The three-member selections follow visual comparison of historical rainfall with observations, using the north–central–south dry–wet–dry configuration, rather than a claim of optimal domain-wide correlations.
 
 The initial MIROC6 single-member analysis corresponds to r10i1p1f1. Future results in this report were recalculated from original tos/pr for r1, r5 and r9. Observations are excluded from ensemble variance calculations. ACCESS-CM2 SSP245 r3 rainfall uses a complete replacement copy from NCI version v20200428.
 
